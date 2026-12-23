@@ -1,0 +1,4257 @@
+manufacturer,year,products,total_spending,glp1_spending,glp1_share
+BMS Primarycare,2020,16,10850772288.0,0.0,0.0
+Novo Nordisk,2020,36,10403008965.0,3496470141.0,0.3361
+Boehringer Ing.,2020,21,8727165924.0,0.0,0.0
+Eli Lilly & Co.,2020,49,8413653330.0,3284873062.0,0.3904
+Glaxosmithkline,2020,35,8351841750.0,0.0,0.0
+Janssen Pharm.,2020,17,7923014781.0,0.0,0.0
+Celgene/BMS,2020,8,6977618893.0,0.0,0.0
+Abbvie US LLC,2020,27,6652773990.0,0.0,0.0
+Sanofi-Aventis,2020,29,6338064560.0,121393843.0,0.0192
+Astrazeneca,2020,27,6002451784.0,313837583.0,0.0523
+Merck Sharp & D,2020,34,5524097976.0,0.0,0.0
+Gilead Sciences,2020,19,5244524689.0,0.0,0.0
+Allergan Inc.,2020,33,4924034782.0,0.0,0.0
+Pfizer US Pharm,2020,53,4714118050.0,0.0,0.0
+Novartis,2020,45,4598636455.0,0.0,0.0
+Astellas Pharma,2020,7,3809111227.0,0.0,0.0
+Amgen,2020,22,3222751184.0,0.0,0.0
+"Pharmacyclics,",2020,1,2962909304.0,0.0,0.0
+Teva USA,2020,197,2439545992.0,0.0,0.0
+Takeda Pharmace,2020,21,2372927140.0,0.0,0.0
+Aurobindo Pharm,2020,194,2221704556.0,0.0,0.0
+Amneal Pharmace,2020,173,2097603061.0,0.0,0.0
+Mylan,2020,133,1936959423.0,0.0,0.0
+Viiv Healthcare,2020,12,1795165190.0,0.0,0.0
+Biogen-Idec,2020,7,1731073595.0,0.0,0.0
+Apotex Corp,2020,87,1409390039.0,0.0,0.0
+Zydus Pharmaceu,2020,115,1406552421.0,0.0,0.0
+Lupin Pharmaceu,2020,112,1403476564.0,0.0,0.0
+"Genentech, Inc.",2020,27,1378717411.0,0.0,0.0
+Sunovion-Sumito,2020,1,1316735101.0,0.0,0.0
+Dr.Reddy'S Lab,2020,117,1307284831.0,0.0,0.0
+Incyte Corporat,2020,2,1302979804.0,0.0,0.0
+Janssen Biotech*,2020,2,1273748826.0,0.0,0.0
+Actavis/Teva,2020,148,1191137058.0,0.0,0.0
+Mallinck-Specgx,2020,26,1165991682.0,0.0,0.0
+Sandoz,2020,139,1098966881.0,0.0,0.0
+Janssen Product,2020,9,1097964640.0,0.0,0.0
+Accord Healthca,2020,63,950623689.0,0.0,0.0
+Otsuka America,2020,6,943229969.0,0.0,0.0
+"Bayer,Pharm Div",2020,19,939828612.0,0.0,0.0
+Salix Pharmaceu,2020,11,888874607.0,0.0,0.0
+UCB Pharma*,2020,3,885070606.0,0.0,0.0
+Ascend Laborato,2020,54,811419451.0,0.0,0.0
+Janssen Biotech,2020,7,809980357.0,0.0,0.0
+Glenmark Pharma,2020,105,806630891.0,0.0,0.0
+Actelion Pharma,2020,4,804003304.0,0.0,0.0
+Neurocrine Bios,2020,2,792681813.0,0.0,0.0
+Amarin Pharma I,2020,1,754811701.0,0.0,0.0
+Teva Neuroscien,2020,2,717919348.0,0.0,0.0
+"Cipla USA, Inc.",2020,65,717882729.0,0.0,0.0
+Camber Pharmace,2020,75,711185993.0,0.0,0.0
+Northstar Rx Ll,2020,122,697432717.0,0.0,0.0
+Forest/Allergan,2020,8,671258735.0,0.0,0.0
+Purdue Pharma L,2020,3,634043764.0,0.0,0.0
+Rising Pharm,2020,116,603960844.0,0.0,0.0
+CSL Behring LLC,2020,6,602475538.0,0.0,0.0
+"Emd Serono, Inc",2020,5,600213035.0,0.0,0.0
+Torrent Pharmac,2020,40,595348289.0,0.0,0.0
+Grifols Therape,2020,5,586742336.0,0.0,0.0
+Prasco Labs,2020,29,553134834.0,0.0,0.0
+Par Pharm.,2020,67,549531303.0,0.0,0.0
+Vertex Pharmace,2020,4,543945928.0,0.0,0.0
+Actelion Pharma*,2020,1,540954176.0,0.0,0.0
+Eisai Inc.,2020,6,540865291.0,0.0,0.0
+Baxalta US Inc.,2020,5,514912666.0,0.0,0.0
+Sun Pharma Glob,2020,45,489562002.0,0.0,0.0
+Horizon/Amgen,2020,9,477378863.0,0.0,0.0
+Taro Pharm USA,2020,76,476295115.0,0.0,0.0
+Pfizer/Viatris,2020,26,443037175.0,0.0,0.0
+Genzyme,2020,9,442016401.0,0.0,0.0
+West-Ward/Hikma,2020,92,435680408.0,0.0,0.0
+Acadia Pharmace,2020,1,416044322.0,0.0,0.0
+Novadoz Pharmac,2020,14,414848751.0,0.0,0.0
+Sun Pharmaceuti,2020,59,409296295.0,0.0,0.0
+Oceanside Pharm,2020,41,408947558.0,0.0,0.0
+Greenstone LLC.,2020,54,406926847.0,0.0,0.0
+Alembic Pharmac,2020,65,401705500.0,0.0,0.0
+Jazz Pharmaceut,2020,4,397866514.0,0.0,0.0
+Lannett Co. Inc,2020,58,392858616.0,0.0,0.0
+"Exelixis, Inc.",2020,2,389831481.0,0.0,0.0
+Ajanta Pharma L,2020,28,388053633.0,0.0,0.0
+Solco Healthcar,2020,37,382396074.0,0.0,0.0
+Bausch & Lomb I,2020,38,380717779.0,0.0,0.0
+Amgen USA Inc.,2020,3,376350622.0,0.0,0.0
+Alexion Pharmac,2020,3,360767593.0,0.0,0.0
+Alvogen Inc,2020,24,359471593.0,0.0,0.0
+Macleods Pharma,2020,54,349572100.0,0.0,0.0
+Fresenius Medic,2020,1,343032075.0,0.0,0.0
+UCB Pharma,2020,5,331202931.0,0.0,0.0
+Lundbeck Inc.,2020,5,315357181.0,0.0,0.0
+Unichem Pharmac,2020,28,313292595.0,0.0,0.0
+Upsher-Smith La,2020,26,311823288.0,0.0,0.0
+Breckenridge,2020,31,310750603.0,0.0,0.0
+Bd Diabetes/Emb,2020,22,310264719.0,0.0,0.0
+Wyeth/Pfizer*,2020,1,298132949.0,0.0,0.0
+Padagis,2020,72,285212643.0,0.0,0.0
+Ingenus Pharmac,2020,25,283300395.0,0.0,0.0
+Collegium Pharm,2020,3,277255503.0,0.0,0.0
+Celgene/Amgen,2020,1,274593311.0,0.0,0.0
+Teva Specialty,2020,10,270931556.0,0.0,0.0
+Rhodes Pharmace,2020,17,255820201.0,0.0,0.0
+Bausch Health U,2020,44,251639740.0,0.0,0.0
+Sanofi/Regenero,2020,1,250174278.0,0.0,0.0
+Shire US Inc.,2020,12,249774648.0,0.0,0.0
+Alkermes Inc,2020,3,242282126.0,0.0,0.0
+Alcon Laborator,2020,6,228398782.0,0.0,0.0
+Kremers/Lannett,2020,14,224156948.0,0.0,0.0
+Avet Pharmaceut,2020,51,217414539.0,0.0,0.0
+"Dompe US, Inc",2020,1,215418307.0,0.0,0.0
+Avanir Pharmace,2020,1,212633559.0,0.0,0.0
+Vanda Pharmaceu,2020,2,209818630.0,0.0,0.0
+Keryx Biopharma,2020,1,196402947.0,0.0,0.0
+Biocon Pharma I,2020,3,193004881.0,0.0,0.0
+Kowa Pharmaceut,2020,1,189564416.0,0.0,0.0
+Perrigo/Padagis,2020,37,183898924.0,0.0,0.0
+Zydus Pharmaceu*,2020,4,180858040.0,0.0,0.0
+Ani Pharmaceuti,2020,39,180257442.0,0.0,0.0
+Jubilant Cadist,2020,21,177782799.0,0.0,0.0
+Bio Products La,2020,2,176612565.0,0.0,0.0
+Winthrop US,2020,8,171028848.0,0.0,0.0
+Smith&n/United,2020,2,170844408.0,0.0,0.0
+Dyax Corp./Shir,2020,2,166806366.0,0.0,0.0
+Mayne Pharma In,2020,44,160699973.0,0.0,0.0
+United Therap,2020,4,160241482.0,0.0,0.0
+Indivior Inc.,2020,3,160017849.0,0.0,0.0
+Roxane/West-War,2020,43,159343706.0,0.0,0.0
+Strides Pharma,2020,36,157901711.0,0.0,0.0
+Astrazeneca/Pra,2020,1,155424568.0,0.0,0.0
+Bluepoint Labor,2020,65,155056000.0,0.0,0.0
+"KVK-Tech, Inc.",2020,22,154888500.0,0.0,0.0
+Corcept Therape,2020,1,153690299.0,0.0,0.0
+Legacy Pharmace,2020,25,152656432.0,0.0,0.0
+Octapharma USA,2020,3,147104702.0,0.0,0.0
+Qualitest/Par P,2020,18,142363619.0,0.0,0.0
+Sciegen Pharmac,2020,20,139050181.0,0.0,0.0
+"Radius Health,",2020,1,132756710.0,0.0,0.0
+Pharmacia-Upjhn,2020,37,131131278.0,0.0,0.0
+"Genentech, Inc.*",2020,1,127856836.0,0.0,0.0
+Asegua Therapeu,2020,2,127805673.0,0.0,0.0
+Fresenius Kabi,2020,78,126273151.0,0.0,0.0
+Sumitomo Pharma,2020,1,120378678.0,0.0,0.0
+Taiho Oncology,2020,2,116511855.0,0.0,0.0
+Daiichi Sankyo/,2020,4,114867793.0,0.0,0.0
+Kedrion Biophar,2020,1,113349510.0,0.0,0.0
+"Vifor Pharma, I",2020,1,111516027.0,0.0,0.0
+US World/Supern,2020,2,110501234.0,0.0,0.0
+Upsher Smith La,2020,13,104621637.0,0.0,0.0
+Array/Pfizer,2020,2,104444198.0,0.0,0.0
+Biodel/Collegiu,2020,1,104294677.0,0.0,0.0
+Slate Run Pharm,2020,10,103766588.0,0.0,0.0
+Glaxosmithkline*,2020,2,103551208.0,0.0,0.0
+Leading Pharma,2020,15,103489974.0,0.0,0.0
+Teva USA*,2020,4,99469410.0,0.0,0.0
+Epic Pharma LLC,2020,39,98754762.0,0.0,0.0
+Insmed Incorpor,2020,1,98355319.0,0.0,0.0
+Intercept Pharm,2020,1,97483170.0,0.0,0.0
+Apotex Corp*,2020,6,96791294.0,0.0,0.0
+Mylan Sp-Viatri,2020,22,96081447.0,0.0,0.0
+"Trupharma, LLC.",2020,18,93729022.0,0.0,0.0
+Wyeth/Pfizer,2020,9,93478909.0,0.0,0.0
+Arbor/Azurity,2020,10,92442834.0,0.0,0.0
+Acorda/Merz,2020,2,92413968.0,0.0,0.0
+Pacific/Greenst,2020,8,91799514.0,0.0,0.0
+Hi-Tech/Akorn C,2020,27,90866407.0,0.0,0.0
+Braintree/Sebel,2020,3,88328816.0,0.0,0.0
+Fougera/Sandoz,2020,30,87527255.0,0.0,0.0
+"Micro Labs USA,",2020,22,84821840.0,0.0,0.0
+Bionpharma Inc.,2020,20,82714535.0,0.0,0.0
+Salix Pharmaceu*,2020,1,82678459.0,0.0,0.0
+Tris Pharma Inc,2020,13,81556349.0,0.0,0.0
+Supernus Pharma,2020,2,81028851.0,0.0,0.0
+Catalyst Pharma,2020,1,79392496.0,0.0,0.0
+West-Ward/Hikma*,2020,9,78319292.0,0.0,0.0
+Caraco/Sun Phar,2020,15,77450342.0,0.0,0.0
+Insulet Corpora,2020,2,76171312.0,0.0,0.0
+Mylan*,2020,4,74500698.0,0.0,0.0
+Novartis/Sandoz,2020,10,73927840.0,0.0,0.0
+Endo Pharm Inc.,2020,5,73443062.0,0.0,0.0
+Clovis/Pharmaan,2020,1,70706784.0,0.0,0.0
+Mitsubishi Tana,2020,1,66883209.0,0.0,0.0
+Edenbridge/Dexc,2020,12,65848713.0,0.0,0.0
+Biomarin Pharma,2020,4,64123065.0,0.0,0.0
+Astellas Pharma*,2020,2,63211820.0,0.0,0.0
+Simple Diagnost,2020,5,61765599.0,0.0,0.0
+Aci Healthcare,2020,7,61754319.0,0.0,0.0
+Opko Pharmaceut,2020,1,61315676.0,0.0,0.0
+Santarus Inc/Sa,2020,4,60962052.0,0.0,0.0
+Twi/Upsher,2020,9,59559496.0,0.0,0.0
+Allergan/Botox,2020,1,58026492.0,0.0,0.0
+Patriot Pharmac,2020,6,57773487.0,0.0,0.0
+Merck Sharp & D*,2020,3,56294173.0,0.0,0.0
+Baxter Healthca,2020,51,55738490.0,0.0,0.0
+"Pai Holding, Ll",2020,28,55242095.0,0.0,0.0
+Ohm-Sun Pharmac,2020,8,54897731.0,0.0,0.0
+Supernus/Adamas,2020,2,53909220.0,0.0,0.0
+Adapt Pharma In,2020,1,53370720.0,0.0,0.0
+Eugia US LLC,2020,34,50453590.0,0.0,0.0
+Novitium/Ani Ph,2020,13,48688189.0,0.0,0.0
+Karyopharm Ther,2020,1,48683550.0,0.0,0.0
+Cosette Pharmac,2020,21,47778425.0,0.0,0.0
+Global Blood Th,2020,1,47599743.0,0.0,0.0
+Pharming Health,2020,1,47254497.0,0.0,0.0
+Home Aide Diagn,2020,12,46239903.0,0.0,0.0
+Teligent Pharma,2020,11,45576965.0,0.0,0.0
+Akorn Inc.,2020,29,45453089.0,0.0,0.0
+Ipsen Biopharma,2020,3,45437303.0,0.0,0.0
+Nivagen Pharmac,2020,17,44389910.0,0.0,0.0
+Camber Pharmace*,2020,2,44355859.0,0.0,0.0
+Virtus Pharmace,2020,13,43856373.0,0.0,0.0
+Nostrum Laborat,2020,14,42742271.0,0.0,0.0
+Puma Biotechnol,2020,1,42196972.0,0.0,0.0
+Trigen Laborato,2020,12,42035188.0,0.0,0.0
+Mylan Instituti,2020,80,41579911.0,0.0,0.0
+Bayshore Pharma,2020,12,40882732.0,0.0,0.0
+"Cephalon,Inc.-T",2020,8,40508829.0,0.0,0.0
+Auxilium/Endo P,2020,4,40417033.0,0.0,0.0
+Somerset Therap,2020,14,39993503.0,0.0,0.0
+Tagi Pharma,2020,8,39173891.0,0.0,0.0
+Granules Pharma,2020,12,38957737.0,0.0,0.0
+Taro Pharm USA*,2020,3,38812460.0,0.0,0.0
+Covis Pharma,2020,6,38231220.0,0.0,0.0
+Qol Medical,2020,1,37834003.0,0.0,0.0
+Aptalis/Allerga,2020,6,37511096.0,0.0,0.0
+Hikma Pharmaceu,2020,9,36882009.0,0.0,0.0
+Mannkind Corpor,2020,4,36691087.0,0.0,0.0
+Wockhardt USA L,2020,12,36508514.0,0.0,0.0
+Ranbaxy/Sun Pha,2020,18,36363650.0,0.0,0.0
+Actavis/Allerga*,2020,1,36113388.0,0.0,0.0
+Rising Pharm*,2020,3,35840812.0,0.0,0.0
+Sigmapharm Labo,2020,8,35760606.0,0.0,0.0
+Concordia Pharm,2020,8,35205536.0,0.0,0.0
+Carlsbad Tech,2020,8,34251495.0,0.0,0.0
+Seagen/Pfizer,2020,3,33456151.0,0.0,0.0
+Harmony Bioscie,2020,1,31542408.0,0.0,0.0
+Morton Grove Ph,2020,23,30557335.0,0.0,0.0
+"Orexo US, Inc.",2020,1,30098649.0,0.0,0.0
+Amneal Pharmace*,2020,4,30052079.0,0.0,0.0
+Northstar Rx Ll*,2020,4,29602146.0,0.0,0.0
+X-Gen Pharmaceu,2020,10,28254353.0,0.0,0.0
+Amryt/Chiesi,2020,2,28189469.0,0.0,0.0
+Novartis/Bausch,2020,1,28032943.0,0.0,0.0
+Theratechnologi,2020,2,27862970.0,0.0,0.0
+Astrazeneca/H2,2020,2,27728993.0,0.0,0.0
+Regeneron Pharm,2020,2,27462803.0,0.0,0.0
+Hospira/Pfizer,2020,70,26578204.0,0.0,0.0
+Astrazeneca/Cov,2020,2,26042379.0,0.0,0.0
+Accord Healthca*,2020,2,25607658.0,0.0,0.0
+Dista Labs,2020,1,25021067.0,0.0,0.0
+Travere Therape,2020,2,24694843.0,0.0,0.0
+Sandoz*,2020,5,24610012.0,0.0,0.0
+Bausch Health U*,2020,1,24085741.0,0.0,0.0
+Dr.Reddy'S Lab*,2020,2,23909117.0,0.0,0.0
+Akcea Therapeut,2020,1,23580461.0,0.0,0.0
+Greenstone/Pras,2020,6,23340128.0,0.0,0.0
+Novo Nordisk-Wa,2020,6,23084347.0,0.0,0.0
+"Solubiomix, LLC",2020,2,22562877.0,0.0,0.0
+Ultimed Inc,2020,14,22315550.0,0.0,0.0
+Encube Ethicals,2020,9,21972246.0,0.0,0.0
+Alvogen Inc*,2020,1,21907279.0,0.0,0.0
+Rigel Pharmaceu,2020,1,21711458.0,0.0,0.0
+"Kyowa Kirin, In",2020,3,20629042.0,0.0,0.0
+Viona Pharmaceu,2020,9,20568916.0,0.0,0.0
+Mutual Pharm Co,2020,17,20535171.0,0.0,0.0
+Oceanside Pharm*,2020,1,20177162.0,0.0,0.0
+Scilex Pharmace,2020,1,20170644.0,0.0,0.0
+Lifestar Pharma,2020,7,19287899.0,0.0,0.0
+Travere/Mirum P,2020,1,19276361.0,0.0,0.0
+"Htl-Strefa, S.A",2020,6,19195181.0,0.0,0.0
+Sobi-Swedish Or,2020,2,19172727.0,0.0,0.0
+Sarepta Therape,2020,2,19069640.0,0.0,0.0
+Biohaven/Pfizer,2020,1,18933232.0,0.0,0.0
+"Akarx, Inc.",2020,1,18925776.0,0.0,0.0
+Time-Cap Labs,2020,6,18893372.0,0.0,0.0
+Teva Pharm,2020,2,18762357.0,0.0,0.0
+Ultragenyx/Kyow,2020,1,18706131.0,0.0,0.0
+Mylan/Archis Ph,2020,2,18527524.0,0.0,0.0
+Eli Lilly & Co.*,2020,1,18507490.0,0.0,0.0
+Eywa Pharma Inc,2020,10,17641027.0,0.0,0.0
+Xellia Pharmace,2020,5,17413113.0,0.0,0.0
+Horizon Pharma,2020,1,17389928.0,0.0,0.0
+Cosette Pharmac*,2020,2,17324455.0,0.0,0.0
+"Xiromed, LLC",2020,20,17185075.0,0.0,0.0
+Foxland Pharmac,2020,2,17047915.0,0.0,0.0
+App/Fresenius K,2020,37,16676888.0,0.0,0.0
+Amicus Therapeu,2020,1,16524295.0,0.0,0.0
+Ibsa Pharma Inc,2020,3,16514667.0,0.0,0.0
+Chartwell Rx Ll,2020,6,16500683.0,0.0,0.0
+Galderma Labora,2020,9,16396135.0,0.0,0.0
+Deciphera Pharm,2020,1,16379736.0,0.0,0.0
+HLS Therapeutic,2020,1,16137287.0,0.0,0.0
+Shire/Takeda Ph,2020,1,15085845.0,0.0,0.0
+Sagent Pharmace,2020,37,15078874.0,0.0,0.0
+Armas Pharmaceu,2020,3,14592093.0,0.0,0.0
+"Medexus Pharma,",2020,1,14514049.0,0.0,0.0
+Wilshire Pharma,2020,8,14302831.0,0.0,0.0
+Glenmark Pharma*,2020,1,13736834.0,0.0,0.0
+Sanofi-Pasteur,2020,11,13647157.0,0.0,0.0
+Greenstone LLC.*,2020,1,13260564.0,0.0,0.0
+"IGI Labs, Inc./",2020,4,13074224.0,0.0,0.0
+Hikma Specialty,2020,1,13048275.0,0.0,0.0
+Pernix Therapeu,2020,1,13046161.0,0.0,0.0
+Alvogen/Upsher,2020,1,12714458.0,0.0,0.0
+TWI Pharmaceuti,2020,7,12707709.0,0.0,0.0
+"Beigene USA, In",2020,1,12508807.0,0.0,0.0
+Intra-Cellular,2020,1,12480688.0,0.0,0.0
+Vistapharm/Pai,2020,15,12450640.0,0.0,0.0
+Ani Pharmaceuti*,2020,1,12423596.0,0.0,0.0
+Redhill/Valinor,2020,1,12413099.0,0.0,0.0
+Major Pharmaceu,2020,156,12374284.0,0.0,0.0
+Owen Mumford Us,2020,8,12276164.0,0.0,0.0
+Almatica/Upsher,2020,5,12131365.0,0.0,0.0
+Global Diabetic,2020,9,12115845.0,0.0,0.0
+Eci Pharmaceuti,2020,6,11912451.0,0.0,0.0
+Xttrium Labs.,2020,1,11701474.0,0.0,0.0
+Arise Medical L,2020,5,11536235.0,0.0,0.0
+Sun Pharma Glob*,2020,1,11514950.0,0.0,0.0
+Gavis/Lupin,2020,10,11449239.0,0.0,0.0
+Paratek Pharmac*,2020,1,11447781.0,0.0,0.0
+Burel Pharmaceu,2020,6,10994956.0,0.0,0.0
+New Amer/Melint,2020,2,10801148.0,0.0,0.0
+Assertio Therap,2020,2,10658416.0,0.0,0.0
+Amphastar Pharm,2020,2,10526020.0,0.0,0.0
+Leo Pharma Inc.,2020,3,10518216.0,0.0,0.0
+Fougera/Sandoz*,2020,1,10423055.0,0.0,0.0
+"Daiichi Sankyo,",2020,3,10127227.0,0.0,0.0
+Helsinn Therape,2020,3,9794595.0,0.0,0.0
+BMS-Abraxis Bio,2020,1,9792937.0,0.0,0.0
+Allergan/Abbvie,2020,3,9627858.0,0.0,0.0
+Alnylam Pharmac,2020,2,9527827.0,0.0,0.0
+Biogen-Idec*,2020,1,9407505.0,0.0,0.0
+Provell Pharmac,2020,1,9198928.0,0.0,0.0
+Westminster Pha,2020,16,9097778.0,0.0,0.0
+Acella Pharmace,2020,9,9070808.0,0.0,0.0
+Orphan Europe/R,2020,2,8906439.0,0.0,0.0
+Actavis/Teva*,2020,4,8835482.0,0.0,0.0
+Be Pharmaceutic,2020,2,8685656.0,0.0,0.0
+Biodelivery Sci,2020,1,8602455.0,0.0,0.0
+Napo Pharmaceut,2020,1,8432051.0,0.0,0.0
+Coherus Bioscie,2020,1,8343087.0,0.0,0.0
+"Cmp Pharma, Inc*",2020,1,8320565.0,0.0,0.0
+Allison Medical,2020,10,8236961.0,0.0,0.0
+"Optinose US, In",2020,1,8228875.0,0.0,0.0
+E5 Pharma,2020,2,8200556.0,0.0,0.0
+"Chiesi USA, Inc",2020,2,8175293.0,0.0,0.0
+Noven Therapeut,2020,5,8019444.0,0.0,0.0
+Kyowa/Cumberlan,2020,1,7999796.0,0.0,0.0
+Heritage Pharma,2020,3,7858676.0,0.0,0.0
+Shionogi Pharma,2020,3,7693592.0,0.0,0.0
+Nephron Corp,2020,5,7680232.0,0.0,0.0
+Antares/Otter,2020,1,7612125.0,0.0,0.0
+Bayer Inc.,2020,1,7400574.0,0.0,0.0
+Emmaus Medical,2020,1,7343530.0,0.0,0.0
+Mdd US Operatio,2020,1,7308038.0,0.0,0.0
+Vivus,2020,1,7241895.0,0.0,0.0
+Method Pharmace,2020,12,7132801.0,0.0,0.0
+Phoenix Healthc,2020,1,6994270.0,0.0,0.0
+Blueprint Medic,2020,1,6909824.0,0.0,0.0
+Nipro Diag/Triv,2020,4,6903578.0,0.0,0.0
+Antares Pharma,2020,1,6826182.0,0.0,0.0
+Genentech/Wayli,2020,1,6528248.0,0.0,0.0
+Sebela/Legacy P,2020,6,6454962.0,0.0,0.0
+"Biocomp Pharma,",2020,4,6355567.0,0.0,0.0
+Veloxis Pharmac,2020,1,6260513.0,0.0,0.0
+Forte Bio-Pharm,2020,2,6235317.0,0.0,0.0
+Alcon/Novartis,2020,1,6215153.0,0.0,0.0
+Tolmar Inc.,2020,2,6077614.0,0.0,0.0
+Durata/Allergan,2020,1,6073007.0,0.0,0.0
+Monarch Phrm,2020,2,5911103.0,0.0,0.0
+Ptc Therapeutic,2020,1,5876991.0,0.0,0.0
+Mhc Medical Pro,2020,13,5836475.0,0.0,0.0
+"Almirall, LLC",2020,6,5801994.0,0.0,0.0
+Sunvn/Wdwd/Wayl,2020,1,5718493.0,0.0,0.0
+Azurity Pharmac,2020,5,5456556.0,0.0,0.0
+GSK/Woodward Ph,2020,2,5397181.0,0.0,0.0
+Puracap Laborat,2020,6,5391836.0,0.0,0.0
+Ferring Ph Inc,2020,5,5375300.0,0.0,0.0
+Teva Select Bra,2020,1,5298566.0,0.0,0.0
+Exelan Pharmace,2020,29,5106632.0,0.0,0.0
+WG Critical Car,2020,15,5096830.0,0.0,0.0
+Millicent Pharm,2020,1,5089738.0,0.0,0.0
+Jazz/Axsome,2020,1,4965429.0,0.0,0.0
+Walgreen Co.,2020,7,4926820.0,0.0,0.0
+Egalet/Zyla Lif,2020,2,4906534.0,0.0,0.0
+Esperion Therap,2020,2,4875672.0,0.0,0.0
+Vitruvias Thera,2020,4,4874642.0,0.0,0.0
+Orapharma,2020,1,4870758.0,0.0,0.0
+Ritedose Pharma,2020,4,4823953.0,0.0,0.0
+Roche Labs.,2020,2,4822826.0,0.0,0.0
+Therapeut/Mayne,2020,3,4730739.0,0.0,0.0
+Leading Pharma*,2020,1,4544391.0,0.0,0.0
+Cumberland Phar,2020,1,4511924.0,0.0,0.0
+Xeris Pharmaceu,2020,4,4457449.0,0.0,0.0
+Amici Pharmaceu,2020,5,4380195.0,0.0,0.0
+Silarx/Lannett,2020,8,4286524.0,0.0,0.0
+Wallace/Mylan,2020,3,4243419.0,0.0,0.0
+Affordable Phar,2020,2,4222127.0,0.0,0.0
+Amring-Nordic,2020,2,4106899.0,0.0,0.0
+Kala/Alcon Labo,2020,1,4104247.0,0.0,0.0
+Actavis/Allerga,2020,3,3925640.0,0.0,0.0
+Leadiant Biosci,2020,4,3862999.0,0.0,0.0
+Validus Pharmac,2020,6,3814803.0,0.0,0.0
+Sun Pharmaceuti*,2020,2,3810807.0,0.0,0.0
+Sunrise Pharmac,2020,6,3771714.0,0.0,0.0
+B.Braun,2020,24,3724595.0,0.0,0.0
+Amag/Covis Phar,2020,1,3707916.0,0.0,0.0
+"Jg Pharma, Inc.",2020,1,3637394.0,0.0,0.0
+Orchid/Bionphar,2020,7,3609733.0,0.0,0.0
+Digestive Care,2020,1,3598177.0,0.0,0.0
+Sk Life Science,2020,1,3577855.0,0.0,0.0
+Astrazeneca/Ale,2020,1,3507793.0,0.0,0.0
+Xspire Pharma,2020,4,3504357.0,0.0,0.0
+Bausch & Lomb I*,2020,1,3503809.0,0.0,0.0
+Macoven Pharmac,2020,2,3474995.0,0.0,0.0
+Adare Pharmaceu,2020,1,3447956.0,0.0,0.0
+Myl-Via/Xiromed,2020,12,3404356.0,0.0,0.0
+Seton Pharmaceu,2020,8,3395960.0,0.0,0.0
+Diabetic Supply,2020,5,3382047.0,0.0,0.0
+Xpress Medical,2020,1,3218142.0,0.0,0.0
+Amring-Nordic*,2020,1,3092235.0,0.0,0.0
+Woodward Pharma,2020,2,3064817.0,0.0,0.0
+"Kaleo, Inc.",2020,1,3041274.0,0.0,0.0
+Promius/Upsher-,2020,1,3011299.0,0.0,0.0
+"Micro Labs USA,*",2020,1,2965897.0,0.0,0.0
+Mallinckrodt Br,2020,1,2962224.0,0.0,0.0
+"SA3, LLC",2020,1,2956904.0,0.0,0.0
+Quinn-Fpp,2020,4,2849987.0,0.0,0.0
+Guardian Chem.,2020,1,2830933.0,0.0,0.0
+Cintex Services,2020,2,2819257.0,0.0,0.0
+Epizyme Inc/Ips,2020,1,2816560.0,0.0,0.0
+US Diagnostics,2020,5,2803700.0,0.0,0.0
+Akorn Inc.*,2020,2,2801570.0,0.0,0.0
+Manchester/Miru,2020,1,2701830.0,0.0,0.0
+Trividia Health,2020,1,2661714.0,0.0,0.0
+Amer. Regent,2020,8,2645758.0,0.0,0.0
+Recordati Rare,2020,3,2629159.0,0.0,0.0
+Crown Laborator,2020,4,2611315.0,0.0,0.0
+Nextsource Biot,2020,1,2536478.0,0.0,0.0
+Perrigo Diabete,2020,10,2489199.0,0.0,0.0
+Merz,2020,2,2461956.0,0.0,0.0
+Colgate Oral Ph,2020,7,2423347.0,0.0,0.0
+Noden-Lxo US In,2020,1,2398834.0,0.0,0.0
+"STI Pharma, LLC",2020,4,2366548.0,0.0,0.0
+"Apnar Pharma, L",2020,2,2318345.0,0.0,0.0
+Redmont Pharmac,2020,1,2287854.0,0.0,0.0
+Melinta Therape*,2020,1,2254593.0,0.0,0.0
+Fresenius Kabi*,2020,6,2219413.0,0.0,0.0
+Vertical/Avion,2020,1,2211360.0,0.0,0.0
+Slate Run Pharm*,2020,2,2199753.0,0.0,0.0
+Eyevance/Harrow,2020,2,2144620.0,0.0,0.0
+Laboratoire Hra,2020,2,2101228.0,0.0,0.0
+Teva Women's He,2020,6,2090359.0,0.0,0.0
+"Bpi Labs, LLC",2020,3,2081805.0,0.0,0.0
+Covis/Legacy Ph,2020,3,2068510.0,0.0,0.0
+Athenex Pharmac,2020,14,2023098.0,0.0,0.0
+Par-Premier Pro,2020,2,2011320.0,0.0,0.0
+Melinta Therape,2020,3,2002484.0,0.0,0.0
+Hisun Pharmaceu,2020,1,1994579.0,0.0,0.0
+Wal-Mart Stores,2020,4,1950537.0,0.0,0.0
+Woodward Pharma*,2020,1,1863347.0,0.0,0.0
+Almatica Pharma,2020,5,1832664.0,0.0,0.0
+Pfizer US Pharm*,2020,3,1832161.0,0.0,0.0
+Amneal Bioscien,2020,8,1830486.0,0.0,0.0
+Versapharm/Akor,2020,4,1810124.0,0.0,0.0
+Avkare,2020,29,1723848.0,0.0,0.0
+Key Therapeutic,2020,1,1721472.0,0.0,0.0
+Tersera Therape,2020,3,1676523.0,0.0,0.0
+Mckesson Packag,2020,22,1650504.0,0.0,0.0
+Hospira/Pfizer*,2020,7,1620641.0,0.0,0.0
+Oxford Pharmace,2020,4,1590589.0,0.0,0.0
+Ascend Therapeu,2020,2,1564431.0,0.0,0.0
+Currax Pharmace,2020,2,1541879.0,0.0,0.0
+Meitheal Pharma,2020,8,1517297.0,0.0,0.0
+Tolmar/Cosette,2020,1,1510064.0,0.0,0.0
+Avondale Pharma,2020,1,1507000.0,0.0,0.0
+AHP,2020,145,1505820.0,0.0,0.0
+Auromedics-Nova,2020,2,1460920.0,0.0,0.0
+Pfizer Labs.,2020,1,1431046.0,0.0,0.0
+Fresenius-Premi,2020,22,1427674.0,0.0,0.0
+Baxter Healthca*,2020,4,1374115.0,0.0,0.0
+Arkray USA,2020,7,1343928.0,0.0,0.0
+Meda/Mylan Spec,2020,1,1316680.0,0.0,0.0
+Alembic Pharmac*,2020,2,1306019.0,0.0,0.0
+Vertical Pharm,2020,3,1304087.0,0.0,0.0
+Neurelis Inc.,2020,1,1303028.0,0.0,0.0
+Glasshouse Phar,2020,3,1252874.0,0.0,0.0
+Yiling Pharmace,2020,8,1244637.0,0.0,0.0
+Bd Diabetes,2020,7,1229720.0,0.0,0.0
+Aquestive/Otter,2020,1,1203742.0,0.0,0.0
+Novartis*,2020,1,1176436.0,0.0,0.0
+Egalet/Zyla Lif*,2020,1,1157154.0,0.0,0.0
+Fresenius-Novap,2020,7,1153454.0,0.0,0.0
+"Celltrion USA,",2020,5,1138331.0,0.0,0.0
+Laurus Labs Lim,2020,3,1128319.0,0.0,0.0
+Cameron Pharmac,2020,1,1080095.0,0.0,0.0
+Mission Pharm.,2020,4,1077809.0,0.0,0.0
+Pfizer/Baxter,2020,1,1054737.0,0.0,0.0
+"Adma Biologics,",2020,1,1038768.0,0.0,0.0
+"Oakrum Pharma,",2020,1,1028368.0,0.0,0.0
+Apotex-Novaplus,2020,1,1028257.0,0.0,0.0
+"Profounda, Inc",2020,1,941083.0,0.0,0.0
+Vensun/Strides,2020,7,918730.0,0.0,0.0
+Ipg Pharmaceuti,2020,6,903261.0,0.0,0.0
+Teva Parenteral,2020,11,826363.0,0.0,0.0
+Par Pharmaceuti,2020,7,775188.0,0.0,0.0
+Ferring Ph Inc*,2020,1,772773.0,0.0,0.0
+Redhill Biophar,2020,1,760190.0,0.0,0.0
+Carwin Associat,2020,3,751017.0,0.0,0.0
+Global Pharm,2020,2,750414.0,0.0,0.0
+Vistapharm,2020,2,750248.0,0.0,0.0
+Qualitest,2020,1,744026.0,0.0,0.0
+Genus Lifescien,2020,1,740523.0,0.0,0.0
+H2 Pharma LLC,2020,2,738864.0,0.0,0.0
+Averitas Pharma,2020,1,730180.0,0.0,0.0
+Bioramo,2020,1,729418.0,0.0,0.0
+Alcon/Eyevance,2020,1,696344.0,0.0,0.0
+Sherwood,2020,4,689726.0,0.0,0.0
+Cypress Pharm.,2020,3,688532.0,0.0,0.0
+"Neolpharma, Inc",2020,1,685531.0,0.0,0.0
+Jacobus Pharm.,2020,1,683894.0,0.0,0.0
+Xspire/Key Ther,2020,1,655884.0,0.0,0.0
+Medtronic Minim,2020,2,645480.0,0.0,0.0
+Virtus Pharmace*,2020,1,631426.0,0.0,0.0
+Apollo/Provepha,2020,1,619531.0,0.0,0.0
+Neos Brands/Ayt,2020,2,583655.0,0.0,0.0
+Solco Healthcar*,2020,1,570805.0,0.0,0.0
+Megalith Pharma,2020,3,560303.0,0.0,0.0
+Neurocrine/Amne,2020,1,545253.0,0.0,0.0
+Solstice/Supern,2020,1,542443.0,0.0,0.0
+Heb Grocery Com,2020,2,530305.0,0.0,0.0
+Sandoz-Novaplus,2020,2,506453.0,0.0,0.0
+International M*,2020,1,503253.0,0.0,0.0
+Saol/Amneal Pha,2020,1,476631.0,0.0,0.0
+Sagent-Premierp,2020,3,475484.0,0.0,0.0
+Amerigen/Ani Ph,2020,1,472903.0,0.0,0.0
+Specialty Med,2020,5,468747.0,0.0,0.0
+Leadiant Biosci*,2020,1,451470.0,0.0,0.0
+Marlex Pharm.,2020,43,450489.0,0.0,0.0
+"Alk-Abello, Inc",2020,3,448360.0,0.0,0.0
+Austarpharma Ll,2020,3,441974.0,0.0,0.0
+"Exeltis USA, In",2020,8,439828.0,0.0,0.0
+App-Premierpro,2020,5,435183.0,0.0,0.0
+Bausch/Lacer,2020,1,429250.0,0.0,0.0
+Patrin Pharma,2020,3,411564.0,0.0,0.0
+Excellium Pharm,2020,7,404246.0,0.0,0.0
+Harris Pharm,2020,1,393301.0,0.0,0.0
+Mayne/Dr. Reddy,2020,1,391476.0,0.0,0.0
+Chiasma Inc.,2020,1,364153.0,0.0,0.0
+"Cmp Pharma, Inc",2020,4,360095.0,0.0,0.0
+Winder Laborato,2020,2,356769.0,0.0,0.0
+Rochester Pharm,2020,1,354290.0,0.0,0.0
+Jaymac Pharma,2020,1,352221.0,0.0,0.0
+Owp Pharmaceuti,2020,6,332039.0,0.0,0.0
+International M,2020,4,318910.0,0.0,0.0
+Sanofi-Premierp,2020,1,313229.0,0.0,0.0
+BMS/H2 Pharma L,2020,2,298195.0,0.0,0.0
+Wraser Pharma,2020,1,296947.0,0.0,0.0
+Aprecia/Prasco,2020,1,287928.0,0.0,0.0
+Leader,2020,4,274033.0,0.0,0.0
+Tetraphase Phar,2020,1,271814.0,0.0,0.0
+Claris/Baxter,2020,5,270353.0,0.0,0.0
+Avion Pharmaceu,2020,5,267107.0,0.0,0.0
+Can-Am/Access C,2020,6,266180.0,0.0,0.0
+Aiping Pharmace,2020,4,263359.0,0.0,0.0
+Sandoz-Premier,2020,2,263108.0,0.0,0.0
+Hospira-Novaplu,2020,6,259983.0,0.0,0.0
+"Mikart, Inc",2020,1,255576.0,0.0,0.0
+"Almaject, Inc",2020,1,253922.0,0.0,0.0
+Impax/Amneal,2020,1,251081.0,0.0,0.0
+Viona Pharmaceu*,2020,2,249069.0,0.0,0.0
+Ohm Labs.,2020,1,248346.0,0.0,0.0
+Rugby,2020,1,243498.0,0.0,0.0
+Medicure Intern,2020,1,240641.0,0.0,0.0
+Sam'S West Inc,2020,4,225759.0,0.0,0.0
+Zogenix/UCB Pha,2020,1,225197.0,0.0,0.0
+Lupin Pharmaceu*,2020,1,222367.0,0.0,0.0
+GSK/Bavarian No,2020,1,221881.0,0.0,0.0
+Rite Aid Corp.,2020,3,218705.0,0.0,0.0
+Azurity/Carnegi,2020,1,210653.0,0.0,0.0
+West-Ward-Novap,2020,5,210191.0,0.0,0.0
+Medimetriks Pha,2020,7,209430.0,0.0,0.0
+Medunik USA,2020,1,198709.0,0.0,0.0
+Edwards Pharm.,2020,1,191290.0,0.0,0.0
+Sky Pharmaceuti,2020,6,187527.0,0.0,0.0
+Med.Plastic Dev,2020,3,184965.0,0.0,0.0
+Sheffield Pharm,2020,2,181414.0,0.0,0.0
+Nomax Inc,2020,1,173941.0,0.0,0.0
+Teva-Novaplus,2020,1,164941.0,0.0,0.0
+Delta Hi-Tech,2020,7,161357.0,0.0,0.0
+Smg Pharmaceuti,2020,1,160650.0,0.0,0.0
+Hospira-Novaplu*,2020,1,157917.0,0.0,0.0
+Hi-Tech/Akorn C*,2020,1,154054.0,0.0,0.0
+Mylan Instituti*,2020,4,153976.0,0.0,0.0
+Larken Labs,2020,5,150724.0,0.0,0.0
+Ironshore Pharm,2020,1,147850.0,0.0,0.0
+Beach Products,2020,2,147721.0,0.0,0.0
+Sm-Strategic So,2020,2,146353.0,0.0,0.0
+Fosun Pharma Us,2020,5,142538.0,0.0,0.0
+Amerisource-Gnp,2020,3,141266.0,0.0,0.0
+Pharmacy Value,2020,2,141051.0,0.0,0.0
+Dusa/Sun Pharma,2020,1,140395.0,0.0,0.0
+"Gsms, Inc.",2020,22,127773.0,0.0,0.0
+Becton Dickinso,2020,10,125274.0,0.0,0.0
+Tersera/Pangea,2020,1,122570.0,0.0,0.0
+Hosp/Pfiz-Premi,2020,1,121531.0,0.0,0.0
+Lupin/Evofem,2020,1,121421.0,0.0,0.0
+"Civica, Inc.",2020,3,119394.0,0.0,0.0
+Quagen Pharmace,2020,2,118539.0,0.0,0.0
+Wyeth-Prepr/Pfi,2020,1,116596.0,0.0,0.0
+Piramal Critica,2020,2,116029.0,0.0,0.0
+Allegis Pharmac,2020,2,111164.0,0.0,0.0
+Medicore,2020,4,108381.0,0.0,0.0
+Acerus Pharma,2020,1,107433.0,0.0,0.0
+Greer Laborator,2020,1,103770.0,0.0,0.0
+Dynarex Corp.,2020,4,100050.0,0.0,0.0
+Epi Health LLC,2020,1,96063.0,0.0,0.0
+Pfizer-Novaplus,2020,3,95519.0,0.0,0.0
+"Duchesnay USA,",2020,2,93080.0,0.0,0.0
+B.Braun*,2020,1,92244.0,0.0,0.0
+Facet Technolog,2020,1,89879.0,0.0,0.0
+Fosun Pharma Us*,2020,1,89222.0,0.0,0.0
+Parapro LLC,2020,1,82555.0,0.0,0.0
+Heron Therapeut,2020,2,77665.0,0.0,0.0
+Covidien/Kendal,2020,7,74117.0,0.0,0.0
+Valneva,2020,1,72329.0,0.0,0.0
+Ranbaxy Pharmac,2020,10,71919.0,0.0,0.0
+Nalpropion/Curr,2020,1,71732.0,0.0,0.0
+Royal Pharmaceu,2020,3,69487.0,0.0,0.0
+Wallace/Mylan*,2020,1,64125.0,0.0,0.0
+Journey Medical,2020,1,62950.0,0.0,0.0
+CVS,2020,3,62328.0,0.0,0.0
+Nova Laboratori,2020,1,61435.0,0.0,0.0
+3M Espe Dental,2020,1,58282.0,0.0,0.0
+Galt Pharmaceut,2020,1,57030.0,0.0,0.0
+Avet-Premierpro,2020,3,55094.0,0.0,0.0
+Sircle Laborato,2020,1,54019.0,0.0,0.0
+Covidien,2020,3,50731.0,0.0,0.0
+Pfizer-Premierp,2020,1,48059.0,0.0,0.0
+Vista Pharmaceu,2020,1,47538.0,0.0,0.0
+Retractable Tec,2020,2,47458.0,0.0,0.0
+"Afaxys, Inc.",2020,8,42905.0,0.0,0.0
+Exela Pharma Sc,2020,2,41823.0,0.0,0.0
+Hm-Strategic So,2020,1,39247.0,0.0,0.0
+Abbvie US LLC*,2020,1,38403.0,0.0,0.0
+Bi-Coastal Phar,2020,7,37266.0,0.0,0.0
+Phar-Prep/Pfize,2020,3,37115.0,0.0,0.0
+Avpak,2020,16,32728.0,0.0,0.0
+West-Ward-Premi,2020,2,32298.0,0.0,0.0
+Xlcare Pharmace,2020,1,29722.0,0.0,0.0
+One Pharmaceuti,2020,6,28567.0,0.0,0.0
+Puretek Corpora,2020,3,28034.0,0.0,0.0
+Cycle Pharmaceu,2020,1,26872.0,0.0,0.0
+Fresenius-Premi*,2020,2,26764.0,0.0,0.0
+Ingenus Pharmac*,2020,1,26390.0,0.0,0.0
+Ranbaxy Pharma,2020,1,25803.0,0.0,0.0
+Dash/Natco Phar,2020,2,23618.0,0.0,0.0
+Meitheal-Premie,2020,1,23241.0,0.0,0.0
+Sebela/Legacy P*,2020,1,22767.0,0.0,0.0
+"Almaject, Inc*",2020,1,22611.0,0.0,0.0
+Banner Life Sci,2020,1,22576.0,0.0,0.0
+Vyne/Journey,2020,1,21424.0,0.0,0.0
+Sagent-Novaplus,2020,2,18545.0,0.0,0.0
+Grifols,2020,1,16339.0,0.0,0.0
+Athenex Pharmac*,2020,1,16328.0,0.0,0.0
+Teva-Premierpro,2020,1,15717.0,0.0,0.0
+Caraco Pharm,2020,2,15404.0,0.0,0.0
+Int'L Ethical,2020,1,14861.0,0.0,0.0
+Medstone Pharma,2020,2,14311.0,0.0,0.0
+Seton Pharmaceu*,2020,1,13569.0,0.0,0.0
+Banner Pharmaca,2020,1,11636.0,0.0,0.0
+Medecor Pharma,2020,1,10963.0,0.0,0.0
+Arise Pharmaceu,2020,1,10819.0,0.0,0.0
+Fougera,2020,1,10581.0,0.0,0.0
+US Pharmaceutic,2020,1,10320.0,0.0,0.0
+Noble Pharmaceu*,2020,1,9721.0,0.0,0.0
+Centurion Labs,2020,1,9542.0,0.0,0.0
+Kmm Pharmaceuti,2020,1,9190.0,0.0,0.0
+Solaris Pharma,2020,1,8447.0,0.0,0.0
+Samson Medical,2020,1,7485.0,0.0,0.0
+Polygen Pharmac,2020,2,7276.0,0.0,0.0
+Fifty50 Pharmac,2020,2,7218.0,0.0,0.0
+"Sdi USA, Inc.",2020,2,6792.0,0.0,0.0
+International L,2020,7,6523.0,0.0,0.0
+Medicine Shop,2020,1,6011.0,0.0,0.0
+Sancilio & Comp,2020,1,5492.0,0.0,0.0
+Paragon/Bausch,2020,1,5376.0,0.0,0.0
+Sagent Pharmace*,2020,2,5344.0,0.0,0.0
+Alcon Surgical,2020,1,4792.0,0.0,0.0
+Acella Pharmace*,2020,1,4716.0,0.0,0.0
+Baxter-Premierp,2020,1,4382.0,0.0,0.0
+Bd Medical Surg,2020,3,4262.0,0.0,0.0
+Methapharm Inc,2020,2,4169.0,0.0,0.0
+Pd-Rx Pharm,2020,5,4133.0,0.0,0.0
+Rite Aid-Bd,2020,1,4038.0,0.0,0.0
+Metcure Pharmac,2020,1,3359.0,0.0,0.0
+Method Pharmace*,2020,1,3236.0,0.0,0.0
+J&J Cons/Kenvue,2020,1,3096.0,0.0,0.0
+Whele LLC,2020,2,2875.0,0.0,0.0
+AHP*,2020,1,2835.0,0.0,0.0
+Exel Int'L Inc.,2020,2,2817.0,0.0,0.0
+Nextgen Pharmac,2020,1,2726.0,0.0,0.0
+Select Brand,2020,1,2544.0,0.0,0.0
+Safecor Health,2020,1,2531.0,0.0,0.0
+Aphena Pharma S,2020,2,2521.0,0.0,0.0
+Chain Drug,2020,1,2513.0,0.0,0.0
+Alivio Medical,2020,3,2461.0,0.0,0.0
+Precision Dose,2020,1,2417.0,0.0,0.0
+Landmark Supply,2020,1,2273.0,0.0,0.0
+Acrotech Biopha,2020,1,2260.0,0.0,0.0
+Prodigy Diabete,2020,1,1954.0,0.0,0.0
+Sydon Labs LLC,2020,1,1743.0,0.0,0.0
+Cephazone Pharm*,2020,1,1658.0,0.0,0.0
+Amer. Regent*,2020,1,1509.0,0.0,0.0
+Athenex-Novaplu,2020,1,1495.0,0.0,0.0
+Altaire Pharm,2020,2,1405.0,0.0,0.0
+Cambridge Thera,2020,3,1382.0,0.0,0.0
+Bryant Ranch Pr,2020,2,1342.0,0.0,0.0
+Dinorio Medical,2020,1,1298.0,0.0,0.0
+Biomes Pharmace,2020,2,1270.0,0.0,0.0
+Fresenius-Novap*,2020,1,1032.0,0.0,0.0
+Repharm LLC,2020,1,896.0,0.0,0.0
+Virtue Rx,2020,1,854.0,0.0,0.0
+Laser Pharmaceu,2020,1,774.0,0.0,0.0
+Mylan/Premierpr,2020,1,757.0,0.0,0.0
+Artsana Spa,2020,1,726.0,0.0,0.0
+"Entera Health,",2020,1,665.0,0.0,0.0
+Meijer Inc.,2020,1,636.0,0.0,0.0
+Platinum Ventur,2020,1,528.0,0.0,0.0
+Pharmaceutica N,2020,1,483.0,0.0,0.0
+Terumo,2020,1,426.0,0.0,0.0
+Belcher Pharmac,2020,2,425.0,0.0,0.0
+Kroger Co,2020,2,372.0,0.0,0.0
+Rx Elite,2020,1,267.0,0.0,0.0
+American Antibi,2020,1,177.0,0.0,0.0
+"Gsms, Inc.*",2020,1,158.0,0.0,0.0
+West-Ward/Hi-No,2020,1,120.0,0.0,0.0
+BMS Primarycare,2021,16,13573295150.0,0.0,0.0
+Novo Nordisk,2021,36,11751083202.0,4909204610.0,0.4178
+Boehringer Ing.,2021,21,10533350636.0,0.0,0.0
+Eli Lilly & Co.,2021,49,10019331055.0,4702174724.0,0.4693
+Glaxosmithkline,2021,35,8758333368.0,0.0,0.0
+Janssen Pharm.,2021,18,8218604957.0,0.0,0.0
+Abbvie US LLC,2021,30,7771667699.0,0.0,0.0
+Celgene/BMS,2021,8,7722248674.0,0.0,0.0
+Astrazeneca,2021,28,7680330374.0,417232130.0,0.0543
+Sanofi-Aventis,2021,28,6727717719.0,165620858.0,0.0246
+Merck Sharp & D,2021,36,5803023719.0,0.0,0.0
+Allergan Inc.,2021,33,5534546712.0,0.0,0.0
+Gilead Sciences,2021,19,5392184904.0,0.0,0.0
+Novartis,2021,48,5220501371.0,0.0,0.0
+Pfizer US Pharm,2021,53,4736451031.0,0.0,0.0
+Astellas Pharma,2021,8,4486629363.0,0.0,0.0
+Amgen,2021,25,3930061499.0,0.0,0.0
+"Pharmacyclics,",2021,1,3150225810.0,0.0,0.0
+Teva USA,2021,210,2472974926.0,0.0,0.0
+Aurobindo Pharm,2021,207,2421753264.0,0.0,0.0
+Amneal Pharmace,2021,188,2211057821.0,0.0,0.0
+Takeda Pharmace,2021,23,2131666094.0,0.0,0.0
+Viiv Healthcare,2021,14,1927078026.0,0.0,0.0
+Mylan,2021,139,1883842701.0,0.0,0.0
+Janssen Biotech*,2021,2,1852734035.0,0.0,0.0
+"Genentech, Inc.",2021,29,1537027849.0,0.0,0.0
+Incyte Corporat,2021,3,1511229822.0,0.0,0.0
+Lupin Pharmaceu,2021,118,1496775522.0,0.0,0.0
+Zydus Pharmaceu,2021,129,1437197018.0,0.0,0.0
+Sunovion-Sumito,2021,1,1366288474.0,0.0,0.0
+Dr.Reddy'S Lab,2021,124,1363025698.0,0.0,0.0
+Biogen-Idec,2021,7,1234258521.0,0.0,0.0
+Apotex Corp,2021,92,1223306732.0,0.0,0.0
+"Bayer,Pharm Div",2021,20,1121962827.0,0.0,0.0
+Janssen Product,2021,9,1075578281.0,0.0,0.0
+Sandoz,2021,145,1075490583.0,0.0,0.0
+Janssen Biotech,2021,8,1069694161.0,0.0,0.0
+Otsuka America,2021,6,1008148769.0,0.0,0.0
+Accord Healthca,2021,68,992199855.0,0.0,0.0
+Mallinck-Specgx,2021,27,986897407.0,0.0,0.0
+UCB Pharma*,2021,3,982840706.0,0.0,0.0
+Salix Pharmaceu,2021,11,980574927.0,0.0,0.0
+Neurocrine Bios,2021,2,923774598.0,0.0,0.0
+Glenmark Pharma,2021,112,914892575.0,0.0,0.0
+"Cipla USA, Inc.",2021,72,910273744.0,0.0,0.0
+Actelion Pharma,2021,4,891238360.0,0.0,0.0
+Ascend Laborato,2021,71,874590036.0,0.0,0.0
+Amarin Pharma I,2021,1,831994328.0,0.0,0.0
+Camber Pharmace,2021,91,813313788.0,0.0,0.0
+Northstar Rx Ll,2021,143,787232647.0,0.0,0.0
+Actavis/Teva,2021,149,774116861.0,0.0,0.0
+Rising Pharm,2021,128,669265668.0,0.0,0.0
+"Exelixis, Inc.",2021,2,668601960.0,0.0,0.0
+Grifols Therape,2021,5,648737292.0,0.0,0.0
+CSL Behring LLC,2021,5,631195809.0,0.0,0.0
+Amgen USA Inc.,2021,3,624354021.0,0.0,0.0
+Actelion Pharma*,2021,1,614909881.0,0.0,0.0
+Vertex Pharmace,2021,4,612009948.0,0.0,0.0
+Eisai Inc.,2021,6,601588051.0,0.0,0.0
+"Emd Serono, Inc",2021,6,584101569.0,0.0,0.0
+Horizon/Amgen,2021,9,566180296.0,0.0,0.0
+Par Pharm.,2021,72,563664814.0,0.0,0.0
+Prasco Labs,2021,36,561865571.0,0.0,0.0
+Baxalta US Inc.,2021,5,561794126.0,0.0,0.0
+Teva Neuroscien,2021,2,559533184.0,0.0,0.0
+Torrent Pharmac,2021,43,552627156.0,0.0,0.0
+Forest/Allergan,2021,8,535849794.0,0.0,0.0
+West-Ward/Hikma,2021,102,530866760.0,0.0,0.0
+Purdue Pharma L,2021,3,510503912.0,0.0,0.0
+Novadoz Pharmac,2021,19,473041434.0,0.0,0.0
+Sun Pharmaceuti,2021,70,472682352.0,0.0,0.0
+Acadia Pharmace,2021,1,470863042.0,0.0,0.0
+Sun Pharma Glob,2021,48,457838002.0,0.0,0.0
+Ajanta Pharma L,2021,35,444792072.0,0.0,0.0
+Alexion Pharmac,2021,3,440984654.0,0.0,0.0
+Jazz Pharmaceut,2021,4,433864026.0,0.0,0.0
+Taro Pharm USA,2021,77,408147033.0,0.0,0.0
+Greenstone LLC.,2021,55,405396132.0,0.0,0.0
+Solco Healthcar,2021,40,399026795.0,0.0,0.0
+Bausch & Lomb I,2021,41,397940065.0,0.0,0.0
+Alvogen Inc,2021,25,392888871.0,0.0,0.0
+Fresenius Medic,2021,1,380608096.0,0.0,0.0
+Alembic Pharmac,2021,73,370474691.0,0.0,0.0
+Collegium Pharm,2021,3,358384096.0,0.0,0.0
+Ingenus Pharmac,2021,31,353694972.0,0.0,0.0
+UCB Pharma,2021,5,353617825.0,0.0,0.0
+Genzyme,2021,10,352390540.0,0.0,0.0
+Breckenridge,2021,33,345433367.0,0.0,0.0
+Bd Diabetes/Emb,2021,22,327901094.0,0.0,0.0
+Macleods Pharma,2021,56,324919014.0,0.0,0.0
+Lannett Co. Inc,2021,65,317751961.0,0.0,0.0
+Pfizer/Viatris,2021,26,316912603.0,0.0,0.0
+Unichem Pharmac,2021,36,305737989.0,0.0,0.0
+Upsher-Smith La,2021,31,300800336.0,0.0,0.0
+Wyeth/Pfizer*,2021,1,291232583.0,0.0,0.0
+Alcon Laborator,2021,7,283064924.0,0.0,0.0
+Alkermes Inc,2021,4,278612634.0,0.0,0.0
+Oceanside Pharm,2021,43,276478451.0,0.0,0.0
+"Dompe US, Inc",2021,1,274796161.0,0.0,0.0
+Novartis/Bausch,2021,1,261124341.0,0.0,0.0
+Padagis,2021,74,256336137.0,0.0,0.0
+Shire US Inc.,2021,12,247161463.0,0.0,0.0
+Bausch Health U,2021,44,242810028.0,0.0,0.0
+Regeneron Pharm,2021,4,227212792.0,0.0,0.0
+Vanda Pharmaceu,2021,2,226086751.0,0.0,0.0
+Bio Products La,2021,2,224476444.0,0.0,0.0
+Ani Pharmaceuti,2021,47,216431350.0,0.0,0.0
+Kowa Pharmaceut,2021,1,206236202.0,0.0,0.0
+Sumitomo Pharma,2021,4,204413261.0,0.0,0.0
+Keryx Biopharma,2021,1,199110901.0,0.0,0.0
+Biocon Pharma I,2021,8,197719985.0,0.0,0.0
+Kremers/Lannett,2021,14,197662212.0,0.0,0.0
+Dyax Corp./Shir,2021,2,194791797.0,0.0,0.0
+Octapharma USA,2021,3,193723948.0,0.0,0.0
+Sciegen Pharmac,2021,28,193669345.0,0.0,0.0
+Zydus Pharmaceu*,2021,4,190072167.0,0.0,0.0
+Avanir Pharmace,2021,1,187531133.0,0.0,0.0
+Bluepoint Labor,2021,71,186227578.0,0.0,0.0
+Rhodes Pharmace,2021,19,177506533.0,0.0,0.0
+United Therap,2021,4,177337509.0,0.0,0.0
+Astrazeneca/Pra,2021,1,176886783.0,0.0,0.0
+Strides Pharma,2021,40,175621670.0,0.0,0.0
+Avet Pharmaceut,2021,54,173735939.0,0.0,0.0
+Granules Pharma,2021,15,173149142.0,0.0,0.0
+Slate Run Pharm,2021,16,171746968.0,0.0,0.0
+Taiho Oncology,2021,2,170407948.0,0.0,0.0
+Corcept Therape,2021,1,165795595.0,0.0,0.0
+Smith&n/United,2021,2,164546751.0,0.0,0.0
+Lundbeck Inc.,2021,5,154683858.0,0.0,0.0
+Mayne Pharma In,2021,49,154374425.0,0.0,0.0
+Jubilant Cadist,2021,21,152614307.0,0.0,0.0
+"Micro Labs USA,",2021,31,150170030.0,0.0,0.0
+Array/Pfizer,2021,2,149450466.0,0.0,0.0
+Indivior Inc.,2021,3,147349764.0,0.0,0.0
+Kedrion Biophar,2021,2,146376737.0,0.0,0.0
+Qualitest/Par P,2021,18,146177625.0,0.0,0.0
+Nestle Nutritio,2021,2,145164431.0,0.0,0.0
+Teva Specialty,2021,11,138969152.0,0.0,0.0
+"Radius Health,",2021,1,137835466.0,0.0,0.0
+Pharmacia-Upjhn,2021,37,136933411.0,0.0,0.0
+"KVK-Tech, Inc.",2021,22,136930706.0,0.0,0.0
+Fresenius Kabi,2021,85,132883216.0,0.0,0.0
+Legacy Pharmace,2021,25,131039216.0,0.0,0.0
+Pacific/Greenst,2021,8,128331074.0,0.0,0.0
+Glaxosmithkline*,2021,2,128052168.0,0.0,0.0
+Epic Pharma LLC,2021,42,127130858.0,0.0,0.0
+"Trupharma, LLC.",2021,20,125775361.0,0.0,0.0
+Insulet Corpora,2021,2,124097789.0,0.0,0.0
+"Genentech, Inc.*",2021,1,123904981.0,0.0,0.0
+Teva USA*,2021,4,123066310.0,0.0,0.0
+Roxane/West-War,2021,43,122881257.0,0.0,0.0
+Biodel/Collegiu,2021,1,121461132.0,0.0,0.0
+Braintree/Sebel,2021,4,120229112.0,0.0,0.0
+Leading Pharma,2021,18,118621604.0,0.0,0.0
+Biohaven/Pfizer,2021,1,118402787.0,0.0,0.0
+Intercept Pharm,2021,1,116167277.0,0.0,0.0
+Arbor/Azurity,2021,11,110574668.0,0.0,0.0
+Asegua Therapeu,2021,2,109762440.0,0.0,0.0
+Upsher Smith La,2021,13,107520987.0,0.0,0.0
+"Vifor Pharma, I",2021,1,105568566.0,0.0,0.0
+Perrigo/Padagis,2021,40,105128188.0,0.0,0.0
+Insmed Incorpor,2021,1,102789694.0,0.0,0.0
+Tris Pharma Inc,2021,15,102088401.0,0.0,0.0
+Winthrop US,2021,8,97491398.0,0.0,0.0
+Salix Pharmaceu*,2021,1,95717741.0,0.0,0.0
+US World/Supern,2021,2,94821144.0,0.0,0.0
+Redhill/Valinor,2021,1,93535593.0,0.0,0.0
+Catalyst Pharma,2021,1,92703276.0,0.0,0.0
+Caraco/Sun Phar,2021,14,89005660.0,0.0,0.0
+Sanofi/Regenero,2021,1,88201405.0,0.0,0.0
+Supernus Pharma,2021,3,87018532.0,0.0,0.0
+Seagen/Pfizer,2021,3,85621591.0,0.0,0.0
+Lifestar Pharma,2021,9,84338623.0,0.0,0.0
+"Beigene USA, In",2021,1,82575005.0,0.0,0.0
+Hi-Tech/Akorn C,2021,27,81795364.0,0.0,0.0
+Fougera/Sandoz,2021,30,81579836.0,0.0,0.0
+Acorda/Merz,2021,2,81098862.0,0.0,0.0
+Edenbridge/Dexc,2021,12,80547679.0,0.0,0.0
+Wyeth/Pfizer,2021,9,78516896.0,0.0,0.0
+Twi/Upsher,2021,10,77589003.0,0.0,0.0
+Mylan Sp-Viatri,2021,24,77290867.0,0.0,0.0
+Abbvie US LLC*,2021,2,76359897.0,0.0,0.0
+Endo Pharm Inc.,2021,5,72891199.0,0.0,0.0
+Supernus/Adamas,2021,2,71763847.0,0.0,0.0
+Novitium/Ani Ph,2021,22,71222712.0,0.0,0.0
+West-Ward/Hikma*,2021,9,70862381.0,0.0,0.0
+Daiichi Sankyo/,2021,4,70726231.0,0.0,0.0
+Novartis/Sandoz,2021,12,70096894.0,0.0,0.0
+"Pai Holding, Ll",2021,33,69867561.0,0.0,0.0
+Karyopharm Ther,2021,1,69551732.0,0.0,0.0
+"Xiromed, LLC",2021,29,68940867.0,0.0,0.0
+Camber Pharmace*,2021,2,68717653.0,0.0,0.0
+Bionpharma Inc.,2021,23,68678819.0,0.0,0.0
+Allergan/Botox,2021,1,68468938.0,0.0,0.0
+Apotex Corp*,2021,6,68068051.0,0.0,0.0
+Astellas Pharma*,2021,2,66322068.0,0.0,0.0
+Ohm-Sun Pharmac,2021,8,66309787.0,0.0,0.0
+Global Blood Th,2021,1,66140617.0,0.0,0.0
+Mitsubishi Tana,2021,2,64950859.0,0.0,0.0
+Clovis/Pharmaan,2021,1,64385480.0,0.0,0.0
+Encube Ethicals,2021,12,63890442.0,0.0,0.0
+Adapt Pharma In,2021,1,63707064.0,0.0,0.0
+Santarus Inc/Sa,2021,4,59081145.0,0.0,0.0
+Akorn Inc.,2021,29,57509946.0,0.0,0.0
+Simple Diagnost,2021,5,56614916.0,0.0,0.0
+Harmony Bioscie,2021,1,55827154.0,0.0,0.0
+Auxilium/Endo P,2021,4,55792497.0,0.0,0.0
+Mylan*,2021,4,54992620.0,0.0,0.0
+Biomarin Pharma,2021,4,54746006.0,0.0,0.0
+Nivagen Pharmac,2021,27,51391661.0,0.0,0.0
+Merck Sharp & D*,2021,3,50729312.0,0.0,0.0
+Aci Healthcare,2021,10,50489258.0,0.0,0.0
+Pharming Health,2021,1,50470746.0,0.0,0.0
+Somerset Therap,2021,16,48557671.0,0.0,0.0
+Cosette Pharmac,2021,21,48040925.0,0.0,0.0
+Ipsen Biopharma,2021,3,47841661.0,0.0,0.0
+Baxter Healthca,2021,53,47561451.0,0.0,0.0
+Intra-Cellular,2021,1,47511498.0,0.0,0.0
+Nostrum Laborat,2021,14,46850202.0,0.0,0.0
+Qol Medical,2021,1,46624899.0,0.0,0.0
+Viona Pharmaceu,2021,14,46139814.0,0.0,0.0
+Ranbaxy/Sun Pha,2021,18,45851519.0,0.0,0.0
+Eugia US LLC,2021,38,42139004.0,0.0,0.0
+"Cephalon,Inc.-T",2021,8,41493067.0,0.0,0.0
+Mannkind Corpor,2021,4,40563025.0,0.0,0.0
+Tagi Pharma,2021,11,40279292.0,0.0,0.0
+Opko Pharmaceut,2021,1,39639508.0,0.0,0.0
+"Kyowa Kirin, In",2021,3,39255064.0,0.0,0.0
+Covis Pharma,2021,6,39043238.0,0.0,0.0
+Bayshore Pharma,2021,14,39042412.0,0.0,0.0
+Mylan Instituti,2021,81,38814498.0,0.0,0.0
+Theratechnologi,2021,2,37627387.0,0.0,0.0
+Deciphera Pharm,2021,1,36976955.0,0.0,0.0
+Home Aide Diagn,2021,13,36890510.0,0.0,0.0
+Hikma Specialty,2021,1,36530092.0,0.0,0.0
+Carlsbad Tech,2021,9,36237425.0,0.0,0.0
+Concordia Pharm,2021,9,35051264.0,0.0,0.0
+"Akarx, Inc.",2021,1,34706105.0,0.0,0.0
+Virtus Pharmace,2021,13,34220807.0,0.0,0.0
+TWI Pharmaceuti,2021,7,34121415.0,0.0,0.0
+Rising Pharm*,2021,3,33824663.0,0.0,0.0
+Esperion Therap,2021,2,33230629.0,0.0,0.0
+Teligent Pharma,2021,11,32561735.0,0.0,0.0
+Sk Life Science,2021,1,32547978.0,0.0,0.0
+Foxland Pharmac,2021,2,32256378.0,0.0,0.0
+Sigmapharm Labo,2021,11,31847838.0,0.0,0.0
+Puma Biotechnol,2021,1,30227649.0,0.0,0.0
+Accord Healthca*,2021,2,28855149.0,0.0,0.0
+Trigen Laborato,2021,12,27879433.0,0.0,0.0
+"Orexo US, Inc.",2021,1,27785931.0,0.0,0.0
+Hikma Pharmaceu,2021,9,27609916.0,0.0,0.0
+Amryt/Chiesi,2021,2,27396500.0,0.0,0.0
+Organon LLC,2021,21,27103399.0,0.0,0.0
+Travere Therape,2021,2,26756665.0,0.0,0.0
+Biocryst Pharma,2021,1,26481757.0,0.0,0.0
+Taro Pharm USA*,2021,3,26402983.0,0.0,0.0
+Sarepta Therape,2021,3,25823426.0,0.0,0.0
+Scilex Pharmace,2021,1,25768122.0,0.0,0.0
+Hospira/Pfizer,2021,72,25610600.0,0.0,0.0
+Northstar Rx Ll*,2021,5,25528691.0,0.0,0.0
+Rigel Pharmaceu,2021,1,25300768.0,0.0,0.0
+Wockhardt USA L,2021,13,24988851.0,0.0,0.0
+Ultragenyx/Kyow,2021,1,24890865.0,0.0,0.0
+Morton Grove Ph,2021,23,24245609.0,0.0,0.0
+Amneal Pharmace*,2021,4,23927411.0,0.0,0.0
+"Htl-Strefa, S.A",2021,7,23911332.0,0.0,0.0
+Ultimed Inc,2021,14,23819825.0,0.0,0.0
+Dista Labs,2021,1,23665005.0,0.0,0.0
+Astrazeneca/H2,2021,2,23651074.0,0.0,0.0
+Paratek Pharmac*,2021,1,23584013.0,0.0,0.0
+Dr.Reddy'S Lab*,2021,2,23521743.0,0.0,0.0
+"Chiesi USA, Inc",2021,4,23148133.0,0.0,0.0
+Sagent Pharmace,2021,38,22510649.0,0.0,0.0
+Aveo Pharmaceut,2021,1,22459910.0,0.0,0.0
+Eywa Pharma Inc,2021,13,22399741.0,0.0,0.0
+Teva Pharm,2021,2,22322304.0,0.0,0.0
+Amicus Therapeu,2021,1,22136474.0,0.0,0.0
+Sobi-Swedish Or,2021,2,21832333.0,0.0,0.0
+Kadmon/Sanofi-A,2021,1,21356248.0,0.0,0.0
+Be Pharmaceutic,2021,2,21175488.0,0.0,0.0
+Novo Nordisk-Wa,2021,10,20904242.0,0.0,0.0
+Ibsa Pharma Inc,2021,4,19906837.0,0.0,0.0
+Alnylam Pharmac,2021,2,19480517.0,0.0,0.0
+Cosette Pharmac*,2021,2,19273589.0,0.0,0.0
+Xeris Pharmaceu,2021,4,19247865.0,0.0,0.0
+Greenstone/Pras,2021,6,19234125.0,0.0,0.0
+Akcea Therapeut,2021,1,19232797.0,0.0,0.0
+Travere/Mirum P,2021,1,18964677.0,0.0,0.0
+Shire/Takeda Ph,2021,1,18713913.0,0.0,0.0
+Patriot Pharmac,2021,6,18543533.0,0.0,0.0
+Glenmark Pharma*,2021,1,18522843.0,0.0,0.0
+Astrazeneca/Cov,2021,2,18365652.0,0.0,0.0
+Sandoz*,2021,5,18300713.0,0.0,0.0
+Time-Cap Labs,2021,6,18233469.0,0.0,0.0
+Almatica Pharma,2021,10,18072104.0,0.0,0.0
+Oceanside Pharm*,2021,1,17967544.0,0.0,0.0
+Bayer Inc.,2021,1,17432265.0,0.0,0.0
+Mutual Pharm Co,2021,17,17389178.0,0.0,0.0
+Eli Lilly & Co.*,2021,1,17331354.0,0.0,0.0
+Chartwell Rx Ll,2021,15,16871534.0,0.0,0.0
+"Solubiomix, LLC",2021,2,16861272.0,0.0,0.0
+Novartis/Harrow,2021,2,16336753.0,0.0,0.0
+Sun Pharmaceuti*,2021,2,16094699.0,0.0,0.0
+Galderma Labora,2021,9,15876471.0,0.0,0.0
+Amphastar Pharm,2021,3,15836154.0,0.0,0.0
+Bausch Health U*,2021,1,15748332.0,0.0,0.0
+Aptalis/Allerga,2021,6,15621012.0,0.0,0.0
+Blueprint Medic,2021,1,15536747.0,0.0,0.0
+X-Gen Pharmaceu,2021,10,15521905.0,0.0,0.0
+"Medexus Pharma,",2021,1,15516396.0,0.0,0.0
+Eci Pharmaceuti,2021,8,14954760.0,0.0,0.0
+Ani Pharmaceuti*,2021,1,14866328.0,0.0,0.0
+Padagis*,2021,1,14657217.0,0.0,0.0
+Sanofi-Pasteur,2021,12,14317434.0,0.0,0.0
+HLS Therapeutic,2021,1,14076535.0,0.0,0.0
+Sun Pharma Glob*,2021,1,13974625.0,0.0,0.0
+Recordati Rare,2021,4,13910717.0,0.0,0.0
+Westminster Pha,2021,30,13689155.0,0.0,0.0
+Mylan/Archis Ph,2021,2,13151540.0,0.0,0.0
+Ferring Ph Inc,2021,4,13136573.0,0.0,0.0
+Owen Mumford Us,2021,9,12957643.0,0.0,0.0
+Xttrium Labs.,2021,1,12836190.0,0.0,0.0
+App/Fresenius K,2021,37,12707437.0,0.0,0.0
+Vistapharm/Pai,2021,15,12623652.0,0.0,0.0
+Provell Pharmac,2021,1,12132041.0,0.0,0.0
+"Optinose US, In",2021,1,11979404.0,0.0,0.0
+Oxford Pharmace,2021,7,11956002.0,0.0,0.0
+Acella Pharmace,2021,12,11934685.0,0.0,0.0
+Eyevance/Harrow,2021,4,11731517.0,0.0,0.0
+Forte Bio-Pharm,2021,2,11686124.0,0.0,0.0
+Leo Pharma Inc.,2021,3,11671983.0,0.0,0.0
+GSK/Woodward Ph,2021,2,11365932.0,0.0,0.0
+Vitruvias Thera,2021,4,11232197.0,0.0,0.0
+"Cmp Pharma, Inc*",2021,1,11135633.0,0.0,0.0
+Akorn Inc.*,2021,2,11065837.0,0.0,0.0
+Method Pharmace,2021,12,10966920.0,0.0,0.0
+Helsinn Therape,2021,3,10949332.0,0.0,0.0
+Verity Pharmace,2021,1,10920256.0,0.0,0.0
+Antares Pharma,2021,1,10820825.0,0.0,0.0
+Allison Medical,2021,10,10752072.0,0.0,0.0
+"Daiichi Sankyo,",2021,3,10719311.0,0.0,0.0
+Almatica/Upsher,2021,5,10708021.0,0.0,0.0
+Noven Therapeut,2021,5,10606164.0,0.0,0.0
+Biodelivery Sci,2021,1,10478630.0,0.0,0.0
+Shionogi Pharma,2021,4,10315664.0,0.0,0.0
+Assertio Therap,2021,2,10254042.0,0.0,0.0
+Jazz/Axsome,2021,1,10241349.0,0.0,0.0
+Major Pharmaceu,2021,172,10186321.0,0.0,0.0
+Xellia Pharmace,2021,8,10061097.0,0.0,0.0
+Orphan Europe/R,2021,2,9656753.0,0.0,0.0
+BMS-Abraxis Bio,2021,1,9534885.0,0.0,0.0
+"Almirall, LLC",2021,7,9200204.0,0.0,0.0
+Global Diabetic,2021,9,9180484.0,0.0,0.0
+Allergan/Abbvie,2021,3,9093893.0,0.0,0.0
+Greenstone LLC.*,2021,1,9084283.0,0.0,0.0
+Napo Pharmaceut,2021,1,9047448.0,0.0,0.0
+Celgene/Amgen,2021,1,9033523.0,0.0,0.0
+Bluepoint/Oncop,2021,2,9020924.0,0.0,0.0
+Tolmar Inc.,2021,2,8768560.0,0.0,0.0
+Therapeut/Mayne,2021,3,8731067.0,0.0,0.0
+Biogen-Idec*,2021,1,8642617.0,0.0,0.0
+Wilshire Pharma,2021,7,8638871.0,0.0,0.0
+Alvogen/Upsher,2021,1,8566846.0,0.0,0.0
+Burel Pharmaceu,2021,8,8549822.0,0.0,0.0
+Astrazeneca/Ale,2021,1,8545575.0,0.0,0.0
+WG Critical Car,2021,15,8471277.0,0.0,0.0
+Kala/Alcon Labo,2021,2,8463014.0,0.0,0.0
+Coherus Bioscie,2021,1,8381827.0,0.0,0.0
+Nabriva Therape*,2021,1,8189252.0,0.0,0.0
+Epizyme Inc/Ips,2021,1,8150727.0,0.0,0.0
+Millicent Pharm,2021,2,8060545.0,0.0,0.0
+Durata/Allergan,2021,1,7892769.0,0.0,0.0
+Veloxis Pharmac,2021,1,7870982.0,0.0,0.0
+Mdd US Operatio,2021,1,7735718.0,0.0,0.0
+Fougera/Sandoz*,2021,1,7607178.0,0.0,0.0
+Ptc Therapeutic,2021,1,7596448.0,0.0,0.0
+Kyowa/Cumberlan,2021,1,7590638.0,0.0,0.0
+Antares/Otter,2021,1,7533587.0,0.0,0.0
+Alvogen Inc*,2021,1,7482239.0,0.0,0.0
+Cintex Services,2021,4,7415546.0,0.0,0.0
+"Apnar Pharma, L",2021,2,7378667.0,0.0,0.0
+New Amer/Melint,2021,2,7366198.0,0.0,0.0
+"Celltrion USA,",2021,6,7305828.0,0.0,0.0
+Amici Pharmaceu,2021,7,7215832.0,0.0,0.0
+Gavis/Lupin,2021,10,7176812.0,0.0,0.0
+Armas Pharmaceu,2021,4,7093382.0,0.0,0.0
+Nipro Diag/Triv,2021,4,7011729.0,0.0,0.0
+Vivus,2021,1,6839270.0,0.0,0.0
+Mhc Medical Pro,2021,13,6829631.0,0.0,0.0
+Woodward Pharma,2021,4,6769342.0,0.0,0.0
+Neurocrine/Amne,2021,1,6710087.0,0.0,0.0
+Emmaus Medical,2021,1,6651056.0,0.0,0.0
+Horizon Pharma,2021,1,6376099.0,0.0,0.0
+Meitheal Pharma,2021,9,6274527.0,0.0,0.0
+Macoven Pharmac,2021,2,6175591.0,0.0,0.0
+Sebela/Legacy P,2021,6,6050064.0,0.0,0.0
+Sunrise Pharmac,2021,7,5971498.0,0.0,0.0
+Heritage Pharma,2021,3,5963130.0,0.0,0.0
+Genentech/Wayli,2021,1,5937319.0,0.0,0.0
+Teva Select Bra,2021,1,5793971.0,0.0,0.0
+Neurelis Inc.,2021,1,5591384.0,0.0,0.0
+Sunvn/Wdwd/Wayl,2021,1,5534030.0,0.0,0.0
+Azurity Pharmac,2021,5,5518186.0,0.0,0.0
+Alcon/Novartis,2021,1,5501373.0,0.0,0.0
+Orapharma,2021,1,5500961.0,0.0,0.0
+"IGI Labs, Inc./",2021,4,5457897.0,0.0,0.0
+Puracap Laborat,2021,7,5412179.0,0.0,0.0
+Laurus Labs Lim,2021,7,5403156.0,0.0,0.0
+E5 Pharma,2021,2,5348182.0,0.0,0.0
+Orchid/Bionphar,2021,8,5036443.0,0.0,0.0
+Affordable Phar,2021,2,4932178.0,0.0,0.0
+Cumberland Phar,2021,2,4916797.0,0.0,0.0
+Monarch Phrm,2021,2,4913663.0,0.0,0.0
+Phoenix Healthc,2021,1,4667694.0,0.0,0.0
+Nephron Corp,2021,5,4646517.0,0.0,0.0
+Digestive Care,2021,1,4579812.0,0.0,0.0
+Actavis/Allerga*,2021,1,4505610.0,0.0,0.0
+Roche Labs.,2021,2,4446494.0,0.0,0.0
+Exelan Pharmace,2021,30,4363912.0,0.0,0.0
+"Micro Labs USA,*",2021,1,4341424.0,0.0,0.0
+Amring-Nordic,2021,2,4242885.0,0.0,0.0
+"Biocomp Pharma,",2021,4,4185733.0,0.0,0.0
+Chiasma Inc.,2021,1,4147458.0,0.0,0.0
+Aurinia Pharma,2021,1,4067190.0,0.0,0.0
+Apellis Pharmac,2021,1,4047059.0,0.0,0.0
+Florida Pharmac,2021,6,3947521.0,0.0,0.0
+Walgreen Co.,2021,7,3813678.0,0.0,0.0
+Kiniksa Pharmac,2021,1,3659618.0,0.0,0.0
+Diabetic Supply,2021,6,3605684.0,0.0,0.0
+Wal-Mart Stores,2021,5,3604042.0,0.0,0.0
+Silarx/Lannett,2021,8,3599288.0,0.0,0.0
+Actavis/Teva*,2021,4,3554854.0,0.0,0.0
+B.Braun,2021,24,3554086.0,0.0,0.0
+Leading Pharma*,2021,1,3472445.0,0.0,0.0
+Manchester/Miru,2021,1,3358341.0,0.0,0.0
+Myl-Via/Xiromed,2021,12,3353276.0,0.0,0.0
+Seton Pharmaceu,2021,8,3273283.0,0.0,0.0
+Partner Therape,2021,1,3233408.0,0.0,0.0
+Validus Pharmac,2021,6,3203805.0,0.0,0.0
+Quinn-Fpp,2021,4,3197896.0,0.0,0.0
+Actavis/Allerga,2021,3,3186392.0,0.0,0.0
+Egalet/Zyla Lif,2021,2,3156858.0,0.0,0.0
+Ritedose Pharma,2021,4,3117428.0,0.0,0.0
+"Kaleo, Inc.",2021,1,3079706.0,0.0,0.0
+Pfizer US Pharm*,2021,3,3065692.0,0.0,0.0
+"SA3, LLC",2021,1,3028480.0,0.0,0.0
+Crown Laborator,2021,4,2897946.0,0.0,0.0
+Guardian Chem.,2021,1,2845825.0,0.0,0.0
+Bausch & Lomb I*,2021,1,2813391.0,0.0,0.0
+Pernix Therapeu,2021,1,2811616.0,0.0,0.0
+Tolmar/Cosette,2021,1,2798424.0,0.0,0.0
+Vertical/Avion,2021,1,2772445.0,0.0,0.0
+Merz,2021,2,2766119.0,0.0,0.0
+"Oakrum Pharma,",2021,1,2698409.0,0.0,0.0
+Fresenius Kabi*,2021,6,2694081.0,0.0,0.0
+Athenex Pharmac,2021,16,2602573.0,0.0,0.0
+Slv Pharmaceuti,2021,1,2525939.0,0.0,0.0
+Mallinckrodt Br,2021,1,2508018.0,0.0,0.0
+"Jg Pharma, Inc.",2021,2,2472908.0,0.0,0.0
+Quagen Pharmace,2021,7,2437586.0,0.0,0.0
+Currax Pharmace,2021,2,2429871.0,0.0,0.0
+Amer. Regent,2021,8,2384323.0,0.0,0.0
+Colgate Oral Ph,2021,7,2360333.0,0.0,0.0
+Par-Premier Pro,2021,2,2349048.0,0.0,0.0
+Trividia Health,2021,1,2348220.0,0.0,0.0
+US Diagnostics,2021,5,2337823.0,0.0,0.0
+Laboratoire Hra,2021,2,2315547.0,0.0,0.0
+Wallace/Mylan,2021,3,2301092.0,0.0,0.0
+Redhill Biophar,2021,1,2294083.0,0.0,0.0
+Woodward/Waylis,2021,1,2289308.0,0.0,0.0
+Melinta Therape,2021,3,2280207.0,0.0,0.0
+Alembic Pharmac*,2021,2,2275058.0,0.0,0.0
+Medtronic Minim,2021,2,2232160.0,0.0,0.0
+Amneal Bioscien,2021,8,2219954.0,0.0,0.0
+Up-Sm/Tonix Pha,2021,2,2155786.0,0.0,0.0
+Advagen Pharma,2021,12,2150199.0,0.0,0.0
+Arkray USA,2021,7,2114459.0,0.0,0.0
+Ina Pharmaceuti,2021,1,2103266.0,0.0,0.0
+Teva Women's He,2021,6,2091242.0,0.0,0.0
+Tersera Therape,2021,4,2040654.0,0.0,0.0
+Xspire Pharma,2021,4,1993273.0,0.0,0.0
+Averitas Pharma,2021,1,1979006.0,0.0,0.0
+"STI Pharma, LLC",2021,4,1944222.0,0.0,0.0
+Auromedics-Nova,2021,2,1884120.0,0.0,0.0
+Versapharm/Akor,2021,4,1874263.0,0.0,0.0
+Zogenix/UCB Pha,2021,1,1760999.0,0.0,0.0
+Epi Health/Mayn,2021,1,1748180.0,0.0,0.0
+Covis/Legacy Ph,2021,3,1743898.0,0.0,0.0
+Egalet/Zyla Lif*,2021,1,1727497.0,0.0,0.0
+Amring-Nordic*,2021,1,1707891.0,0.0,0.0
+Arise Medical L,2021,5,1644924.0,0.0,0.0
+Melinta Therape*,2021,1,1638813.0,0.0,0.0
+Carwin Associat,2021,3,1613706.0,0.0,0.0
+Aquestive/Otter,2021,1,1594939.0,0.0,0.0
+Amerigen/Ani Ph,2021,1,1588646.0,0.0,0.0
+Avkare,2021,36,1586692.0,0.0,0.0
+Noden-Lxo US In,2021,1,1560943.0,0.0,0.0
+Glasshouse Phar,2021,3,1556883.0,0.0,0.0
+Redmont Pharmac,2021,1,1512764.0,0.0,0.0
+Meda/Mylan Spec,2021,1,1508143.0,0.0,0.0
+Ultragenyx Phar,2021,1,1425380.0,0.0,0.0
+Ayurax,2021,1,1413315.0,0.0,0.0
+"Innogenix, Inc.",2021,2,1404196.0,0.0,0.0
+Hisun Pharmaceu,2021,1,1398664.0,0.0,0.0
+Poly Pharmaceut,2021,1,1398249.0,0.0,0.0
+Ascend Therapeu,2021,2,1397231.0,0.0,0.0
+Baxter Healthca*,2021,4,1393204.0,0.0,0.0
+Mckesson Packag,2021,20,1386350.0,0.0,0.0
+Leadiant Biosci,2021,3,1383117.0,0.0,0.0
+Viona Pharmaceu*,2021,2,1362869.0,0.0,0.0
+Hospira/Pfizer*,2021,7,1328384.0,0.0,0.0
+Fresenius-Premi,2021,20,1318427.0,0.0,0.0
+Woodward Pharma*,2021,1,1302811.0,0.0,0.0
+Amag/Covis Phar,2021,1,1299577.0,0.0,0.0
+Pfizer Labs.,2021,2,1280170.0,0.0,0.0
+Mission Pharm.,2021,4,1220439.0,0.0,0.0
+"Uswm, LLC, D.B.",2021,1,1214485.0,0.0,0.0
+Novartis*,2021,1,1190789.0,0.0,0.0
+Fosun Pharma Us,2021,10,1164264.0,0.0,0.0
+"Adma Biologics,",2021,1,1155777.0,0.0,0.0
+Bd Diabetes,2021,7,1092864.0,0.0,0.0
+Teva Parenteral,2021,11,1029607.0,0.0,0.0
+Vistapharm,2021,2,1004354.0,0.0,0.0
+Rochester Pharm,2021,1,949007.0,0.0,0.0
+Ingenus Pharmac*,2021,1,947186.0,0.0,0.0
+Sheffield Pharm,2021,4,926915.0,0.0,0.0
+Fresenius-Novap,2021,7,883933.0,0.0,0.0
+Xpress Medical,2021,1,873879.0,0.0,0.0
+Allegis Pharmac,2021,3,870934.0,0.0,0.0
+Solaris Pharma,2021,2,861758.0,0.0,0.0
+"Almaject, Inc",2021,3,857273.0,0.0,0.0
+Bioramo,2021,1,856593.0,0.0,0.0
+Perrigo Diabete,2021,11,833542.0,0.0,0.0
+Par Pharmaceuti,2021,7,828709.0,0.0,0.0
+Virtus Pharmace*,2021,1,826789.0,0.0,0.0
+"Alk-Abello, Inc",2021,3,817695.0,0.0,0.0
+Leucadia/Hikma,2021,2,814158.0,0.0,0.0
+Morphosys/Incyt,2021,1,808990.0,0.0,0.0
+"Bpi Labs, LLC",2021,3,802424.0,0.0,0.0
+Apotex-Novaplus,2021,1,801441.0,0.0,0.0
+"Profounda, Inc",2021,1,800566.0,0.0,0.0
+Pfizer/Baxter,2021,1,788578.0,0.0,0.0
+Banner Life Sci,2021,2,785695.0,0.0,0.0
+Cameron Pharmac,2021,2,784192.0,0.0,0.0
+Clarus/Tolmar,2021,1,752675.0,0.0,0.0
+Apollo/Provepha,2021,1,748160.0,0.0,0.0
+AHP,2021,139,732039.0,0.0,0.0
+H2 Pharma LLC,2021,2,703953.0,0.0,0.0
+Ohm Labs.,2021,1,700680.0,0.0,0.0
+Mylan Spec/Bioc,2021,3,691047.0,0.0,0.0
+Qualitest,2021,1,687611.0,0.0,0.0
+"Exeltis USA, In",2021,7,679959.0,0.0,0.0
+Marlex Pharm.,2021,48,676939.0,0.0,0.0
+Solstice/Supern,2021,1,664082.0,0.0,0.0
+Avondale Pharma,2021,1,650299.0,0.0,0.0
+Neos Brands/Ayt,2021,2,648230.0,0.0,0.0
+Heb Grocery Com,2021,2,634819.0,0.0,0.0
+Ferring Ph Inc*,2021,1,599706.0,0.0,0.0
+Xspire/Key Ther,2021,1,594184.0,0.0,0.0
+Galt Pharmaceut,2021,1,590891.0,0.0,0.0
+Vertical Pharm,2021,3,590768.0,0.0,0.0
+Promius/Upsher-,2021,1,580928.0,0.0,0.0
+Mayne/Dr. Reddy,2021,1,572842.0,0.0,0.0
+Janssen/Vanda,2021,1,568668.0,0.0,0.0
+Fh2 Pharma LLC,2021,1,552699.0,0.0,0.0
+Slate Run Pharm*,2021,2,528005.0,0.0,0.0
+Sherwood,2021,4,523138.0,0.0,0.0
+Sandoz-Novaplus,2021,3,496501.0,0.0,0.0
+Yiling Pharmace,2021,8,495571.0,0.0,0.0
+Saol/Amneal Pha,2021,1,487782.0,0.0,0.0
+Genus Lifescien,2021,1,482044.0,0.0,0.0
+Aprecia/Prasco,2021,1,478395.0,0.0,0.0
+Patrin Pharma,2021,3,472174.0,0.0,0.0
+"Biocodex, Inc",2021,1,468575.0,0.0,0.0
+International M*,2021,1,446926.0,0.0,0.0
+Acerus Pharma,2021,1,446123.0,0.0,0.0
+Cypress Pharm.,2021,4,442224.0,0.0,0.0
+Specialty Med,2021,5,440430.0,0.0,0.0
+"Cmp Pharma, Inc",2021,4,440268.0,0.0,0.0
+Medicure Intern,2021,1,421360.0,0.0,0.0
+Aiping Pharmace,2021,4,408871.0,0.0,0.0
+Tetraphase Phar,2021,1,402034.0,0.0,0.0
+Vensun/Strides,2021,7,396343.0,0.0,0.0
+Medunik USA,2021,1,392239.0,0.0,0.0
+Leadiant Biosci*,2021,1,387772.0,0.0,0.0
+"Evoke Pharma, I",2021,1,374428.0,0.0,0.0
+Owp Pharmaceuti,2021,6,353465.0,0.0,0.0
+Denmat Holdings,2021,1,352905.0,0.0,0.0
+Ironshore Pharm,2021,1,352695.0,0.0,0.0
+App-Premierpro,2021,4,351354.0,0.0,0.0
+"Neolpharma, Inc",2021,1,351244.0,0.0,0.0
+Rugby,2021,1,337489.0,0.0,0.0
+Cequr Corporati,2021,1,335306.0,0.0,0.0
+Vyne/Journey,2021,1,325070.0,0.0,0.0
+Leader,2021,4,322141.0,0.0,0.0
+Heron Therapeut,2021,2,316672.0,0.0,0.0
+Arise Pharmaceu,2021,1,310062.0,0.0,0.0
+BMS/H2 Pharma L,2021,2,303451.0,0.0,0.0
+Jacobus Pharm.,2021,1,303298.0,0.0,0.0
+"Mikart, Inc",2021,1,301853.0,0.0,0.0
+Medimetriks Pha,2021,7,299893.0,0.0,0.0
+Bausch/Lacer,2021,1,296437.0,0.0,0.0
+Quagen Pharmace*,2021,1,293160.0,0.0,0.0
+Austarpharma Ll,2021,3,287804.0,0.0,0.0
+Oyster Point Ph,2021,1,283569.0,0.0,0.0
+Mylan Specialty,2021,1,283304.0,0.0,0.0
+Solco Healthcar*,2021,1,278101.0,0.0,0.0
+Intra-Sana Labo,2021,1,273986.0,0.0,0.0
+Sandoz Inc.,2021,1,271921.0,0.0,0.0
+Dynarex Corp.,2021,5,269449.0,0.0,0.0
+Hospira-Novaplu,2021,7,264751.0,0.0,0.0
+Claris/Baxter,2021,6,260932.0,0.0,0.0
+International M,2021,5,260622.0,0.0,0.0
+Teva-Novaplus,2021,1,254457.0,0.0,0.0
+GSK/Bavarian No,2021,1,248515.0,0.0,0.0
+Cycle Pharmaceu,2021,1,239891.0,0.0,0.0
+Excellium Pharm,2021,7,235528.0,0.0,0.0
+Xlcare Pharmace,2021,10,232745.0,0.0,0.0
+"Sdi USA, Inc.",2021,4,232718.0,0.0,0.0
+Sandoz-Premier,2021,2,227975.0,0.0,0.0
+Sky Pharmaceuti,2021,3,220537.0,0.0,0.0
+Wraser Pharma,2021,1,219568.0,0.0,0.0
+Winder Laborato,2021,2,211615.0,0.0,0.0
+Sam'S West Inc,2021,4,206836.0,0.0,0.0
+Chemocentryx/Am,2021,1,195550.0,0.0,0.0
+Rite Aid Corp.,2021,3,194612.0,0.0,0.0
+West-Ward-Novap,2021,4,187613.0,0.0,0.0
+Mylan Instituti*,2021,4,171909.0,0.0,0.0
+Edwards Pharm.,2021,1,162789.0,0.0,0.0
+Can-Am/Access C,2021,6,162378.0,0.0,0.0
+Dusa/Sun Pharma,2021,1,161219.0,0.0,0.0
+Nomax Inc,2021,1,158383.0,0.0,0.0
+Beach Products,2021,2,157815.0,0.0,0.0
+Sm-Strategic So,2021,2,149249.0,0.0,0.0
+Exela Pharma Sc,2021,2,147175.0,0.0,0.0
+Sagent-Premierp,2021,2,146696.0,0.0,0.0
+Delta Hi-Tech,2021,7,145707.0,0.0,0.0
+Larken Labs,2021,5,141811.0,0.0,0.0
+Lupin Pharmaceu*,2021,1,137334.0,0.0,0.0
+Amerisource-Gnp,2021,3,133801.0,0.0,0.0
+Med.Plastic Dev,2021,3,133299.0,0.0,0.0
+Nova Laboratori,2021,1,125467.0,0.0,0.0
+Azurity/Carnegi,2021,1,122474.0,0.0,0.0
+Nextgen Pharmac,2021,2,119506.0,0.0,0.0
+Pharmacy Value,2021,2,116200.0,0.0,0.0
+"Civica, Inc.",2021,9,115964.0,0.0,0.0
+B.Braun*,2021,1,112800.0,0.0,0.0
+Sanofi-Premierp,2021,1,111292.0,0.0,0.0
+"Athem, LLC",2021,3,110465.0,0.0,0.0
+Jaymac Pharma,2021,1,109530.0,0.0,0.0
+Greer Laborator,2021,1,108516.0,0.0,0.0
+Epi Health LLC,2021,1,107021.0,0.0,0.0
+Avion Pharmaceu,2021,5,106649.0,0.0,0.0
+Nalpropion/Curr,2021,1,104905.0,0.0,0.0
+Becton Dickinso,2021,10,104387.0,0.0,0.0
+Megalith Pharma,2021,3,104091.0,0.0,0.0
+Hospira-Novaplu*,2021,1,103893.0,0.0,0.0
+Medicore,2021,4,102685.0,0.0,0.0
+Hosp/Pfiz-Premi,2021,1,102006.0,0.0,0.0
+Piramal Critica,2021,2,100539.0,0.0,0.0
+Tersera/Pangea,2021,1,98562.0,0.0,0.0
+Hi-Tech/Akorn C*,2021,1,94264.0,0.0,0.0
+Noble Pharmaceu*,2021,1,92175.0,0.0,0.0
+Alcon/Eyevance,2021,1,91322.0,0.0,0.0
+Adare Pharmaceu,2021,1,90928.0,0.0,0.0
+Lupin/Evofem,2021,1,86936.0,0.0,0.0
+Vistapharm/Azur,2021,1,86200.0,0.0,0.0
+Journey Medical,2021,1,85683.0,0.0,0.0
+Global Pharm,2021,2,84195.0,0.0,0.0
+Smg Pharmaceuti,2021,1,83933.0,0.0,0.0
+3M Espe Dental,2021,1,82499.0,0.0,0.0
+"Gsms, Inc.",2021,25,81808.0,0.0,0.0
+Pfizer-Novaplus,2021,4,77470.0,0.0,0.0
+Facet Technolog,2021,1,75958.0,0.0,0.0
+Bi-Coastal Phar,2021,7,75718.0,0.0,0.0
+Ipg Pharmaceuti,2021,6,74552.0,0.0,0.0
+"Duchesnay USA,",2021,2,70118.0,0.0,0.0
+Acrotech Biopha,2021,1,68013.0,0.0,0.0
+Radha Pharmaceu,2021,4,67213.0,0.0,0.0
+Puretek Corpora,2021,4,65634.0,0.0,0.0
+Royal Pharmaceu,2021,3,62875.0,0.0,0.0
+Wyeth-Prepr/Pfi,2021,1,62229.0,0.0,0.0
+Dash/Natco Phar,2021,4,61877.0,0.0,0.0
+Burel/Prasco La,2021,2,59571.0,0.0,0.0
+CVS,2021,3,59053.0,0.0,0.0
+Ranbaxy Pharmac,2021,10,57015.0,0.0,0.0
+Harris Pharm,2021,1,56282.0,0.0,0.0
+Covidien/Kendal,2021,7,56101.0,0.0,0.0
+"Derm Ventures,",2021,1,54500.0,0.0,0.0
+"Almaject, Inc*",2021,1,54468.0,0.0,0.0
+Parapro LLC,2021,1,51021.0,0.0,0.0
+Fosun Pharma Us*,2021,1,47956.0,0.0,0.0
+Covidien,2021,3,43826.0,0.0,0.0
+Impax/Amneal,2021,1,43152.0,0.0,0.0
+"Afaxys, Inc.",2021,8,42179.0,0.0,0.0
+Avet-Premierpro,2021,3,41712.0,0.0,0.0
+Hm-Strategic So,2021,1,41705.0,0.0,0.0
+Oryza Pharmaceu,2021,1,38321.0,0.0,0.0
+Acella Pharmace*,2021,1,37118.0,0.0,0.0
+Teva-Premierpro,2021,1,34434.0,0.0,0.0
+Bryant Ranch Pr,2021,8,32535.0,0.0,0.0
+Retractable Tec,2021,2,30897.0,0.0,0.0
+Wallace/Mylan*,2021,1,29633.0,0.0,0.0
+One Pharmaceuti,2021,6,28705.0,0.0,0.0
+Hikma/Emergent,2021,1,24658.0,0.0,0.0
+Pfizer-Premierp,2021,1,24494.0,0.0,0.0
+Nextsource Biot,2021,1,24112.0,0.0,0.0
+Phar-Prep/Pfize,2021,3,23590.0,0.0,0.0
+Quality Medical,2021,1,22974.0,0.0,0.0
+Sebela/Legacy P*,2021,1,21196.0,0.0,0.0
+Methapharm Inc,2021,1,19185.0,0.0,0.0
+Vista Pharmaceu,2021,1,18908.0,0.0,0.0
+Avpak,2021,16,17849.0,0.0,0.0
+Sagent-Novaplus,2021,2,16246.0,0.0,0.0
+Valneva,2021,1,16100.0,0.0,0.0
+Meitheal-Premie,2021,1,15903.0,0.0,0.0
+Athenex Pharmac*,2021,1,15701.0,0.0,0.0
+Ranbaxy Pharma,2021,1,15613.0,0.0,0.0
+Seton Pharmaceu*,2021,1,14120.0,0.0,0.0
+Fresenius-Premi*,2021,2,13445.0,0.0,0.0
+West-Ward-Premi,2021,2,13240.0,0.0,0.0
+Alcon Surgical,2021,1,13232.0,0.0,0.0
+Caraco Pharm,2021,2,13143.0,0.0,0.0
+Casper Pharma L,2021,1,12930.0,0.0,0.0
+Fougera,2021,1,12548.0,0.0,0.0
+Int'L Ethical,2021,1,12061.0,0.0,0.0
+Kmm Pharmaceuti,2021,1,11240.0,0.0,0.0
+Pd-Rx Pharm,2021,5,9282.0,0.0,0.0
+Banner Pharmaca,2021,1,9011.0,0.0,0.0
+Paragon/Bausch,2021,1,9003.0,0.0,0.0
+Avet-Novaplus,2021,1,8744.0,0.0,0.0
+Medecor Pharma,2021,1,8146.0,0.0,0.0
+Xellia-Premierp,2021,1,7141.0,0.0,0.0
+Fifty50 Pharmac,2021,2,7040.0,0.0,0.0
+Medstone Pharma,2021,2,6836.0,0.0,0.0
+Centurion Labs,2021,1,6645.0,0.0,0.0
+Natco Pharma Us,2021,1,6360.0,0.0,0.0
+Polygen Pharmac,2021,2,5620.0,0.0,0.0
+Samson Medical,2021,2,5507.0,0.0,0.0
+Chartwell Rx Ll*,2021,1,5484.0,0.0,0.0
+Medicine Shop,2021,1,5197.0,0.0,0.0
+Whele LLC,2021,2,5037.0,0.0,0.0
+Exel Int'L Inc.,2021,2,4703.0,0.0,0.0
+Corium/Prasco L,2021,1,4249.0,0.0,0.0
+Grifols,2021,1,3859.0,0.0,0.0
+Sagent Pharmace*,2021,2,3728.0,0.0,0.0
+Bd Medical Surg,2021,3,3608.0,0.0,0.0
+Baxter-Premierp,2021,1,3478.0,0.0,0.0
+International L,2021,8,3302.0,0.0,0.0
+Repharm LLC,2021,1,3161.0,0.0,0.0
+Laser Pharmaceu,2021,1,3031.0,0.0,0.0
+Landmark Supply,2021,1,2832.0,0.0,0.0
+Rite Aid-Bd,2021,1,2639.0,0.0,0.0
+Precision Dose,2021,1,2631.0,0.0,0.0
+J&J Cons/Kenvue,2021,1,2610.0,0.0,0.0
+Alivio Medical,2021,3,2563.0,0.0,0.0
+Amer. Regent*,2021,1,2406.0,0.0,0.0
+Prodigy Diabete,2021,1,2229.0,0.0,0.0
+Cephazone Pharm*,2021,1,2200.0,0.0,0.0
+Chain Drug,2021,1,2055.0,0.0,0.0
+Dinorio Medical,2021,1,1992.0,0.0,0.0
+Sircle Laborato,2021,1,1992.0,0.0,0.0
+Sancilio & Comp,2021,1,1962.0,0.0,0.0
+Virtue Rx,2021,1,1956.0,0.0,0.0
+Meitheal Pharma*,2021,1,1768.0,0.0,0.0
+Cambridge Thera,2021,3,1758.0,0.0,0.0
+US Pharmaceutic,2021,1,1743.0,0.0,0.0
+Altaire Pharm,2021,2,1655.0,0.0,0.0
+Safecor Health,2021,1,1611.0,0.0,0.0
+Platinum Ventur,2021,1,1579.0,0.0,0.0
+Metcure Pharmac,2021,1,1537.0,0.0,0.0
+Grifols-Icu Med,2021,1,1522.0,0.0,0.0
+AHP*,2021,1,1507.0,0.0,0.0
+Method Pharmace*,2021,1,1315.0,0.0,0.0
+Select Brand,2021,1,1255.0,0.0,0.0
+Aphena Pharma S,2021,2,1223.0,0.0,0.0
+Biomes Pharmace,2021,2,964.0,0.0,0.0
+Belcher Pharmac,2021,2,904.0,0.0,0.0
+Mylan/Premierpr,2021,1,872.0,0.0,0.0
+Athenex-Novaplu,2021,1,695.0,0.0,0.0
+Sydon Labs LLC,2021,1,664.0,0.0,0.0
+Artsana Spa,2021,1,654.0,0.0,0.0
+Meijer Inc.,2021,1,587.0,0.0,0.0
+Fresenius-Novap*,2021,1,555.0,0.0,0.0
+Terumo,2021,1,379.0,0.0,0.0
+American Antibi,2021,1,378.0,0.0,0.0
+Icu Medical Inc,2021,1,326.0,0.0,0.0
+Kroger Co,2021,2,309.0,0.0,0.0
+Pharmaceutica N,2021,1,217.0,0.0,0.0
+"Gsms, Inc.*",2021,1,215.0,0.0,0.0
+Mylan Inst-Nova,2021,1,178.0,0.0,0.0
+Proficient Rx L,2021,1,82.0,0.0,0.0
+BMS Primarycare,2022,18,16383633915.0,0.0,0.0
+Novo Nordisk,2022,39,14006838771.0,7238849954.0,0.5168
+Boehringer Ing.,2022,21,12914732872.0,0.0,0.0
+Eli Lilly & Co.,2022,50,11879461258.0,6369326820.0,0.5362
+Astrazeneca,2022,29,9837889605.0,382579719.0,0.0389
+Glaxosmithkline,2022,38,9619811463.0,0.0,0.0
+Abbvie US LLC,2022,31,9510029579.0,0.0,0.0
+Janssen Pharm.,2022,18,8829859810.0,0.0,0.0
+Celgene/BMS,2022,8,7967152837.0,0.0,0.0
+Sanofi-Aventis,2022,28,7090440807.0,215943202.0,0.0305
+Novartis,2022,51,6314532755.0,0.0,0.0
+Merck Sharp & D,2022,37,5968819567.0,0.0,0.0
+Allergan Inc.,2022,33,5838698951.0,0.0,0.0
+Gilead Sciences,2022,20,5730967648.0,0.0,0.0
+Pfizer US Pharm,2022,55,4879430776.0,0.0,0.0
+Astellas Pharma,2022,8,4776110233.0,0.0,0.0
+Amgen,2022,26,4678612453.0,0.0,0.0
+"Pharmacyclics,",2022,1,2853910970.0,0.0,0.0
+Janssen Biotech*,2022,2,2778207387.0,0.0,0.0
+Teva USA,2022,227,2697156429.0,0.0,0.0
+Aurobindo Pharm,2022,222,2615669182.0,0.0,0.0
+Amneal Pharmace,2022,199,2325963941.0,0.0,0.0
+Viiv Healthcare,2022,15,2160459241.0,0.0,0.0
+Takeda Pharmace,2022,25,1985612714.0,0.0,0.0
+Incyte Corporat,2022,3,1806319097.0,0.0,0.0
+Mylan,2022,149,1722806440.0,0.0,0.0
+Lupin Pharmaceu,2022,124,1547121348.0,0.0,0.0
+Dr.Reddy'S Lab,2022,134,1539028519.0,0.0,0.0
+"Genentech, Inc.",2022,30,1468182479.0,0.0,0.0
+Sunovion-Sumito,2022,1,1448336647.0,0.0,0.0
+Zydus Pharmaceu,2022,138,1409058276.0,0.0,0.0
+Apotex Corp,2022,106,1358256902.0,0.0,0.0
+Neurocrine Bios,2022,2,1272808746.0,0.0,0.0
+"Bayer,Pharm Div",2022,19,1268842195.0,0.0,0.0
+Janssen Biotech,2022,9,1249209992.0,0.0,0.0
+Otsuka America,2022,6,1158680115.0,0.0,0.0
+Accord Healthca,2022,74,1158587844.0,0.0,0.0
+Sandoz,2022,148,1123137806.0,0.0,0.0
+Ascend Laborato,2022,80,1110770757.0,0.0,0.0
+Janssen Product,2022,9,1078721076.0,0.0,0.0
+Salix Pharmaceu,2022,11,1075598511.0,0.0,0.0
+Glenmark Pharma,2022,118,1031053087.0,0.0,0.0
+Camber Pharmace,2022,109,1023233027.0,0.0,0.0
+"Cipla USA, Inc.",2022,77,986141943.0,0.0,0.0
+Mallinck-Specgx,2022,28,966263420.0,0.0,0.0
+"Exelixis, Inc.",2022,2,923240109.0,0.0,0.0
+Biogen-Idec,2022,7,913954237.0,0.0,0.0
+Amgen USA Inc.,2022,3,906185657.0,0.0,0.0
+Northstar Rx Ll,2022,165,853691361.0,0.0,0.0
+Actelion Pharma,2022,4,838193109.0,0.0,0.0
+Amarin Pharma I,2022,1,787854458.0,0.0,0.0
+Rising Pharm,2022,147,771867544.0,0.0,0.0
+Eisai Inc.,2022,6,736171391.0,0.0,0.0
+Grifols Therape,2022,5,703599212.0,0.0,0.0
+Vertex Pharmace,2022,4,687000288.0,0.0,0.0
+Actavis/Teva,2022,149,668923004.0,0.0,0.0
+Prasco Labs,2022,42,653050386.0,0.0,0.0
+Horizon/Amgen,2022,10,640519314.0,0.0,0.0
+CSL Behring LLC,2022,5,636714673.0,0.0,0.0
+UCB Pharma*,2022,3,636173370.0,0.0,0.0
+Baxalta US Inc.,2022,5,635556212.0,0.0,0.0
+Ajanta Pharma L,2022,35,632035114.0,0.0,0.0
+Par Pharm.,2022,74,617792961.0,0.0,0.0
+Actelion Pharma*,2022,1,582841269.0,0.0,0.0
+Torrent Pharmac,2022,44,579701619.0,0.0,0.0
+West-Ward/Hikma,2022,108,553146531.0,0.0,0.0
+Alexion Pharmac,2022,3,534069772.0,0.0,0.0
+Acadia Pharmace,2022,1,528932689.0,0.0,0.0
+"Emd Serono, Inc",2022,6,513326993.0,0.0,0.0
+Sun Pharmaceuti,2022,76,503351839.0,0.0,0.0
+Sun Pharma Glob,2022,51,500967880.0,0.0,0.0
+Novadoz Pharmac,2022,25,493730852.0,0.0,0.0
+Solco Healthcar,2022,44,482715508.0,0.0,0.0
+Alvogen Inc,2022,28,466533119.0,0.0,0.0
+Purdue Pharma L,2022,3,466196052.0,0.0,0.0
+Sumitomo Pharma,2022,4,462459031.0,0.0,0.0
+Teva Neuroscien,2022,2,459268661.0,0.0,0.0
+Jazz Pharmaceut,2022,4,457553474.0,0.0,0.0
+Bausch & Lomb I,2022,41,443204171.0,0.0,0.0
+Alembic Pharmac,2022,85,435257703.0,0.0,0.0
+Regeneron Pharm,2022,4,433685800.0,0.0,0.0
+Fresenius Medic,2022,1,426893782.0,0.0,0.0
+Taro Pharm USA,2022,80,415055026.0,0.0,0.0
+UCB Pharma,2022,5,392635300.0,0.0,0.0
+Breckenridge,2022,35,391878378.0,0.0,0.0
+Collegium Pharm,2022,3,383683295.0,0.0,0.0
+"Dompe US, Inc",2022,1,367261094.0,0.0,0.0
+Alkermes Inc,2022,4,349777279.0,0.0,0.0
+Macleods Pharma,2022,61,348023221.0,0.0,0.0
+Alcon Laborator,2022,6,347349323.0,0.0,0.0
+Unichem Pharmac,2022,39,345623331.0,0.0,0.0
+Bd Diabetes/Emb,2022,22,342524567.0,0.0,0.0
+Ingenus Pharmac,2022,37,339849900.0,0.0,0.0
+Novartis/Bausch,2022,1,332509806.0,0.0,0.0
+Nestle Nutritio,2022,2,331609331.0,0.0,0.0
+Upsher-Smith La,2022,31,314640648.0,0.0,0.0
+Greenstone LLC.,2022,55,314267551.0,0.0,0.0
+Genzyme,2022,10,308604112.0,0.0,0.0
+"Beigene USA, In",2022,1,303322613.0,0.0,0.0
+Wyeth/Pfizer*,2022,1,281548605.0,0.0,0.0
+Pfizer/Viatris,2022,26,280768141.0,0.0,0.0
+Biohaven/Pfizer,2022,1,276493155.0,0.0,0.0
+Lannett Co. Inc,2022,66,274923418.0,0.0,0.0
+Octapharma USA,2022,4,265516503.0,0.0,0.0
+Ani Pharmaceuti,2022,53,264312972.0,0.0,0.0
+United Therap,2022,5,259292660.0,0.0,0.0
+Granules Pharma,2022,17,258111028.0,0.0,0.0
+Bausch Health U,2022,43,257157643.0,0.0,0.0
+Teva Pharm,2022,5,256661907.0,0.0,0.0
+Sciegen Pharmac,2022,30,253848562.0,0.0,0.0
+Abbvie US LLC*,2022,2,251117591.0,0.0,0.0
+Padagis,2022,76,238027808.0,0.0,0.0
+Bluepoint Labor,2022,78,234997507.0,0.0,0.0
+Shire US Inc.,2022,12,234573520.0,0.0,0.0
+Biocon Pharma I,2022,12,234183770.0,0.0,0.0
+Oceanside Pharm,2022,44,224413413.0,0.0,0.0
+"Micro Labs USA,",2022,36,223184702.0,0.0,0.0
+Slate Run Pharm,2022,22,216967836.0,0.0,0.0
+Vanda Pharmaceu,2022,3,216832622.0,0.0,0.0
+Taiho Oncology,2022,2,212057569.0,0.0,0.0
+Bio Products La,2022,2,211865506.0,0.0,0.0
+Avet Pharmaceut,2022,61,210436636.0,0.0,0.0
+Kowa Pharmaceut,2022,2,207050545.0,0.0,0.0
+Strides Pharma,2022,59,206404118.0,0.0,0.0
+TWI Pharmaceuti,2022,9,200541342.0,0.0,0.0
+Keryx Biopharma,2022,1,194683928.0,0.0,0.0
+Zydus Pharmaceu*,2022,3,190372564.0,0.0,0.0
+Corcept Therape,2022,1,187312598.0,0.0,0.0
+Avanir Pharmace,2022,1,183244625.0,0.0,0.0
+Insulet Corpora,2022,4,178796078.0,0.0,0.0
+Smith&n/United,2022,2,176406062.0,0.0,0.0
+Kedrion Biophar,2022,1,173634924.0,0.0,0.0
+Array/Pfizer,2022,2,173516652.0,0.0,0.0
+Forest/Allergan,2022,8,165046776.0,0.0,0.0
+Organon LLC,2022,24,164641422.0,0.0,0.0
+"Radius Health,",2022,1,156712784.0,0.0,0.0
+Epic Pharma LLC,2022,49,156151853.0,0.0,0.0
+Rhodes Pharmace,2022,19,155306380.0,0.0,0.0
+Glaxosmithkline*,2022,2,155050120.0,0.0,0.0
+Indivior Inc.,2022,3,152734495.0,0.0,0.0
+Pharmacia-Upjhn,2022,35,142419565.0,0.0,0.0
+Astrazeneca/Pra,2022,1,140966845.0,0.0,0.0
+Legacy Pharmace,2022,26,136690691.0,0.0,0.0
+Biodel/Collegiu,2022,1,136081121.0,0.0,0.0
+"Celltrion USA,",2022,6,134173198.0,0.0,0.0
+Mitsubishi Tana,2022,3,134127209.0,0.0,0.0
+Mayne Pharma In,2022,56,133257984.0,0.0,0.0
+Leading Pharma,2022,23,132594158.0,0.0,0.0
+Intercept Pharm,2022,1,132584847.0,0.0,0.0
+"Genentech, Inc.*",2022,1,127758479.0,0.0,0.0
+Qualitest/Par P,2022,18,127384290.0,0.0,0.0
+Insmed Incorpor,2022,1,126923540.0,0.0,0.0
+Pacific/Greenst,2022,8,126659505.0,0.0,0.0
+Catalyst Pharma,2022,1,126614542.0,0.0,0.0
+Novitium/Ani Ph,2022,41,126390409.0,0.0,0.0
+Apotex Corp*,2022,6,124029814.0,0.0,0.0
+"Trupharma, LLC.",2022,26,122624260.0,0.0,0.0
+Redhill/Valinor,2022,1,121381425.0,0.0,0.0
+Tris Pharma Inc,2022,21,119601004.0,0.0,0.0
+"Xiromed, LLC",2022,32,119090373.0,0.0,0.0
+Dyax Corp./Shir,2022,2,117959925.0,0.0,0.0
+Salix Pharmaceu*,2022,1,117077748.0,0.0,0.0
+Jubilant Cadist,2022,23,114688093.0,0.0,0.0
+Asegua Therapeu,2022,2,113645345.0,0.0,0.0
+"Vifor Pharma, I",2022,1,110617058.0,0.0,0.0
+Servier Pharmac,2022,1,110060482.0,0.0,0.0
+Intra-Cellular,2022,1,108476660.0,0.0,0.0
+Teva USA*,2022,4,108003570.0,0.0,0.0
+Arbor/Azurity,2022,12,107140040.0,0.0,0.0
+"KVK-Tech, Inc.",2022,24,105745261.0,0.0,0.0
+Encube Ethicals,2022,14,105277363.0,0.0,0.0
+Caraco/Sun Phar,2022,15,104118704.0,0.0,0.0
+Camber Pharmace*,2022,3,103639202.0,0.0,0.0
+Lundbeck Inc.,2022,5,103346895.0,0.0,0.0
+Upsher Smith La,2022,14,102718907.0,0.0,0.0
+Kadmon/Sanofi-A,2022,1,100434804.0,0.0,0.0
+Teva Specialty,2022,11,99855457.0,0.0,0.0
+Seagen/Pfizer,2022,4,97415285.0,0.0,0.0
+Roxane/West-War,2022,43,94723420.0,0.0,0.0
+Twi/Upsher,2022,11,91756948.0,0.0,0.0
+Allergan/Botox,2022,1,90961370.0,0.0,0.0
+Supernus Pharma,2022,3,90515991.0,0.0,0.0
+Perrigo/Padagis,2022,41,90076079.0,0.0,0.0
+Fresenius Kabi,2022,84,87213291.0,0.0,0.0
+Karyopharm Ther,2022,1,86816591.0,0.0,0.0
+Kremers/Lannett,2022,14,84635541.0,0.0,0.0
+Lifestar Pharma,2022,12,84466873.0,0.0,0.0
+Fougera/Sandoz,2022,30,84369702.0,0.0,0.0
+Supernus/Adamas,2022,2,84257612.0,0.0,0.0
+Braintree/Sebel,2022,4,83552957.0,0.0,0.0
+Hi-Tech/Akorn C,2022,27,83177545.0,0.0,0.0
+Astellas Pharma*,2022,2,78113692.0,0.0,0.0
+Global Blood Th,2022,1,77713365.0,0.0,0.0
+Mylan Sp-Viatri,2022,25,75881921.0,0.0,0.0
+Endo Pharm Inc.,2022,5,75688908.0,0.0,0.0
+"Argenx US, Inc",2022,1,75471019.0,0.0,0.0
+"Pai Holding, Ll",2022,36,74218018.0,0.0,0.0
+Auxilium/Endo P,2022,4,73033581.0,0.0,0.0
+Aveo Pharmaceut,2022,1,72738998.0,0.0,0.0
+US World/Supern,2022,2,72005997.0,0.0,0.0
+Acorda/Merz,2022,2,71705188.0,0.0,0.0
+Novartis/Sandoz,2022,14,71255947.0,0.0,0.0
+Viona Pharmaceu,2022,19,69893873.0,0.0,0.0
+West-Ward/Hikma*,2022,9,69259240.0,0.0,0.0
+Nivagen Pharmac,2022,29,68380135.0,0.0,0.0
+Sk Life Science,2022,1,68154842.0,0.0,0.0
+Wyeth/Pfizer,2022,9,65912929.0,0.0,0.0
+Harmony Bioscie,2022,1,65551787.0,0.0,0.0
+Somerset Therap,2022,18,65073900.0,0.0,0.0
+Cosette Pharmac,2022,32,64138643.0,0.0,0.0
+Sobi-Swedish Or,2022,3,61732632.0,0.0,0.0
+"Akarx, Inc.",2022,1,60589108.0,0.0,0.0
+Esperion Therap,2022,2,59468839.0,0.0,0.0
+Winthrop US,2022,10,57442633.0,0.0,0.0
+Bionpharma Inc.,2022,34,55096090.0,0.0,0.0
+Merck Sharp & D*,2022,3,54869357.0,0.0,0.0
+"Chiesi USA, Inc",2022,6,53930001.0,0.0,0.0
+Qol Medical,2022,1,53127582.0,0.0,0.0
+Santarus Inc/Sa,2022,4,53004703.0,0.0,0.0
+Ipsen Biopharma,2022,3,52705419.0,0.0,0.0
+Simple Diagnost,2022,5,51905923.0,0.0,0.0
+Pharming Health,2022,1,51275047.0,0.0,0.0
+Clovis/Pharmaan,2022,1,49037919.0,0.0,0.0
+Biocryst Pharma,2022,1,47943573.0,0.0,0.0
+Ohm-Sun Pharmac,2022,8,47659585.0,0.0,0.0
+"Kyowa Kirin, In",2022,3,46485716.0,0.0,0.0
+Biomarin Pharma,2022,4,45831813.0,0.0,0.0
+Deciphera Pharm,2022,1,44753132.0,0.0,0.0
+Aci Healthcare,2022,10,44716151.0,0.0,0.0
+Paratek Pharmac*,2022,1,44132806.0,0.0,0.0
+Accord Healthca*,2022,2,43629283.0,0.0,0.0
+Baxter Healthca,2022,56,42978109.0,0.0,0.0
+Quallent Pharma,2022,8,42777271.0,0.0,0.0
+Ranbaxy/Sun Pha,2022,18,42623436.0,0.0,0.0
+Theratechnologi,2022,2,42173490.0,0.0,0.0
+"Cephalon,Inc.-T",2022,8,41820058.0,0.0,0.0
+Bayshore Pharma,2022,15,41738567.0,0.0,0.0
+Alnylam Pharmac,2022,4,40873130.0,0.0,0.0
+Daiichi Sankyo/,2022,4,40811275.0,0.0,0.0
+Covis Pharma,2022,6,40399429.0,0.0,0.0
+Akorn Inc.,2022,29,40077892.0,0.0,0.0
+Nostrum Laborat,2022,14,39919858.0,0.0,0.0
+Sarepta Therape,2022,3,39698517.0,0.0,0.0
+Mannkind Corpor,2022,4,39368649.0,0.0,0.0
+Advagen Pharma,2022,20,37955647.0,0.0,0.0
+Hikma Specialty,2022,2,37253770.0,0.0,0.0
+Rising Pharm*,2022,3,37105205.0,0.0,0.0
+Foxland Pharmac,2022,2,36545175.0,0.0,0.0
+Xeris Pharmaceu,2022,7,36255958.0,0.0,0.0
+Mylan*,2022,4,36231260.0,0.0,0.0
+Opko Pharmaceut,2022,1,36135698.0,0.0,0.0
+Scilex Pharmace,2022,2,35845036.0,0.0,0.0
+Tagi Pharma,2022,12,35579866.0,0.0,0.0
+Eugia US LLC,2022,42,35093432.0,0.0,0.0
+"Htl-Strefa, S.A",2022,7,34662139.0,0.0,0.0
+Concordia Pharm,2022,9,34379559.0,0.0,0.0
+Home Aide Diagn,2022,17,34204631.0,0.0,0.0
+Mylan Instituti,2022,80,33676216.0,0.0,0.0
+Edenbridge/Dexc,2022,14,32669834.0,0.0,0.0
+Rigel Pharmaceu,2022,1,32398967.0,0.0,0.0
+Blueprint Medic,2022,1,32282509.0,0.0,0.0
+Carlsbad Tech,2022,9,32212231.0,0.0,0.0
+Puma Biotechnol,2022,1,31488068.0,0.0,0.0
+Ultragenyx/Kyow,2022,1,31146027.0,0.0,0.0
+Eywa Pharma Inc,2022,14,30773384.0,0.0,0.0
+Sigmapharm Labo,2022,11,30480349.0,0.0,0.0
+Bluepoint/Oncop,2022,4,30005977.0,0.0,0.0
+Almatica Pharma,2022,12,27740079.0,0.0,0.0
+Hospira/Pfizer,2022,73,27682890.0,0.0,0.0
+Amicus Therapeu,2022,1,26798625.0,0.0,0.0
+Westminster Pha,2022,33,26445699.0,0.0,0.0
+"Orexo US, Inc.",2022,1,26416648.0,0.0,0.0
+Pfizer Labs.,2022,2,26173674.0,0.0,0.0
+Ibsa Pharma Inc,2022,4,26049016.0,0.0,0.0
+Travere Therape,2022,2,26032393.0,0.0,0.0
+Amryt/Chiesi,2022,2,25669104.0,0.0,0.0
+Wockhardt USA L,2022,15,25605046.0,0.0,0.0
+Ultimed Inc,2022,16,25524029.0,0.0,0.0
+Be Pharmaceutic,2022,2,25142995.0,0.0,0.0
+Recordati Rare,2022,5,24748968.0,0.0,0.0
+Ayurax,2022,2,24647326.0,0.0,0.0
+Trigen Laborato,2022,13,24538075.0,0.0,0.0
+Shire/Takeda Ph,2022,1,24448570.0,0.0,0.0
+Hikma Pharmaceu,2022,13,24320807.0,0.0,0.0
+Virtus Pharmace,2022,13,23631616.0,0.0,0.0
+Dista Labs,2022,1,23441957.0,0.0,0.0
+Glenmark Pharma*,2022,1,23404310.0,0.0,0.0
+Leo Pharma Inc.,2022,4,22776325.0,0.0,0.0
+Time-Cap Labs,2022,7,22628585.0,0.0,0.0
+Cosette Pharmac*,2022,2,22531307.0,0.0,0.0
+Amneal Pharmace*,2022,4,22089006.0,0.0,0.0
+Bayer Inc.,2022,1,22001911.0,0.0,0.0
+Ina Pharmaceuti,2022,1,21660130.0,0.0,0.0
+Padagis*,2022,1,21657169.0,0.0,0.0
+Astrazeneca/H2,2022,2,21454566.0,0.0,0.0
+Sanofi-Pasteur,2022,12,20830439.0,0.0,0.0
+Ferring Ph Inc,2022,3,20681297.0,0.0,0.0
+Dr.Reddy'S Lab*,2022,3,20509668.0,0.0,0.0
+Novartis/Harrow,2022,3,20224600.0,0.0,0.0
+Pharmaessentia,2022,1,20049428.0,0.0,0.0
+Northstar Rx Ll*,2022,5,20022445.0,0.0,0.0
+Vistapharm/Pai,2022,18,19542950.0,0.0,0.0
+Vitruvias Thera,2022,5,19532238.0,0.0,0.0
+Oxford Pharmace,2022,10,19419384.0,0.0,0.0
+Taro Pharm USA*,2022,3,19403077.0,0.0,0.0
+Travere/Mirum P,2022,1,19086742.0,0.0,0.0
+Amphastar Pharm,2022,3,18884748.0,0.0,0.0
+Woodward Pharma,2022,8,18471750.0,0.0,0.0
+Sun Pharmaceuti*,2022,2,18360238.0,0.0,0.0
+"Medexus Pharma,",2022,1,17615129.0,0.0,0.0
+Nabriva Therape*,2022,1,17112892.0,0.0,0.0
+Antares Pharma,2022,2,16947956.0,0.0,0.0
+Acella Pharmace,2022,11,16924869.0,0.0,0.0
+Apellis Pharmac,2022,1,16547290.0,0.0,0.0
+Fh2 Pharma LLC,2022,3,16507968.0,0.0,0.0
+Mylan Spec/Bioc,2022,3,16440485.0,0.0,0.0
+Morton Grove Ph,2022,23,16059134.0,0.0,0.0
+Eli Lilly & Co.*,2022,1,15998193.0,0.0,0.0
+Sandoz*,2022,5,15788691.0,0.0,0.0
+"Optinose US, In",2022,1,15573543.0,0.0,0.0
+Epizyme Inc/Ips,2022,1,14801232.0,0.0,0.0
+Akcea Therapeut,2022,1,14722442.0,0.0,0.0
+Verity Pharmace,2022,1,14688634.0,0.0,0.0
+Tersera Therape,2022,5,14621057.0,0.0,0.0
+Astrazeneca/Cov,2022,2,14507747.0,0.0,0.0
+Sagent Pharmace,2022,44,14252933.0,0.0,0.0
+Mutual Pharm Co,2022,18,14091397.0,0.0,0.0
+Laurus Labs Lim,2022,11,13976287.0,0.0,0.0
+Sun Pharma Glob*,2022,1,13871886.0,0.0,0.0
+Helsinn Therape,2022,3,13841383.0,0.0,0.0
+Owen Mumford Us,2022,12,13809330.0,0.0,0.0
+Ani Pharmaceuti*,2022,1,13393358.0,0.0,0.0
+Xttrium Labs.,2022,1,13381219.0,0.0,0.0
+Bausch Health U*,2022,1,13367911.0,0.0,0.0
+Aptalis/Allerga,2022,6,13351246.0,0.0,0.0
+Affordable Phar,2022,3,13330698.0,0.0,0.0
+HLS Therapeutic,2022,1,13300890.0,0.0,0.0
+Noven Therapeut,2022,5,12841161.0,0.0,0.0
+Allison Medical,2022,10,12656124.0,0.0,0.0
+Aurinia Pharma,2022,1,12639888.0,0.0,0.0
+Adapt Pharma In,2022,1,12345513.0,0.0,0.0
+Kala/Alcon Labo,2022,2,12216656.0,0.0,0.0
+Orphan Europe/R,2022,2,12187941.0,0.0,0.0
+Eyevance/Harrow,2022,5,12182671.0,0.0,0.0
+Cintex Services,2022,4,12129456.0,0.0,0.0
+Biodelivery Sci,2022,1,12094634.0,0.0,0.0
+Jazz/Axsome,2022,1,11955146.0,0.0,0.0
+Neurocrine/Amne,2022,1,11855741.0,0.0,0.0
+Oceanside Pharm*,2022,1,11818604.0,0.0,0.0
+Amici Pharmaceu,2022,7,11734456.0,0.0,0.0
+Chemocentryx/Am,2022,1,11726921.0,0.0,0.0
+Kiniksa Pharmac,2022,1,11710170.0,0.0,0.0
+"Cmp Pharma, Inc*",2022,1,11577377.0,0.0,0.0
+Oyster Point Ph,2022,1,11557368.0,0.0,0.0
+"Daiichi Sankyo,",2022,3,11277923.0,0.0,0.0
+Galderma Labora,2022,11,11271080.0,0.0,0.0
+App/Fresenius K,2022,36,11183010.0,0.0,0.0
+Therapeut/Mayne,2022,3,11121275.0,0.0,0.0
+Ptc Therapeutic,2022,1,11065608.0,0.0,0.0
+Xellia Pharmace,2022,11,10854144.0,0.0,0.0
+Novo Nordisk-Wa,2022,10,10760810.0,0.0,0.0
+Chartwell Rx Ll,2022,35,10665862.0,0.0,0.0
+Shionogi Pharma,2022,4,10601497.0,0.0,0.0
+Durata/Allergan,2022,1,10515065.0,0.0,0.0
+Provell Pharmac,2022,1,10513004.0,0.0,0.0
+Neurelis Inc.,2022,1,10355205.0,0.0,0.0
+Veloxis Pharmac,2022,1,10310900.0,0.0,0.0
+Patriot Pharmac,2022,6,10174237.0,0.0,0.0
+Actavis/Teva*,2022,4,10133181.0,0.0,0.0
+Tolmar Inc.,2022,2,10076268.0,0.0,0.0
+Astrazeneca/Ale,2022,1,10000943.0,0.0,0.0
+Gavis/Lupin,2022,10,9963835.0,0.0,0.0
+"Almirall, LLC",2022,7,9915371.0,0.0,0.0
+Almatica/Upsher,2022,5,9891354.0,0.0,0.0
+Amylyx Pharmace,2022,1,9885348.0,0.0,0.0
+Millicent Pharm,2022,2,9719487.0,0.0,0.0
+Major Pharmaceu,2022,188,9569398.0,0.0,0.0
+Pharmaand Gmbh,2022,1,9274874.0,0.0,0.0
+WG Critical Car,2022,16,9214524.0,0.0,0.0
+Forte Bio-Pharm,2022,2,9177304.0,0.0,0.0
+X-Gen Pharmaceu,2022,10,9163017.0,0.0,0.0
+Mhc Medical Pro,2022,13,9094684.0,0.0,0.0
+Macoven Pharmac,2022,2,8926960.0,0.0,0.0
+Carwin Associat,2022,4,8565196.0,0.0,0.0
+"Solubiomix, LLC",2022,2,8467632.0,0.0,0.0
+Vivus,2022,1,8180968.0,0.0,0.0
+"Myokardia, Inc.",2022,1,8095504.0,0.0,0.0
+Biogen-Idec*,2022,1,8056429.0,0.0,0.0
+Assertio Therap,2022,2,8035647.0,0.0,0.0
+Global Diabetic,2022,9,7971672.0,0.0,0.0
+Meitheal Pharma,2022,16,7902692.0,0.0,0.0
+Pfizer US Pharm*,2022,3,7896046.0,0.0,0.0
+Mdd US Operatio,2022,1,7703748.0,0.0,0.0
+Antares/Otter,2022,1,7438959.0,0.0,0.0
+Cameron Pharmac,2022,2,7398239.0,0.0,0.0
+Napo Pharmaceut,2022,1,7379846.0,0.0,0.0
+Sunrise Pharmac,2022,7,7331435.0,0.0,0.0
+Wilshire Pharma,2022,8,7273362.0,0.0,0.0
+Mylan/Archis Ph,2022,2,7233249.0,0.0,0.0
+Zogenix/UCB Pha,2022,1,7233074.0,0.0,0.0
+Kyowa/Cumberlan,2022,1,7189513.0,0.0,0.0
+Teva Select Bra,2022,1,7120762.0,0.0,0.0
+GSK/Woodward Ph,2022,2,6876611.0,0.0,0.0
+Fougera/Sandoz*,2022,1,6874453.0,0.0,0.0
+Alvogen/Upsher,2022,1,6783970.0,0.0,0.0
+New Amer/Melint,2022,2,6750891.0,0.0,0.0
+"Secura Bio, Inc",2022,1,6678552.0,0.0,0.0
+Emmaus Medical,2022,1,6571999.0,0.0,0.0
+Nipro Diag/Triv,2022,4,6502932.0,0.0,0.0
+Sebela/Legacy P,2022,6,6478978.0,0.0,0.0
+Archis Pharma L,2022,2,6454924.0,0.0,0.0
+Eci Pharmaceuti,2022,9,6423042.0,0.0,0.0
+Burel Pharmaceu,2022,10,6413301.0,0.0,0.0
+BMS-Abraxis Bio,2022,1,6230058.0,0.0,0.0
+Coherus Bioscie,2022,1,6204814.0,0.0,0.0
+Pacific-Zydus (,2022,2,6182540.0,0.0,0.0
+Alvogen Inc*,2022,2,6148488.0,0.0,0.0
+Greenstone/Pras,2022,6,6013852.0,0.0,0.0
+Woodward/Waylis,2022,1,5939892.0,0.0,0.0
+Amring-Nordic,2022,4,5830415.0,0.0,0.0
+Puracap Laborat,2022,8,5740570.0,0.0,0.0
+Method Pharmace,2022,12,5640900.0,0.0,0.0
+Tolmar/Cosette,2022,1,5631369.0,0.0,0.0
+"Ardelyx, Inc",2022,1,5485812.0,0.0,0.0
+Digestive Care,2022,1,5484305.0,0.0,0.0
+Azurity Pharmac,2022,8,5480814.0,0.0,0.0
+Orapharma,2022,1,5467459.0,0.0,0.0
+Akorn Inc.*,2022,2,5443043.0,0.0,0.0
+Fosun Pharma Us,2022,12,5371514.0,0.0,0.0
+"Apnar Pharma, L",2022,3,5303456.0,0.0,0.0
+Quagen Pharmace,2022,8,5283085.0,0.0,0.0
+Emerald Therape,2022,1,5150262.0,0.0,0.0
+Mylan Specialty,2022,1,4979624.0,0.0,0.0
+Averitas Pharma,2022,1,4952531.0,0.0,0.0
+Sunvn/Wdwd/Wayl,2022,1,4925760.0,0.0,0.0
+Ritedose Pharma,2022,4,4885758.0,0.0,0.0
+Orchid/Bionphar,2022,8,4869157.0,0.0,0.0
+Alcon/Novartis,2022,1,4820042.0,0.0,0.0
+Horizon Pharma,2022,1,4775335.0,0.0,0.0
+Greenstone LLC.*,2022,1,4640928.0,0.0,0.0
+Janssen/Vanda,2022,1,4610821.0,0.0,0.0
+Sanofi/Regenero,2022,1,4568915.0,0.0,0.0
+Chiasma Inc.,2022,1,4544439.0,0.0,0.0
+Cumberland Phar,2022,2,4411334.0,0.0,0.0
+Celgene/Amgen,2022,1,4275593.0,0.0,0.0
+E5 Pharma,2022,2,4264373.0,0.0,0.0
+"Micro Labs USA,*",2022,1,4244851.0,0.0,0.0
+Allergan/Abbvie,2022,3,4192367.0,0.0,0.0
+Teligent Pharma,2022,11,4056314.0,0.0,0.0
+Leading Pharma*,2022,1,3821585.0,0.0,0.0
+Par-Premier Pro,2022,2,3790927.0,0.0,0.0
+Par Pharmaceuti,2022,10,3757961.0,0.0,0.0
+Diabetic Supply,2022,6,3679156.0,0.0,0.0
+Quinn-Fpp,2022,4,3652504.0,0.0,0.0
+Partner Therape,2022,1,3645063.0,0.0,0.0
+Manchester/Miru,2022,1,3638799.0,0.0,0.0
+Wal-Mart Stores,2022,5,3633336.0,0.0,0.0
+Silarx/Lannett,2022,8,3494174.0,0.0,0.0
+Egalet/Zyla Lif,2022,2,3471969.0,0.0,0.0
+H2 Pharma LLC,2022,4,3462613.0,0.0,0.0
+Bausch & Lomb I*,2022,1,3452282.0,0.0,0.0
+Genentech/Wayli,2022,1,3441813.0,0.0,0.0
+B.Braun,2022,26,3424971.0,0.0,0.0
+Misemer Pharmac,2022,2,3413812.0,0.0,0.0
+Myl-Via/Xiromed,2022,12,3338525.0,0.0,0.0
+Monarch Phrm,2022,2,3306223.0,0.0,0.0
+Clarus/Tolmar,2022,1,3293190.0,0.0,0.0
+Nephron Corp,2022,5,3269109.0,0.0,0.0
+Athenex Pharmac,2022,18,3257129.0,0.0,0.0
+"Biocomp Pharma,",2022,4,3233741.0,0.0,0.0
+Banner Life Sci,2022,2,3125314.0,0.0,0.0
+Up-Sm/Tonix Pha,2022,2,3119732.0,0.0,0.0
+Redhill Biophar,2022,1,3111790.0,0.0,0.0
+Florida Pharmac,2022,8,3100714.0,0.0,0.0
+Rochester Pharm,2022,1,3060408.0,0.0,0.0
+Laboratoire Hra,2022,2,3046105.0,0.0,0.0
+Vertical/Avion,2022,1,3027712.0,0.0,0.0
+Amneal Bioscien,2022,9,3022027.0,0.0,0.0
+"Adma Biologics,",2022,2,3019121.0,0.0,0.0
+"Innogenix, Inc.",2022,2,2983645.0,0.0,0.0
+Exelan Pharmace,2022,34,2940174.0,0.0,0.0
+Viona Pharmaceu*,2022,2,2927578.0,0.0,0.0
+Validus Pharmac,2022,6,2902614.0,0.0,0.0
+Merz,2022,2,2876833.0,0.0,0.0
+Actavis/Allerga,2022,3,2861126.0,0.0,0.0
+Solaris Pharma,2022,3,2860513.0,0.0,0.0
+Arkray USA,2022,7,2820734.0,0.0,0.0
+Actavis/Allerga*,2022,1,2820127.0,0.0,0.0
+Guardian Chem.,2022,1,2806041.0,0.0,0.0
+Dermavant Scien,2022,1,2800009.0,0.0,0.0
+Axsome Therapeu,2022,2,2796190.0,0.0,0.0
+Poly Pharmaceut,2022,1,2771630.0,0.0,0.0
+"Uswm, LLC, D.B.",2022,3,2771488.0,0.0,0.0
+Amer. Regent,2022,10,2724852.0,0.0,0.0
+Walgreen Co.,2022,7,2697946.0,0.0,0.0
+Leadiant Biosci,2022,4,2680080.0,0.0,0.0
+Medtronic Minim,2022,2,2678417.0,0.0,0.0
+Epi Health/Mayn,2022,1,2655700.0,0.0,0.0
+Medicure Intern,2022,1,2602511.0,0.0,0.0
+Calliditas Ther,2022,1,2522852.0,0.0,0.0
+Melinta Therape,2022,4,2466530.0,0.0,0.0
+Teva Women's He,2022,6,2459149.0,0.0,0.0
+Colgate Oral Ph,2022,7,2434659.0,0.0,0.0
+Idorsia Pharmac,2022,1,2396493.0,0.0,0.0
+Fresenius Kabi*,2022,6,2342596.0,0.0,0.0
+Ultragenyx Phar,2022,1,2240768.0,0.0,0.0
+Aquestive/Otter,2022,1,2235181.0,0.0,0.0
+Winder Laborato,2022,3,2217874.0,0.0,0.0
+"Oakrum Pharma,",2022,1,2140989.0,0.0,0.0
+Oryza Pharmaceu,2022,2,2128913.0,0.0,0.0
+Alembic Pharmac*,2022,2,2121960.0,0.0,0.0
+Heritage Pharma,2022,3,2071739.0,0.0,0.0
+Amring-Nordic*,2022,1,2052587.0,0.0,0.0
+Slv Pharmaceuti,2022,3,2043617.0,0.0,0.0
+Mallinckrodt Br,2022,1,1982538.0,0.0,0.0
+"STI Pharma, LLC",2022,4,1961462.0,0.0,0.0
+Currax Pharmace,2022,2,1890984.0,0.0,0.0
+Egalet/Zyla Lif*,2022,1,1840708.0,0.0,0.0
+Woodward Pharma*,2022,1,1831787.0,0.0,0.0
+Phoenix Healthc,2022,1,1812174.0,0.0,0.0
+Mirum Pharmaceu,2022,1,1784094.0,0.0,0.0
+Crown Laborator,2022,4,1773350.0,0.0,0.0
+Arise Medical L,2022,5,1772407.0,0.0,0.0
+Amerigen/Ani Ph,2022,1,1769250.0,0.0,0.0
+Redmont Pharmac,2022,1,1765237.0,0.0,0.0
+Avkare,2022,38,1748470.0,0.0,0.0
+"SA3, LLC",2022,1,1626418.0,0.0,0.0
+Glasshouse Phar,2022,3,1606507.0,0.0,0.0
+Baxter Healthca*,2022,4,1604727.0,0.0,0.0
+"Sdi USA, Inc.",2022,4,1600793.0,0.0,0.0
+Ascend Therapeu,2022,2,1592317.0,0.0,0.0
+Fresenius-Premi,2022,24,1591127.0,0.0,0.0
+Agios Pharmaceu,2022,1,1573075.0,0.0,0.0
+Armas Pharmaceu,2022,5,1560852.0,0.0,0.0
+Impel Pharmaceu,2022,1,1534222.0,0.0,0.0
+Sheffield Pharm,2022,4,1514601.0,0.0,0.0
+Ingenus Pharmac*,2022,1,1500934.0,0.0,0.0
+Covis/Legacy Ph,2022,3,1500911.0,0.0,0.0
+Trividia Health,2022,1,1457761.0,0.0,0.0
+Melinta Therape*,2022,1,1429073.0,0.0,0.0
+Marnel Pharm.,2022,1,1428065.0,0.0,0.0
+Cequr Corporati,2022,2,1394706.0,0.0,0.0
+"Evoke Pharma, I",2022,1,1393712.0,0.0,0.0
+Pernix Therapeu,2022,1,1379343.0,0.0,0.0
+Hospira/Pfizer*,2022,7,1340933.0,0.0,0.0
+Versapharm/Akor,2022,4,1330105.0,0.0,0.0
+Sarfez Pharmace,2022,1,1329075.0,0.0,0.0
+Dash/Natco Phar,2022,5,1288774.0,0.0,0.0
+Seton Pharmaceu,2022,10,1287854.0,0.0,0.0
+"Profounda, Inc",2022,1,1283054.0,0.0,0.0
+Allegis Pharmac,2022,3,1282957.0,0.0,0.0
+Albireo/Ipsen,2022,1,1258158.0,0.0,0.0
+US Diagnostics,2022,5,1255391.0,0.0,0.0
+Solco Healthcar*,2022,1,1214721.0,0.0,0.0
+"Exeltis USA, In",2022,9,1204987.0,0.0,0.0
+Waylis Therapeu,2022,3,1200867.0,0.0,0.0
+Wallace/Mylan,2022,3,1192682.0,0.0,0.0
+Roche Labs.,2022,2,1183007.0,0.0,0.0
+Noden-Lxo US In,2022,1,1181045.0,0.0,0.0
+Mckesson Packag,2022,21,1173019.0,0.0,0.0
+"Alk-Abello, Inc",2022,3,1160829.0,0.0,0.0
+Auromedics-Nova,2022,2,1157050.0,0.0,0.0
+Novartis*,2022,1,1147267.0,0.0,0.0
+"Jg Pharma, Inc.",2022,2,1129801.0,0.0,0.0
+Leucadia/Hikma,2022,2,1118272.0,0.0,0.0
+Ohm Labs.,2022,1,1097859.0,0.0,0.0
+Journey Medical,2022,4,1078315.0,0.0,0.0
+Cycle Pharmaceu,2022,1,1019385.0,0.0,0.0
+Intra-Sana Labo,2022,1,1011523.0,0.0,0.0
+Sandoz Inc.,2022,1,990360.0,0.0,0.0
+Aprecia/Prasco,2022,1,963727.0,0.0,0.0
+Meda/Mylan Spec,2022,1,915251.0,0.0,0.0
+Mission Pharm.,2022,4,914858.0,0.0,0.0
+Teva Parenteral,2022,11,891631.0,0.0,0.0
+Quagen Pharmace*,2022,1,877084.0,0.0,0.0
+Solstice/Supern,2022,1,865535.0,0.0,0.0
+"Biocodex, Inc",2022,1,854407.0,0.0,0.0
+Apollo/Provepha,2022,1,851351.0,0.0,0.0
+Xspire Pharma,2022,4,848576.0,0.0,0.0
+Marlex Pharm.,2022,54,844632.0,0.0,0.0
+Adc Therapeutic,2022,1,823081.0,0.0,0.0
+Vistapharm,2022,2,789571.0,0.0,0.0
+"IGI Labs, Inc./",2022,4,762538.0,0.0,0.0
+Modavar Pharmac,2022,5,758907.0,0.0,0.0
+Neos Brands/Ayt,2022,2,722741.0,0.0,0.0
+Mayne/Dr. Reddy,2022,1,711429.0,0.0,0.0
+"Almaject, Inc",2022,3,707506.0,0.0,0.0
+I3 Pharmaceutic,2022,2,705365.0,0.0,0.0
+Fresenius-Novap,2022,7,705083.0,0.0,0.0
+Apotex-Novaplus,2022,1,699923.0,0.0,0.0
+Xspire/Key Ther,2022,2,694113.0,0.0,0.0
+Novugen Pharma,2022,1,669762.0,0.0,0.0
+Hisun Pharmaceu,2022,1,667105.0,0.0,0.0
+Tetraphase Phar,2022,1,664236.0,0.0,0.0
+Lifsa Drugs LLC,2022,2,662682.0,0.0,0.0
+"Cmp Pharma, Inc",2022,5,653638.0,0.0,0.0
+Hospira-Novaplu,2022,8,653536.0,0.0,0.0
+Heb Grocery Com,2022,2,634171.0,0.0,0.0
+Acerus Pharma,2022,1,616094.0,0.0,0.0
+Xpress Medical,2022,1,610349.0,0.0,0.0
+Avion Pharmaceu,2022,6,607012.0,0.0,0.0
+Pfizer/Baxter,2022,1,603995.0,0.0,0.0
+Saol/Amneal Pha,2022,2,587546.0,0.0,0.0
+"Athem, LLC",2022,4,584289.0,0.0,0.0
+Boehringer Ing.*,2022,1,583545.0,0.0,0.0
+Medunik USA,2022,1,577549.0,0.0,0.0
+Galt Pharmaceut,2022,1,568458.0,0.0,0.0
+"Htl-Strefa, Inc",2022,1,567042.0,0.0,0.0
+Ironshore Pharm,2022,1,547269.0,0.0,0.0
+Leadiant Biosci*,2022,1,543715.0,0.0,0.0
+Denmat Holdings,2022,1,543273.0,0.0,0.0
+Bd Diabetes,2022,7,519065.0,0.0,0.0
+Ferring Ph Inc*,2022,1,518805.0,0.0,0.0
+Rugby,2022,3,517561.0,0.0,0.0
+AHP,2022,134,493598.0,0.0,0.0
+International M*,2022,1,462286.0,0.0,0.0
+Yiling Pharmace,2022,9,458427.0,0.0,0.0
+"Hepalink USA, I",2022,1,454339.0,0.0,0.0
+Nalpropion/Curr,2022,1,447017.0,0.0,0.0
+Patrin Pharma,2022,3,436653.0,0.0,0.0
+Cypress Pharm.,2022,4,426619.0,0.0,0.0
+Xlcare Pharmace,2022,16,426129.0,0.0,0.0
+Specialty Med,2022,5,393283.0,0.0,0.0
+Medimetriks Pha,2022,7,380048.0,0.0,0.0
+Perrigo Diabete,2022,10,375529.0,0.0,0.0
+Dynarex Corp.,2022,5,372636.0,0.0,0.0
+Vyne/Journey,2022,1,371793.0,0.0,0.0
+"Kaleo, Inc.",2022,1,361941.0,0.0,0.0
+Vertical Pharm,2022,3,360005.0,0.0,0.0
+"Bpi Labs, LLC",2022,3,356725.0,0.0,0.0
+Hikma/Emergent,2022,1,354553.0,0.0,0.0
+Fera Pharmaceut,2022,1,341512.0,0.0,0.0
+Sherwood,2022,4,340636.0,0.0,0.0
+Bioverativ/Reco,2022,1,336833.0,0.0,0.0
+Leader,2022,4,334656.0,0.0,0.0
+Sandoz-Novaplus,2022,3,333654.0,0.0,0.0
+Virtus Pharmace*,2022,1,324780.0,0.0,0.0
+Ritedose Pharma*,2022,1,318411.0,0.0,0.0
+Morphosys/Incyt,2022,1,312555.0,0.0,0.0
+"Cotherix, Inc.",2022,1,312485.0,0.0,0.0
+Casper Pharma L,2022,1,312224.0,0.0,0.0
+Genus Lifescien,2022,1,311593.0,0.0,0.0
+App-Premierpro,2022,4,309960.0,0.0,0.0
+Owp Pharmaceuti,2022,6,309077.0,0.0,0.0
+BMS/H2 Pharma L,2022,2,304876.0,0.0,0.0
+Bausch/Lacer,2022,1,301496.0,0.0,0.0
+Kartha Pharmace,2022,1,288719.0,0.0,0.0
+Arise Pharmaceu,2022,1,281156.0,0.0,0.0
+GSK/Bavarian No,2022,1,272944.0,0.0,0.0
+Corium/Prasco L,2022,2,272846.0,0.0,0.0
+Vensun/Strides,2022,7,271531.0,0.0,0.0
+"Mikart, Inc",2022,1,265734.0,0.0,0.0
+Avondale Pharma,2022,1,264904.0,0.0,0.0
+International M,2022,5,264496.0,0.0,0.0
+Radha Pharmaceu,2022,6,258010.0,0.0,0.0
+Heron Therapeut,2022,2,245235.0,0.0,0.0
+Burel/Prasco La,2022,2,243551.0,0.0,0.0
+Bioramo,2022,1,238974.0,0.0,0.0
+Nextgen Pharmac,2022,2,236710.0,0.0,0.0
+"Neolpharma, Inc",2022,1,234322.0,0.0,0.0
+Lifestar Pharma*,2022,1,227951.0,0.0,0.0
+Sagent-Premierp,2022,2,221400.0,0.0,0.0
+Wraser Pharma,2022,2,220511.0,0.0,0.0
+Teva-Novaplus,2022,1,218801.0,0.0,0.0
+Claris/Baxter,2022,6,218043.0,0.0,0.0
+Acella Pharmace*,2022,1,211797.0,0.0,0.0
+Antares/Verity,2022,1,207464.0,0.0,0.0
+Sandoz-Premier,2022,2,207014.0,0.0,0.0
+Sam'S West Inc,2022,4,201282.0,0.0,0.0
+Valneva,2022,1,198625.0,0.0,0.0
+Jacobus Pharm.,2022,1,198320.0,0.0,0.0
+Dusa/Sun Pharma,2022,1,196105.0,0.0,0.0
+Qualitest,2022,1,191112.0,0.0,0.0
+Kmm Pharmaceuti,2022,2,189664.0,0.0,0.0
+Mylan Instituti*,2022,4,177076.0,0.0,0.0
+"Derm Ventures,",2022,1,173864.0,0.0,0.0
+Vistapharm/Azur,2022,1,166249.0,0.0,0.0
+Larken Labs,2022,5,163191.0,0.0,0.0
+Nomax Inc,2022,1,162669.0,0.0,0.0
+Edwards Pharm.,2022,1,156003.0,0.0,0.0
+West-Ward-Novap,2022,5,152928.0,0.0,0.0
+Beach Products,2022,2,150145.0,0.0,0.0
+Noble Pharmaceu*,2022,1,148159.0,0.0,0.0
+Excellium Pharm,2022,7,145894.0,0.0,0.0
+Slate Run Pharm*,2022,2,145675.0,0.0,0.0
+Amerisource-Gnp,2022,3,139152.0,0.0,0.0
+Acrotech Biopha,2022,1,134321.0,0.0,0.0
+"Civica, Inc.",2022,7,129606.0,0.0,0.0
+Zameer Pharmace,2022,2,127073.0,0.0,0.0
+Delta Hi-Tech,2022,7,126272.0,0.0,0.0
+Rite Aid Corp.,2022,3,122047.0,0.0,0.0
+Pharmacy Value,2022,2,121264.0,0.0,0.0
+Atland Pharmace,2022,1,119161.0,0.0,0.0
+Exela Pharma Sc,2022,2,118600.0,0.0,0.0
+Puretek Corpora,2022,4,118246.0,0.0,0.0
+Nova Laboratori,2022,1,116167.0,0.0,0.0
+Greer Laborator,2022,1,111222.0,0.0,0.0
+B.Braun*,2022,1,110115.0,0.0,0.0
+Piramal Critica,2022,2,108755.0,0.0,0.0
+Nobelpharma Ame,2022,1,108684.0,0.0,0.0
+Amag/Covis Phar,2022,1,104674.0,0.0,0.0
+Pfizer-Novaplus,2022,3,102944.0,0.0,0.0
+3M Espe Dental,2022,1,102920.0,0.0,0.0
+Hospira-Novaplu*,2022,1,102201.0,0.0,0.0
+Promius/Upsher-,2022,1,102076.0,0.0,0.0
+Parapro LLC,2022,1,98871.0,0.0,0.0
+Bi-Coastal Phar,2022,7,97163.0,0.0,0.0
+Mycovia Pharmac,2022,1,95338.0,0.0,0.0
+Jaymac Pharma,2022,1,92859.0,0.0,0.0
+Xellia-Premierp,2022,1,91429.0,0.0,0.0
+Medicore,2022,4,89716.0,0.0,0.0
+"Almaject, Inc*",2022,1,84652.0,0.0,0.0
+Megalith Pharma,2022,3,84315.0,0.0,0.0
+Quality Medical,2022,2,83387.0,0.0,0.0
+Lupin/Evofem,2022,1,82812.0,0.0,0.0
+Becton Dickinso,2022,10,80890.0,0.0,0.0
+Avalo Therapeut,2022,1,79530.0,0.0,0.0
+Azurity/Carnegi,2022,1,79182.0,0.0,0.0
+Evofem Bioscien,2022,1,77896.0,0.0,0.0
+Alcon/Eyevance,2022,1,77624.0,0.0,0.0
+Hi-Tech/Akorn C*,2022,1,74262.0,0.0,0.0
+Facet Technolog,2022,1,74209.0,0.0,0.0
+Lupin Pharmaceu*,2022,1,67116.0,0.0,0.0
+Provepharm Inc.,2022,2,65352.0,0.0,0.0
+Ipg Pharmaceuti,2022,6,64899.0,0.0,0.0
+Tersera/Pangea,2022,1,62822.0,0.0,0.0
+Royal Pharmaceu,2022,3,60628.0,0.0,0.0
+"Gsms, Inc.",2022,27,57452.0,0.0,0.0
+Wyeth-Prepr/Pfi,2022,1,52977.0,0.0,0.0
+Fosun Pharma Us*,2022,1,51853.0,0.0,0.0
+CVS,2022,3,51664.0,0.0,0.0
+Ranbaxy Pharmac,2022,10,49128.0,0.0,0.0
+"Afaxys, Inc.",2022,11,49109.0,0.0,0.0
+Pfizer-Premierp,2022,1,48813.0,0.0,0.0
+"Duchesnay USA,",2022,2,46821.0,0.0,0.0
+Avet-Premierpro,2022,3,45294.0,0.0,0.0
+Epi Health LLC,2022,1,43812.0,0.0,0.0
+Sm-Strategic So,2022,2,43558.0,0.0,0.0
+Chartwell Rx Ll*,2022,2,42839.0,0.0,0.0
+Methapharm Inc,2022,3,42466.0,0.0,0.0
+Austarpharma Ll,2022,3,41233.0,0.0,0.0
+Covidien/Kendal,2022,7,41139.0,0.0,0.0
+Teva-Premierpro,2022,1,40900.0,0.0,0.0
+Sky Pharmaceuti,2022,6,38388.0,0.0,0.0
+Can-Am/Access C,2022,6,38204.0,0.0,0.0
+Wallace/Mylan*,2022,1,35858.0,0.0,0.0
+Hm-Strategic So,2022,1,35087.0,0.0,0.0
+Adare Pharmaceu,2022,1,34733.0,0.0,0.0
+Bryant Ranch Pr,2022,9,34414.0,0.0,0.0
+Fresenius-Premi*,2022,2,31579.0,0.0,0.0
+Harris Pharm,2022,1,31026.0,0.0,0.0
+Covidien,2022,3,28173.0,0.0,0.0
+Bavarian Nordic,2022,1,27972.0,0.0,0.0
+Med.Plastic Dev,2022,3,26029.0,0.0,0.0
+Global Pharm,2022,2,25774.0,0.0,0.0
+Retractable Tec,2022,2,24349.0,0.0,0.0
+One Pharmaceuti,2022,6,23559.0,0.0,0.0
+Sanofi-Premierp,2022,1,22657.0,0.0,0.0
+Aiping Pharmace,2022,4,22446.0,0.0,0.0
+Smg Pharmaceuti,2022,1,22151.0,0.0,0.0
+Phar-Prep/Pfize,2022,3,20856.0,0.0,0.0
+Athenex Pharmac*,2022,1,20739.0,0.0,0.0
+Avet-Novaplus,2022,1,19311.0,0.0,0.0
+Fifty50 Pharmac,2022,2,18240.0,0.0,0.0
+Sebela/Legacy P*,2022,1,17979.0,0.0,0.0
+Avpak,2022,16,17210.0,0.0,0.0
+Natco Pharma Us,2022,2,16432.0,0.0,0.0
+Medecor Pharma,2022,1,15872.0,0.0,0.0
+Caraco Pharm,2022,2,15800.0,0.0,0.0
+Hosp/Pfiz-Premi,2022,1,15215.0,0.0,0.0
+Grifols-Icu Med,2022,1,14217.0,0.0,0.0
+"Civicascript, L",2022,1,13757.0,0.0,0.0
+Ranbaxy Pharma,2022,1,13586.0,0.0,0.0
+Impax/Amneal,2022,1,13118.0,0.0,0.0
+Meitheal-Novapl,2022,1,12409.0,0.0,0.0
+Meitheal-Premie,2022,1,11855.0,0.0,0.0
+Seton Pharmaceu*,2022,1,11821.0,0.0,0.0
+Int'L Ethical,2022,1,11492.0,0.0,0.0
+Alcon Surgical,2022,1,10120.0,0.0,0.0
+Vista Pharmaceu,2022,1,9523.0,0.0,0.0
+Precision Dose,2022,2,9103.0,0.0,0.0
+Fougera,2022,1,8942.0,0.0,0.0
+Dr. Reddy'S-Pre,2022,1,8319.0,0.0,0.0
+Sagent-Novaplus,2022,2,8286.0,0.0,0.0
+Salerno Pharmac,2022,1,7953.0,0.0,0.0
+Samson Medical,2022,2,7806.0,0.0,0.0
+Abbott Diabetes,2022,1,6584.0,0.0,0.0
+West-Ward-Premi,2022,2,5869.0,0.0,0.0
+Medicine Shop,2022,1,5719.0,0.0,0.0
+Repharm LLC,2022,1,5626.0,0.0,0.0
+Centurion Labs,2022,1,5552.0,0.0,0.0
+Exel Int'L Inc.,2022,2,5244.0,0.0,0.0
+Amer. Regent*,2022,1,5098.0,0.0,0.0
+Graxcell Pharma,2022,1,4736.0,0.0,0.0
+Paragon/Bausch,2022,1,4364.0,0.0,0.0
+Baxter-Premierp,2022,1,4137.0,0.0,0.0
+Polygen Pharmac,2022,2,4125.0,0.0,0.0
+AHP*,2022,1,3721.0,0.0,0.0
+International L,2022,8,3675.0,0.0,0.0
+Amneal-Premier,2022,1,3662.0,0.0,0.0
+Bd Medical Surg,2022,3,3369.0,0.0,0.0
+Medstone Pharma,2022,2,3311.0,0.0,0.0
+Novadoz-Premier,2022,1,3057.0,0.0,0.0
+J&J Cons/Kenvue,2022,1,2970.0,0.0,0.0
+Laser Pharmaceu,2022,2,2891.0,0.0,0.0
+Banner Pharmaca,2022,1,2717.0,0.0,0.0
+Sagent Pharmace*,2022,1,2714.0,0.0,0.0
+West-Ward/Hi-No,2022,2,2576.0,0.0,0.0
+Grifols,2022,1,2561.0,0.0,0.0
+Dinorio Medical,2022,1,2528.0,0.0,0.0
+Method Pharmace*,2022,1,2390.0,0.0,0.0
+Belcher Pharmac,2022,2,1932.0,0.0,0.0
+Long Grove Phar,2022,1,1926.0,0.0,0.0
+Alivio Medical,2022,2,1901.0,0.0,0.0
+Rite Aid-Bd,2022,1,1692.0,0.0,0.0
+Meitheal Pharma*,2022,1,1580.0,0.0,0.0
+Whele LLC,2022,2,1501.0,0.0,0.0
+Chain Drug,2022,1,1482.0,0.0,0.0
+Landmark Supply,2022,1,1473.0,0.0,0.0
+Cambridge Thera,2022,2,1376.0,0.0,0.0
+Aphena Pharma S,2022,2,1353.0,0.0,0.0
+Safecor Health,2022,1,1350.0,0.0,0.0
+Mylan/Premierpr,2022,1,1345.0,0.0,0.0
+Pd-Rx Pharm,2022,3,1226.0,0.0,0.0
+Altaire Pharm,2022,2,1195.0,0.0,0.0
+Select Brand,2022,1,1169.0,0.0,0.0
+Virtue Rx,2022,1,1072.0,0.0,0.0
+Sancilio & Comp,2022,1,1043.0,0.0,0.0
+Biomes Pharmace,2022,2,1023.0,0.0,0.0
+Fresenius-Novap*,2022,1,985.0,0.0,0.0
+Athenex-Novaplu,2022,1,939.0,0.0,0.0
+Prodigy Diabete,2022,1,906.0,0.0,0.0
+Amneal Bio-Nova,2022,1,774.0,0.0,0.0
+Sydon Labs LLC,2022,1,683.0,0.0,0.0
+Platinum Ventur,2022,1,674.0,0.0,0.0
+Icu Medical Inc,2022,1,631.0,0.0,0.0
+US Pharmaceutic,2022,1,573.0,0.0,0.0
+Meijer Inc.,2022,1,509.0,0.0,0.0
+Kroger Co,2022,2,507.0,0.0,0.0
+Cephazone Pharm*,2022,1,506.0,0.0,0.0
+Aventura Pharma,2022,1,478.0,0.0,0.0
+"Gsms, Inc.*",2022,1,475.0,0.0,0.0
+Artsana Spa,2022,1,418.0,0.0,0.0
+Mylan Inst-Nova,2022,1,367.0,0.0,0.0
+American Antibi,2022,1,348.0,0.0,0.0
+Arzol Chemical,2022,1,317.0,0.0,0.0
+Terumo,2022,1,260.0,0.0,0.0
+Metcure Pharmac,2022,1,242.0,0.0,0.0
+Pharmaceutica N,2022,1,239.0,0.0,0.0
+"Emc Pharma, LLC",2022,1,159.0,0.0,0.0
+Rx Elite,2022,1,117.0,0.0,0.0
+Proficient Rx L,2022,1,68.0,0.0,0.0
+BMS Primarycare,2023,18,19594167559.0,0.0,0.0
+Novo Nordisk,2023,44,18944053112.0,12273419824.0,0.6479
+Eli Lilly & Co.,2023,55,15908544199.0,9725240381.0,0.6113
+Boehringer Ing.,2023,23,15715325659.0,0.0,0.0
+Glaxosmithkline,2023,40,12554050753.0,0.0,0.0
+Astrazeneca,2023,32,12220623578.0,304702385.0,0.0249
+Abbvie US LLC,2023,31,11533099137.0,0.0,0.0
+Janssen Pharm.,2023,18,9543058795.0,0.0,0.0
+Sanofi-Aventis,2023,29,7881366499.0,302998642.0,0.0384
+Novartis,2023,54,7747230498.0,0.0,0.0
+Pfizer US Pharm,2023,60,6150746216.0,0.0,0.0
+Gilead Sciences,2023,20,6119763308.0,0.0,0.0
+Merck Sharp & D,2023,36,6082675637.0,0.0,0.0
+Allergan Inc.,2023,33,6044646965.0,0.0,0.0
+Celgene/BMS,2023,8,5915245610.0,0.0,0.0
+Amgen,2023,28,5458504565.0,0.0,0.0
+Astellas Pharma,2023,10,5214118467.0,0.0,0.0
+Janssen Biotech*,2023,2,3519275698.0,0.0,0.0
+Teva USA,2023,231,2965969679.0,0.0,0.0
+Aurobindo Pharm,2023,254,2773823361.0,0.0,0.0
+Viiv Healthcare,2023,15,2393097591.0,0.0,0.0
+"Pharmacyclics,",2023,1,2371893292.0,0.0,0.0
+Amneal Pharmace,2023,217,2283950625.0,0.0,0.0
+Incyte Corporat,2023,3,2042749957.0,0.0,0.0
+Takeda Pharmace,2023,27,1839411240.0,0.0,0.0
+Dr.Reddy'S Lab,2023,144,1834522822.0,0.0,0.0
+Mylan,2023,154,1762501901.0,0.0,0.0
+Neurocrine Bios,2023,2,1711618650.0,0.0,0.0
+"Bayer,Pharm Div",2023,20,1676943112.0,0.0,0.0
+Apotex Corp,2023,116,1608042379.0,0.0,0.0
+Zydus Pharmaceu,2023,152,1584431940.0,0.0,0.0
+Lupin Pharmaceu,2023,130,1580544889.0,0.0,0.0
+Janssen Biotech,2023,11,1487923207.0,0.0,0.0
+Otsuka America,2023,7,1380576768.0,0.0,0.0
+"Genentech, Inc.",2023,30,1332802524.0,0.0,0.0
+Amgen USA Inc.,2023,4,1331795282.0,0.0,0.0
+Salix Pharmaceu,2023,11,1225889603.0,0.0,0.0
+Camber Pharmace,2023,133,1186418197.0,0.0,0.0
+Ascend Laborato,2023,85,1184026977.0,0.0,0.0
+"Exelixis, Inc.",2023,2,1112771829.0,0.0,0.0
+"Cipla USA, Inc.",2023,83,1099391077.0,0.0,0.0
+Janssen Product,2023,9,1088470545.0,0.0,0.0
+Mallinck-Specgx,2023,29,1044255408.0,0.0,0.0
+Actelion Pharma,2023,4,1036790536.0,0.0,0.0
+Glenmark Pharma,2023,126,1011781904.0,0.0,0.0
+Sumitomo Pharma,2023,4,928800700.0,0.0,0.0
+Sandoz,2023,152,924940513.0,0.0,0.0
+Northstar Rx Ll,2023,179,914946479.0,0.0,0.0
+Eisai Inc.,2023,7,891550701.0,0.0,0.0
+Rising Pharm,2023,154,880285053.0,0.0,0.0
+"Beigene USA, In",2023,1,801426531.0,0.0,0.0
+Biogen-Idec,2023,8,782972830.0,0.0,0.0
+Amarin Pharma I,2023,1,763988447.0,0.0,0.0
+Actelion Pharma*,2023,1,758070464.0,0.0,0.0
+Solco Healthcar,2023,54,747852253.0,0.0,0.0
+Grifols Therape,2023,5,742404554.0,0.0,0.0
+Vertex Pharmace,2023,4,715202932.0,0.0,0.0
+CSL Behring LLC,2023,6,694158728.0,0.0,0.0
+Ajanta Pharma L,2023,40,682013390.0,0.0,0.0
+Prasco Labs,2023,46,671906826.0,0.0,0.0
+Baxalta US Inc.,2023,5,667688217.0,0.0,0.0
+Actavis/Teva,2023,149,655781866.0,0.0,0.0
+Alexion Pharmac,2023,3,641946705.0,0.0,0.0
+West-Ward/Hikma,2023,108,640745902.0,0.0,0.0
+United Therap,2023,8,636354826.0,0.0,0.0
+Horizon/Amgen,2023,10,632752819.0,0.0,0.0
+Acadia Pharmace,2023,2,614843410.0,0.0,0.0
+Par Pharm.,2023,77,609042086.0,0.0,0.0
+Alvogen Inc,2023,30,604981993.0,0.0,0.0
+Novadoz Pharmac,2023,31,584708184.0,0.0,0.0
+Teva Pharm,2023,20,577966269.0,0.0,0.0
+Accord Healthca,2023,77,563417739.0,0.0,0.0
+Regeneron Pharm,2023,5,561539527.0,0.0,0.0
+"Emd Serono, Inc",2023,6,507729694.0,0.0,0.0
+Torrent Pharmac,2023,48,506376036.0,0.0,0.0
+Unichem Pharmac,2023,41,497006378.0,0.0,0.0
+"Dompe US, Inc",2023,1,493161481.0,0.0,0.0
+Bausch & Lomb I,2023,45,480727077.0,0.0,0.0
+Biohaven/Pfizer,2023,1,478240312.0,0.0,0.0
+Teva Neuroscien,2023,5,473966001.0,0.0,0.0
+Novartis/Bausch,2023,1,472699911.0,0.0,0.0
+Jazz Pharmaceut,2023,4,466999442.0,0.0,0.0
+Fresenius Medic,2023,1,465812435.0,0.0,0.0
+Sunovion-Sumito,2023,1,455168823.0,0.0,0.0
+Alembic Pharmac,2023,101,451486598.0,0.0,0.0
+Nestle Nutritio,2023,2,445389314.0,0.0,0.0
+Purdue Pharma L,2023,3,436782342.0,0.0,0.0
+UCB Pharma,2023,8,429100235.0,0.0,0.0
+Alkermes Inc,2023,4,428391628.0,0.0,0.0
+Sun Pharmaceuti,2023,81,409610925.0,0.0,0.0
+Sun Pharma Glob,2023,53,407418855.0,0.0,0.0
+Alcon Laborator,2023,8,397352272.0,0.0,0.0
+Taro Pharm USA,2023,83,389116332.0,0.0,0.0
+Bd Diabetes/Emb,2023,22,371627570.0,0.0,0.0
+Collegium Pharm,2023,3,362032631.0,0.0,0.0
+Ingenus Pharmac,2023,46,358938492.0,0.0,0.0
+Breckenridge,2023,35,358562364.0,0.0,0.0
+UCB Pharma*,2023,3,355816957.0,0.0,0.0
+Octapharma USA,2023,4,337091830.0,0.0,0.0
+Sciegen Pharmac,2023,33,336713211.0,0.0,0.0
+Upsher-Smith La,2023,36,327469848.0,0.0,0.0
+Macleods Pharma,2023,62,325198223.0,0.0,0.0
+Granules Pharma,2023,21,319972863.0,0.0,0.0
+Biocon Pharma I,2023,15,318331950.0,0.0,0.0
+Mitsubishi Tana,2023,3,305160833.0,0.0,0.0
+Ani Pharmaceuti,2023,63,301949599.0,0.0,0.0
+Abbvie US LLC*,2023,2,289264539.0,0.0,0.0
+Wyeth/Pfizer*,2023,1,279329987.0,0.0,0.0
+Genzyme,2023,10,277740584.0,0.0,0.0
+Bausch Health U,2023,44,276397964.0,0.0,0.0
+Bio Products La,2023,2,270368587.0,0.0,0.0
+Padagis,2023,80,267971387.0,0.0,0.0
+Pfizer/Viatris,2023,26,265941926.0,0.0,0.0
+Insulet Corpora,2023,4,265475373.0,0.0,0.0
+Taiho Oncology,2023,3,260666909.0,0.0,0.0
+Strides Pharma,2023,61,258152010.0,0.0,0.0
+Avet Pharmaceut,2023,79,254649159.0,0.0,0.0
+"Micro Labs USA,",2023,40,250310030.0,0.0,0.0
+Lannett Co. Inc,2023,69,244323264.0,0.0,0.0
+Bluepoint Labor,2023,80,239330365.0,0.0,0.0
+Twi/Upsher,2023,17,235346688.0,0.0,0.0
+Slate Run Pharm,2023,25,233569671.0,0.0,0.0
+Greenstone LLC.,2023,55,233371955.0,0.0,0.0
+Oceanside Pharm,2023,45,229811920.0,0.0,0.0
+Corcept Therape,2023,1,228814734.0,0.0,0.0
+Shire US Inc.,2023,12,222405920.0,0.0,0.0
+Kedrion Biophar,2023,2,220010922.0,0.0,0.0
+"Argenx US, Inc",2023,2,208983463.0,0.0,0.0
+Smith&n/United,2023,2,203305854.0,0.0,0.0
+Epic Pharma LLC,2023,53,198494655.0,0.0,0.0
+"Radius Health,",2023,1,197623448.0,0.0,0.0
+Amylyx Pharmace,2023,1,197561230.0,0.0,0.0
+Intra-Cellular,2023,1,194921427.0,0.0,0.0
+Glaxosmithkline*,2023,2,192145074.0,0.0,0.0
+Kowa Pharmaceut,2023,2,190578913.0,0.0,0.0
+Vanda Pharmaceu,2023,3,189574495.0,0.0,0.0
+Zydus Pharmaceu*,2023,4,187187385.0,0.0,0.0
+Servier Pharmac,2023,1,184193061.0,0.0,0.0
+Keryx Biopharma,2023,1,182627699.0,0.0,0.0
+Organon LLC,2023,28,180816548.0,0.0,0.0
+Avanir Pharmace,2023,1,180648015.0,0.0,0.0
+Apotex Corp*,2023,6,180560949.0,0.0,0.0
+Novitium/Ani Ph,2023,44,178893725.0,0.0,0.0
+Tris Pharma Inc,2023,23,177809373.0,0.0,0.0
+Indivior Inc.,2023,3,175710817.0,0.0,0.0
+Encube Ethicals,2023,18,169329702.0,0.0,0.0
+Leading Pharma,2023,28,169184625.0,0.0,0.0
+Intercept Pharm,2023,1,163801289.0,0.0,0.0
+Insmed Incorpor,2023,1,161637429.0,0.0,0.0
+Advagen Pharma,2023,38,158614967.0,0.0,0.0
+"Vifor Pharma, I",2023,1,153775939.0,0.0,0.0
+Biodel/Collegiu,2023,1,149974661.0,0.0,0.0
+Legacy Pharmace,2023,26,149123626.0,0.0,0.0
+Catalyst Pharma,2023,1,146333212.0,0.0,0.0
+Kadmon/Sanofi-A,2023,1,146107630.0,0.0,0.0
+"KVK-Tech, Inc.",2023,24,145552871.0,0.0,0.0
+Array/Pfizer,2023,2,143847074.0,0.0,0.0
+Pharmacia-Upjhn,2023,36,143070275.0,0.0,0.0
+Astrazeneca/Pra,2023,1,140028972.0,0.0,0.0
+"Genentech, Inc.*",2023,1,135711700.0,0.0,0.0
+"Xiromed, LLC",2023,37,135266375.0,0.0,0.0
+Salix Pharmaceu*,2023,1,132882335.0,0.0,0.0
+Quallent Pharma,2023,43,129909006.0,0.0,0.0
+Stemline Therap,2023,1,127626022.0,0.0,0.0
+Pacific/Greenst,2023,8,126761467.0,0.0,0.0
+Qualitest/Par P,2023,18,125360524.0,0.0,0.0
+Mayne Pharma In,2023,59,123192342.0,0.0,0.0
+Asegua Therapeu,2023,2,122043240.0,0.0,0.0
+Sobi-Swedish Or,2023,3,120886159.0,0.0,0.0
+Rhodes Pharmace,2023,19,120509226.0,0.0,0.0
+Cosette Pharmac,2023,36,118281532.0,0.0,0.0
+Camber Pharmace*,2023,3,117824049.0,0.0,0.0
+Jubilant Cadist,2023,25,116826828.0,0.0,0.0
+Viona Pharmaceu,2023,29,115557669.0,0.0,0.0
+Teva USA*,2023,4,114034479.0,0.0,0.0
+Redhill/Valinor,2023,1,113804302.0,0.0,0.0
+Sk Life Science,2023,1,113076802.0,0.0,0.0
+Allergan/Botox,2023,1,112400196.0,0.0,0.0
+Seagen/Pfizer,2023,4,110583067.0,0.0,0.0
+Forest/Allergan,2023,8,110038205.0,0.0,0.0
+Novugen Pharma,2023,1,107836867.0,0.0,0.0
+"Myokardia, Inc.",2023,1,105090144.0,0.0,0.0
+Aveo Pharmaceut,2023,1,102301659.0,0.0,0.0
+Harmony Bioscie,2023,1,101374313.0,0.0,0.0
+"Trupharma, LLC.",2023,31,101350999.0,0.0,0.0
+Global Blood Th,2023,1,101345754.0,0.0,0.0
+Astellas Pharma*,2023,2,100596021.0,0.0,0.0
+Arbor/Azurity,2023,12,99520738.0,0.0,0.0
+"Akarx, Inc.",2023,1,96044175.0,0.0,0.0
+Lundbeck Inc.,2023,5,95852951.0,0.0,0.0
+Upsher Smith La,2023,15,94820064.0,0.0,0.0
+Supernus/Adamas,2023,2,93917246.0,0.0,0.0
+Esperion Therap,2023,2,92445837.0,0.0,0.0
+Alnylam Pharmac,2023,3,91285723.0,0.0,0.0
+Lifestar Pharma,2023,26,90491585.0,0.0,0.0
+Fougera/Sandoz,2023,30,88614869.0,0.0,0.0
+Perrigo/Padagis,2023,44,88449336.0,0.0,0.0
+Nivagen Pharmac,2023,34,88124355.0,0.0,0.0
+Karyopharm Ther,2023,1,85562246.0,0.0,0.0
+Bionpharma Inc.,2023,39,84178834.0,0.0,0.0
+Xeris Pharmaceu,2023,7,83871208.0,0.0,0.0
+Laurus Labs Lim,2023,13,78463040.0,0.0,0.0
+Merck Sharp & D*,2023,3,78211383.0,0.0,0.0
+Mylan Sp-Viatri,2023,26,77986614.0,0.0,0.0
+Qol Medical,2023,1,77406308.0,0.0,0.0
+TWI Pharmaceuti,2023,9,77018491.0,0.0,0.0
+Hikma Pharmaceu,2023,28,75442299.0,0.0,0.0
+US World/Supern,2023,2,74459796.0,0.0,0.0
+"Pai Holding, Ll",2023,41,73579845.0,0.0,0.0
+Paratek Pharmac*,2023,1,73196529.0,0.0,0.0
+Auxilium/Endo P,2023,4,71587798.0,0.0,0.0
+Acorda/Merz,2023,2,71392079.0,0.0,0.0
+Novartis/Sandoz,2023,15,71376780.0,0.0,0.0
+Teva Specialty,2023,11,69958733.0,0.0,0.0
+Endo Pharm Inc.,2023,5,69757612.0,0.0,0.0
+Roxane/West-War,2023,43,69656254.0,0.0,0.0
+"Chiesi USA, Inc",2023,7,68426317.0,0.0,0.0
+Supernus Pharma,2023,3,68144199.0,0.0,0.0
+Pacific-Zydus (,2023,2,67138005.0,0.0,0.0
+"Kyowa Kirin, In",2023,4,65745901.0,0.0,0.0
+Winthrop US,2023,10,65391173.0,0.0,0.0
+Wyeth/Pfizer,2023,9,63442731.0,0.0,0.0
+Caraco/Sun Phar,2023,14,59466271.0,0.0,0.0
+West-Ward/Hikma*,2023,9,57737765.0,0.0,0.0
+Somerset Therap,2023,20,57657335.0,0.0,0.0
+Fresenius Kabi,2023,89,57151118.0,0.0,0.0
+Ipsen Biopharma,2023,3,57020082.0,0.0,0.0
+Blueprint Medic,2023,1,55171737.0,0.0,0.0
+Mylan Spec/Bioc,2023,4,53060950.0,0.0,0.0
+Biocryst Pharma,2023,1,52329473.0,0.0,0.0
+Deciphera Pharm,2023,1,52132977.0,0.0,0.0
+"Celltrion USA,",2023,7,51935731.0,0.0,0.0
+Pharming Health,2023,2,51660586.0,0.0,0.0
+Axsome Therapeu,2023,2,51314876.0,0.0,0.0
+Scilex Pharmace,2023,2,51285659.0,0.0,0.0
+Santarus Inc/Sa,2023,4,50583790.0,0.0,0.0
+Biomarin Pharma,2023,4,50151323.0,0.0,0.0
+Mannkind Corpor,2023,4,48608505.0,0.0,0.0
+Kremers/Lannett,2023,14,47034459.0,0.0,0.0
+Rigel Pharmaceu,2023,2,46660714.0,0.0,0.0
+Theratechnologi,2023,2,45708108.0,0.0,0.0
+Reata/Biogen,2023,1,44995927.0,0.0,0.0
+Recordati Rare,2023,5,44373463.0,0.0,0.0
+Fh2 Pharma LLC,2023,3,43831149.0,0.0,0.0
+Clovis/Pharmaan,2023,1,43036982.0,0.0,0.0
+Woodward Pharma,2023,9,43002420.0,0.0,0.0
+Leo Pharma Inc.,2023,4,42847463.0,0.0,0.0
+Simple Diagnost,2023,5,42791873.0,0.0,0.0
+Bluepoint/Oncop,2023,6,42609347.0,0.0,0.0
+Ohm-Sun Pharmac,2023,9,42348781.0,0.0,0.0
+Braintree/Sebel,2023,4,42141007.0,0.0,0.0
+Sarepta Therape,2023,3,41612665.0,0.0,0.0
+Opko Pharmaceut,2023,1,41491958.0,0.0,0.0
+"Cephalon,Inc.-T",2023,8,41076901.0,0.0,0.0
+Covis Pharma,2023,6,40606443.0,0.0,0.0
+"Htl-Strefa, S.A",2023,7,40536557.0,0.0,0.0
+Oxford Pharmace,2023,10,39963760.0,0.0,0.0
+Baxter Healthca,2023,61,39945583.0,0.0,0.0
+Pharmaessentia,2023,1,39923392.0,0.0,0.0
+Vistapharm/Pai,2023,19,39863415.0,0.0,0.0
+Accord Healthca*,2023,2,39526715.0,0.0,0.0
+Oryza Pharmaceu,2023,2,39167957.0,0.0,0.0
+Westminster Pha,2023,38,37829343.0,0.0,0.0
+Oyster Point Ph,2023,1,37471489.0,0.0,0.0
+Puma Biotechnol,2023,1,36541269.0,0.0,0.0
+Aci Healthcare,2023,10,36261201.0,0.0,0.0
+Rising Pharm*,2023,3,35835749.0,0.0,0.0
+Bayshore Pharma,2023,15,35652275.0,0.0,0.0
+"Ardelyx, Inc",2023,2,35178378.0,0.0,0.0
+Amicus Therapeu,2023,1,34842425.0,0.0,0.0
+Time-Cap Labs,2023,7,34638341.0,0.0,0.0
+Ferring Ph Inc,2023,5,34471583.0,0.0,0.0
+Eugia US LLC,2023,50,34379050.0,0.0,0.0
+Shire/Takeda Ph,2023,1,34214381.0,0.0,0.0
+Concordia Pharm,2023,9,34037713.0,0.0,0.0
+Chemocentryx/Am,2023,1,33951025.0,0.0,0.0
+Mylan Instituti,2023,81,33915677.0,0.0,0.0
+Trigen Laborato,2023,13,32765052.0,0.0,0.0
+Home Aide Diagn,2023,18,32263853.0,0.0,0.0
+Almatica Pharma,2023,13,31635018.0,0.0,0.0
+Mylan*,2023,4,31629580.0,0.0,0.0
+Travere Therape,2023,3,31485603.0,0.0,0.0
+Edenbridge/Dexc,2023,18,31375525.0,0.0,0.0
+Foxland Pharmac,2023,2,31307042.0,0.0,0.0
+Dyax Corp./Shir,2023,2,30809549.0,0.0,0.0
+Actavis/Teva*,2023,4,29887261.0,0.0,0.0
+Sigmapharm Labo,2023,11,29686484.0,0.0,0.0
+Bayer Inc.,2023,1,29548699.0,0.0,0.0
+Be Pharmaceutic,2023,3,28396031.0,0.0,0.0
+Ibsa Pharma Inc,2023,4,28306345.0,0.0,0.0
+"Orexo US, Inc.",2023,1,28116817.0,0.0,0.0
+Ranbaxy/Sun Pha,2023,18,27949289.0,0.0,0.0
+Hospira/Pfizer,2023,78,27177876.0,0.0,0.0
+Pfizer Labs.,2023,4,27143875.0,0.0,0.0
+Ultimed Inc,2023,16,26937888.0,0.0,0.0
+Valinor Pharma,2023,1,26792552.0,0.0,0.0
+Amneal Pharmace*,2023,4,26768927.0,0.0,0.0
+Apellis Pharmac,2023,2,26734058.0,0.0,0.0
+Sanofi-Pasteur,2023,12,26404341.0,0.0,0.0
+Carlsbad Tech,2023,9,26049925.0,0.0,0.0
+Hikma Specialty,2023,2,26030133.0,0.0,0.0
+Pharmaand Gmbh,2023,1,25889832.0,0.0,0.0
+Amryt/Chiesi,2023,2,25805465.0,0.0,0.0
+Tagi Pharma,2023,13,25701038.0,0.0,0.0
+Hi-Tech/Akorn C,2023,27,25528304.0,0.0,0.0
+Nostrum Laborat,2023,16,25449117.0,0.0,0.0
+Glenmark Pharma*,2023,1,25403249.0,0.0,0.0
+Kiniksa Pharmac,2023,1,24779791.0,0.0,0.0
+Northstar Rx Ll*,2023,6,24761084.0,0.0,0.0
+Ultragenyx/Kyow,2023,1,24566523.0,0.0,0.0
+Antares Pharma,2023,2,24249853.0,0.0,0.0
+Florida Pharmac,2023,10,23929081.0,0.0,0.0
+Padagis*,2023,1,23659295.0,0.0,0.0
+Cosette Pharmac*,2023,2,23507414.0,0.0,0.0
+Mirati Therapeu,2023,1,22747939.0,0.0,0.0
+Eywa Pharma Inc,2023,14,22691045.0,0.0,0.0
+Dr.Reddy'S Lab*,2023,3,22471234.0,0.0,0.0
+Novartis/Harrow,2023,5,22265561.0,0.0,0.0
+Dista Labs,2023,1,22023208.0,0.0,0.0
+Ayurax,2023,2,21935470.0,0.0,0.0
+Amici Pharmaceu,2023,9,21803348.0,0.0,0.0
+Virtus Pharmace,2023,14,21520989.0,0.0,0.0
+Amphastar Pharm,2023,3,21256217.0,0.0,0.0
+Affordable Phar,2023,3,21195593.0,0.0,0.0
+"Medexus Pharma,",2023,1,20891563.0,0.0,0.0
+"Secura Bio, Inc",2023,1,20690440.0,0.0,0.0
+Acella Pharmace,2023,12,20639199.0,0.0,0.0
+Tersera Therape,2023,5,20264668.0,0.0,0.0
+Aurinia Pharma,2023,1,20169855.0,0.0,0.0
+Astrazeneca/H2,2023,2,19206485.0,0.0,0.0
+Epizyme Inc/Ips,2023,1,18985929.0,0.0,0.0
+Dermavant Scien,2023,1,18812197.0,0.0,0.0
+"Daiichi Sankyo,",2023,4,18515571.0,0.0,0.0
+"Optinose US, In",2023,1,18483355.0,0.0,0.0
+Thea Pharma Inc,2023,6,18424817.0,0.0,0.0
+Helsinn Therape,2023,3,18270147.0,0.0,0.0
+Travere/Mirum P,2023,1,18218702.0,0.0,0.0
+Zogenix/UCB Pha,2023,1,17962601.0,0.0,0.0
+Ina Pharmaceuti,2023,1,17950671.0,0.0,0.0
+Eyevance/Harrow,2023,5,17286500.0,0.0,0.0
+Neurelis Inc.,2023,1,17228355.0,0.0,0.0
+Taro Pharm USA*,2023,3,16483266.0,0.0,0.0
+Idorsia Pharmac,2023,1,16342719.0,0.0,0.0
+Gavis/Lupin,2023,10,16193703.0,0.0,0.0
+Calliditas Ther,2023,1,16016957.0,0.0,0.0
+Neurocrine/Amne,2023,1,15941380.0,0.0,0.0
+Eli Lilly & Co.*,2023,1,15496874.0,0.0,0.0
+Pfizer US Pharm*,2023,3,15377054.0,0.0,0.0
+Ptc Therapeutic,2023,1,15369330.0,0.0,0.0
+Sun Pharmaceuti*,2023,2,15249707.0,0.0,0.0
+Noven Therapeut,2023,6,15153158.0,0.0,0.0
+Astrazeneca/Ale,2023,1,14917273.0,0.0,0.0
+Ani Pharmaceuti*,2023,2,14774883.0,0.0,0.0
+Verity Pharmace,2023,1,14231107.0,0.0,0.0
+Carwin Associat,2023,4,14109258.0,0.0,0.0
+Vitruvias Thera,2023,6,13977815.0,0.0,0.0
+Therapeut/Mayne,2023,3,13822636.0,0.0,0.0
+Owen Mumford Us,2023,12,13728150.0,0.0,0.0
+Durata/Allergan,2023,1,13677432.0,0.0,0.0
+Allison Medical,2023,11,13657422.0,0.0,0.0
+"Cmp Pharma, Inc*",2023,1,13628800.0,0.0,0.0
+Kala/Alcon Labo,2023,2,13602171.0,0.0,0.0
+Marnel Pharm.,2023,1,13587999.0,0.0,0.0
+Archis Pharma L,2023,7,13258205.0,0.0,0.0
+Cameron Pharmac,2023,2,13242291.0,0.0,0.0
+Xttrium Labs.,2023,2,13103563.0,0.0,0.0
+Veloxis Pharmac,2023,1,13046575.0,0.0,0.0
+Xellia Pharmace,2023,12,12904549.0,0.0,0.0
+Mutual Pharm Co,2023,18,12853335.0,0.0,0.0
+HLS Therapeutic,2023,1,12675376.0,0.0,0.0
+Averitas Pharma,2023,1,12460288.0,0.0,0.0
+Waylis Therapeu,2023,8,12421069.0,0.0,0.0
+Forte Bio-Pharm,2023,2,12411006.0,0.0,0.0
+Biodelivery Sci,2023,1,11899468.0,0.0,0.0
+Orphan Europe/R,2023,2,11591873.0,0.0,0.0
+WG Critical Car,2023,16,10949264.0,0.0,0.0
+Wockhardt USA L,2023,17,10827797.0,0.0,0.0
+Major Pharmaceu,2023,201,10712092.0,0.0,0.0
+Aptalis/Allerga,2023,6,10692183.0,0.0,0.0
+Astrazeneca/Cov,2023,2,10623273.0,0.0,0.0
+Wilshire Pharma,2023,10,10591866.0,0.0,0.0
+Tolmar Inc.,2023,2,10563366.0,0.0,0.0
+"Almirall, LLC",2023,7,10472794.0,0.0,0.0
+Vivus,2023,1,10310701.0,0.0,0.0
+Mhc Medical Pro,2023,14,10307162.0,0.0,0.0
+Millicent Pharm,2023,2,10277619.0,0.0,0.0
+Amring-Nordic,2023,4,10247547.0,0.0,0.0
+H2 Pharma LLC,2023,8,10219160.0,0.0,0.0
+Sandoz*,2023,5,9984965.0,0.0,0.0
+Mylan Specialty,2023,1,9946014.0,0.0,0.0
+Azurity Pharmac,2023,10,9906416.0,0.0,0.0
+Cintex Services,2023,4,9863296.0,0.0,0.0
+Novo Nordisk-Wa,2023,10,9832370.0,0.0,0.0
+Nabriva Therape*,2023,1,9746105.0,0.0,0.0
+Gilead Sciences*,2023,1,9723618.0,0.0,0.0
+Teva Select Bra,2023,1,9672998.0,0.0,0.0
+Meitheal Pharma,2023,26,9582373.0,0.0,0.0
+Galderma Labora,2023,11,9442706.0,0.0,0.0
+Chartwell Rx Ll,2023,90,9238941.0,0.0,0.0
+Aimmune Therape,2023,1,9196663.0,0.0,0.0
+App/Fresenius K,2023,38,9094858.0,0.0,0.0
+Fosun Pharma Us,2023,18,8967422.0,0.0,0.0
+"Yaral Pharma, I",2023,3,8900749.0,0.0,0.0
+Sunrise Pharmac,2023,7,8732114.0,0.0,0.0
+Macoven Pharmac,2023,2,8701137.0,0.0,0.0
+Scpharmaceutica,2023,1,8583306.0,0.0,0.0
+Coherus Bioscie,2023,2,8551090.0,0.0,0.0
+Shionogi Pharma,2023,4,8366929.0,0.0,0.0
+Janssen/Vanda,2023,1,8307094.0,0.0,0.0
+Emmaus Medical,2023,1,8272577.0,0.0,0.0
+Almatica/Upsher,2023,5,8191996.0,0.0,0.0
+Quagen Pharmace,2023,11,8172820.0,0.0,0.0
+Antares/Otter,2023,1,8088436.0,0.0,0.0
+Akorn Inc.,2023,31,8023276.0,0.0,0.0
+BMS-Abraxis Bio,2023,1,7462298.0,0.0,0.0
+Napo Pharmaceut,2023,1,7449992.0,0.0,0.0
+Mdd US Operatio,2023,1,7191406.0,0.0,0.0
+Tarsus Pharmace,2023,1,7089001.0,0.0,0.0
+"Adma Biologics,",2023,2,6980890.0,0.0,0.0
+Arcutis Biother,2023,1,6972386.0,0.0,0.0
+Woodward/Waylis,2023,1,6971224.0,0.0,0.0
+Kyowa/Cumberlan,2023,1,6806991.0,0.0,0.0
+Sagent Pharmace,2023,46,6701482.0,0.0,0.0
+Digestive Care,2023,1,6564873.0,0.0,0.0
+X-Gen Pharmaceu,2023,10,6545683.0,0.0,0.0
+Nephron Corp,2023,4,6533273.0,0.0,0.0
+Leading Pharma*,2023,1,6495025.0,0.0,0.0
+Biogen-Idec*,2023,1,6466500.0,0.0,0.0
+Akcea Therapeut,2023,1,6341793.0,0.0,0.0
+Elite Laborator,2023,6,6314572.0,0.0,0.0
+Morton Grove Ph,2023,23,6231311.0,0.0,0.0
+Nipro Diag/Triv,2023,4,6104646.0,0.0,0.0
+Ritedose Pharma,2023,4,6084396.0,0.0,0.0
+Global Diabetic,2023,9,6013504.0,0.0,0.0
+Puracap Laborat,2023,11,5957748.0,0.0,0.0
+Bausch Health U*,2023,1,5943142.0,0.0,0.0
+Trifluent Pharm,2023,2,5839355.0,0.0,0.0
+Orapharma,2023,1,5814308.0,0.0,0.0
+Tolmar/Cosette,2023,1,5777290.0,0.0,0.0
+Sebela/Legacy P,2023,6,5774901.0,0.0,0.0
+Sunvn/Wdwd/Wayl,2023,1,5772225.0,0.0,0.0
+Lifestar Pharma*,2023,2,5754995.0,0.0,0.0
+Solco Healthcar*,2023,1,5270722.0,0.0,0.0
+"Solubiomix, LLC",2023,2,5184328.0,0.0,0.0
+E5 Pharma,2023,2,5131971.0,0.0,0.0
+Chiasma Inc.,2023,1,5083471.0,0.0,0.0
+B.Braun,2023,25,5059880.0,0.0,0.0
+Melinta Therape,2023,6,5039262.0,0.0,0.0
+Banner Life Sci,2023,2,4961985.0,0.0,0.0
+Method Pharmace,2023,14,4872919.0,0.0,0.0
+Fougera/Sandoz*,2023,1,4830877.0,0.0,0.0
+Sarfez Pharmace,2023,1,4786854.0,0.0,0.0
+"Duchesnay USA,",2023,3,4721050.0,0.0,0.0
+Clarus/Tolmar,2023,1,4591544.0,0.0,0.0
+Cumberland Phar,2023,2,4577734.0,0.0,0.0
+Ascend Therapeu,2023,3,4511772.0,0.0,0.0
+Manchester/Miru,2023,1,4476517.0,0.0,0.0
+Agios Pharmaceu,2023,1,4466375.0,0.0,0.0
+Patriot Pharmac,2023,6,4370644.0,0.0,0.0
+Par-Premier Pro,2023,2,4350496.0,0.0,0.0
+Krystal Biotech,2023,1,4205926.0,0.0,0.0
+Bausch & Lomb I*,2023,1,4197507.0,0.0,0.0
+Quinn-Fpp,2023,4,4073041.0,0.0,0.0
+New Amer/Melint,2023,2,4059197.0,0.0,0.0
+Amneal Bioscien,2023,10,4055435.0,0.0,0.0
+Poly Pharmaceut,2023,1,3945755.0,0.0,0.0
+Mirum Pharmaceu,2023,1,3899017.0,0.0,0.0
+Viona Pharmaceu*,2023,2,3891641.0,0.0,0.0
+Medicure Intern,2023,1,3812450.0,0.0,0.0
+Misemer Pharmac,2023,3,3767421.0,0.0,0.0
+Athenex Pharmac,2023,20,3763191.0,0.0,0.0
+Leadiant Biosci,2023,4,3757856.0,0.0,0.0
+Alembic Pharmac*,2023,3,3749906.0,0.0,0.0
+Corium/Prasco L,2023,2,3736850.0,0.0,0.0
+Avkare,2023,51,3707019.0,0.0,0.0
+Diabetic Supply,2023,6,3593339.0,0.0,0.0
+Myl-Via/Xiromed,2023,12,3592430.0,0.0,0.0
+"Uswm, LLC, D.B.",2023,3,3574164.0,0.0,0.0
+Wal-Mart Stores,2023,5,3541666.0,0.0,0.0
+"Sdi USA, Inc.",2023,5,3525525.0,0.0,0.0
+Modavar Pharmac,2023,7,3522476.0,0.0,0.0
+Cequr Corporati,2023,2,3501865.0,0.0,0.0
+Cycle Pharmaceu,2023,3,3419852.0,0.0,0.0
+Exelan Pharmace,2023,39,3402620.0,0.0,0.0
+Horizon Pharma,2023,1,3389170.0,0.0,0.0
+Laboratoire Hra,2023,2,3386013.0,0.0,0.0
+Up-Sm/Tonix Pha,2023,2,3371585.0,0.0,0.0
+Arkray USA,2023,7,3358993.0,0.0,0.0
+Redhill Biophar,2023,2,3333896.0,0.0,0.0
+Amring-Nordic*,2023,1,3317415.0,0.0,0.0
+Albireo/Ipsen,2023,1,3312672.0,0.0,0.0
+Greenstone LLC.*,2023,1,3281558.0,0.0,0.0
+Assertio Therap,2023,2,3271173.0,0.0,0.0
+Merz,2023,2,3263238.0,0.0,0.0
+"Hepalink USA, I",2023,2,3159493.0,0.0,0.0
+Natco Pharma Us,2023,4,3154327.0,0.0,0.0
+Partner Therape,2023,1,3139334.0,0.0,0.0
+Alvogen/Upsher,2023,1,3127285.0,0.0,0.0
+Impel Pharmaceu,2023,1,3103565.0,0.0,0.0
+Burel Pharmaceu,2023,12,3081204.0,0.0,0.0
+Novadoz Pharmac*,2023,1,3072078.0,0.0,0.0
+Alvogen Inc*,2023,2,3037776.0,0.0,0.0
+Guardian Chem.,2023,1,3028080.0,0.0,0.0
+"Biocomp Pharma,",2023,4,3006435.0,0.0,0.0
+"Evoke Pharma, I",2023,1,2946429.0,0.0,0.0
+Oceanside Pharm*,2023,1,2935860.0,0.0,0.0
+Egalet/Zyla Lif,2023,2,2888815.0,0.0,0.0
+"Apnar Pharma, L",2023,2,2865838.0,0.0,0.0
+Silarx/Lannett,2023,8,2830061.0,0.0,0.0
+Colgate Oral Ph,2023,7,2781842.0,0.0,0.0
+Medtronic Minim,2023,2,2711809.0,0.0,0.0
+Nextsource Biot,2023,1,2702189.0,0.0,0.0
+Ultragenyx Phar,2023,1,2635754.0,0.0,0.0
+Actavis/Allerga,2023,3,2588738.0,0.0,0.0
+Validus Pharmac,2023,6,2581537.0,0.0,0.0
+Amer. Regent,2023,10,2577351.0,0.0,0.0
+Aquestive/Otter,2023,1,2541059.0,0.0,0.0
+Emerald Therape,2023,1,2525641.0,0.0,0.0
+Epi Health/Mayn,2023,1,2516617.0,0.0,0.0
+Teva Women's He,2023,6,2495035.0,0.0,0.0
+"Micro Labs USA,*",2023,1,2466073.0,0.0,0.0
+Monarch Phrm,2023,2,2434113.0,0.0,0.0
+Heritage Pharma,2023,3,2385158.0,0.0,0.0
+Journey Medical,2023,4,2316408.0,0.0,0.0
+"Innogenix, Inc.",2023,2,2214670.0,0.0,0.0
+Actavis/Allerga*,2023,1,2206620.0,0.0,0.0
+Adapt Pharma In,2023,1,2201538.0,0.0,0.0
+Avadel Pharmace,2023,1,2175379.0,0.0,0.0
+Solaris Pharma,2023,3,2134912.0,0.0,0.0
+Woodward Pharma*,2023,1,2116213.0,0.0,0.0
+Kartha Pharmace,2023,1,2029578.0,0.0,0.0
+"Exeltis USA, In",2023,9,2027974.0,0.0,0.0
+Armas Pharmaceu,2023,11,1985851.0,0.0,0.0
+Walgreen Co.,2023,7,1976270.0,0.0,0.0
+Ingenus Pharmac*,2023,1,1963414.0,0.0,0.0
+Mallinckrodt Br,2023,1,1952761.0,0.0,0.0
+Redmont Pharmac,2023,1,1946246.0,0.0,0.0
+Par Pharmaceuti,2023,10,1925032.0,0.0,0.0
+"USAntibiotics,",2023,2,1906480.0,0.0,0.0
+Puretek Corpora,2023,8,1853962.0,0.0,0.0
+Sheffield Pharm,2023,4,1841475.0,0.0,0.0
+Tg Therapeutics,2023,1,1791742.0,0.0,0.0
+Baxter Healthca*,2023,4,1777766.0,0.0,0.0
+Allegis Pharmac,2023,4,1757200.0,0.0,0.0
+Crown Laborator,2023,4,1754126.0,0.0,0.0
+I3 Pharmaceutic,2023,4,1716996.0,0.0,0.0
+Boehringer Ing.*,2023,1,1705416.0,0.0,0.0
+Currax Pharmace,2023,2,1669556.0,0.0,0.0
+"Profounda, Inc",2023,1,1649352.0,0.0,0.0
+GSK/Woodward Ph,2023,2,1648403.0,0.0,0.0
+Mylan/Archis Ph,2023,2,1630090.0,0.0,0.0
+Arise Medical L,2023,5,1614005.0,0.0,0.0
+Rochester Pharm,2023,1,1607906.0,0.0,0.0
+Daiichi Sankyo/,2023,4,1593459.0,0.0,0.0
+Nalpropion/Curr,2023,1,1583918.0,0.0,0.0
+Sun Pharma Glob*,2023,1,1551914.0,0.0,0.0
+Sanofi/Regenero,2023,1,1531980.0,0.0,0.0
+"Alk-Abello, Inc",2023,3,1475055.0,0.0,0.0
+Egalet/Zyla Lif*,2023,1,1458672.0,0.0,0.0
+Neos Brands/Ayt,2023,2,1405676.0,0.0,0.0
+Covis/Legacy Ph,2023,3,1403908.0,0.0,0.0
+Winder Laborato,2023,4,1384569.0,0.0,0.0
+Eci Pharmaceuti,2023,9,1359059.0,0.0,0.0
+Aprecia/Prasco,2023,1,1356319.0,0.0,0.0
+Fresenius-Premi,2023,25,1309950.0,0.0,0.0
+Greenstone/Pras,2023,6,1304969.0,0.0,0.0
+Allergan/Abbvie,2023,3,1304736.0,0.0,0.0
+Akorn Inc.*,2023,2,1299403.0,0.0,0.0
+Bioverativ/Reco,2023,1,1291730.0,0.0,0.0
+"Htl-Strefa, Inc",2023,2,1288573.0,0.0,0.0
+Ferring Pharmac,2023,1,1284004.0,0.0,0.0
+"Cmp Pharma, Inc",2023,7,1265955.0,0.0,0.0
+Glasshouse Phar,2023,4,1260736.0,0.0,0.0
+Phoenix Healthc,2023,1,1229356.0,0.0,0.0
+Fresenius Kabi*,2023,6,1216293.0,0.0,0.0
+"Biocodex, Inc",2023,1,1207655.0,0.0,0.0
+Teva Parenteral,2023,11,1191971.0,0.0,0.0
+Morphosys/Incyt,2023,1,1179804.0,0.0,0.0
+Mayne/Dr. Reddy,2023,1,1155032.0,0.0,0.0
+Lifsa Drugs LLC,2023,2,1149059.0,0.0,0.0
+Melinta Therape*,2023,1,1142194.0,0.0,0.0
+Quagen Pharmace*,2023,1,1093218.0,0.0,0.0
+Avion Pharmaceu,2023,4,1079114.0,0.0,0.0
+AHP,2023,141,1071350.0,0.0,0.0
+Vertical/Avion,2023,1,1071117.0,0.0,0.0
+Hospira-Novaplu,2023,8,1063958.0,0.0,0.0
+Hospira/Pfizer*,2023,7,1060045.0,0.0,0.0
+Noden-Lxo US In,2023,1,1055689.0,0.0,0.0
+Marlex Pharm.,2023,66,1047824.0,0.0,0.0
+Provell Pharmac,2023,1,1043508.0,0.0,0.0
+Slv Pharmaceuti,2023,3,1027374.0,0.0,0.0
+Ironshore Pharm,2023,1,1005317.0,0.0,0.0
+Wallace/Mylan,2023,3,974515.0,0.0,0.0
+Novartis*,2023,1,973184.0,0.0,0.0
+Meda/Mylan Spec,2023,1,964157.0,0.0,0.0
+Marinus Pharmac,2023,1,952925.0,0.0,0.0
+Fera Pharmaceut,2023,2,944013.0,0.0,0.0
+Biocon Biologic,2023,3,943800.0,0.0,0.0
+Bausch/Lacer,2023,1,941806.0,0.0,0.0
+Seton Pharmaceu,2023,10,940055.0,0.0,0.0
+Nobelpharma Ame,2023,1,916135.0,0.0,0.0
+Solstice/Supern,2023,1,914593.0,0.0,0.0
+Leucadia/Hikma,2023,3,909572.0,0.0,0.0
+Pernix Therapeu,2023,1,906535.0,0.0,0.0
+Radha Pharmaceu,2023,8,896643.0,0.0,0.0
+Apotex-Novaplus,2023,1,848479.0,0.0,0.0
+Dynavax Technol,2023,1,799753.0,0.0,0.0
+US Diagnostics,2023,5,799012.0,0.0,0.0
+Wraser Pharma,2023,2,794738.0,0.0,0.0
+Tetraphase Phar,2023,1,788061.0,0.0,0.0
+Antares/Verity,2023,1,771582.0,0.0,0.0
+Protega Pharmac,2023,1,771388.0,0.0,0.0
+International M*,2023,1,754735.0,0.0,0.0
+"SA3, LLC",2023,1,754305.0,0.0,0.0
+Medunik USA,2023,1,741887.0,0.0,0.0
+Orchid/Bionphar,2023,8,731361.0,0.0,0.0
+Mission Pharm.,2023,4,731263.0,0.0,0.0
+Xspire/Key Ther,2023,2,727019.0,0.0,0.0
+"Kaleo, Inc.",2023,1,719315.0,0.0,0.0
+Dynarex Corp.,2023,5,718071.0,0.0,0.0
+Heb Grocery Com,2023,2,707007.0,0.0,0.0
+Ohm Labs.,2023,2,683620.0,0.0,0.0
+Pacira Pharmace,2023,1,682598.0,0.0,0.0
+Mckesson Packag,2023,20,681160.0,0.0,0.0
+Alcon/Novartis,2023,1,675371.0,0.0,0.0
+Provepharm Inc.,2023,3,675261.0,0.0,0.0
+Adc Therapeutic,2023,1,674926.0,0.0,0.0
+Ritedose Pharma*,2023,1,662134.0,0.0,0.0
+Spectrum Pharma,2023,1,661601.0,0.0,0.0
+Lexicon Pharmac,2023,1,659182.0,0.0,0.0
+"STI Pharma, LLC",2023,4,647026.0,0.0,0.0
+Amerigen/Ani Ph,2023,1,646783.0,0.0,0.0
+Rugby,2023,3,641552.0,0.0,0.0
+Burel/Prasco La,2023,2,614615.0,0.0,0.0
+Genus Lifescien,2023,5,613252.0,0.0,0.0
+GSK/Bavarian No,2023,1,606093.0,0.0,0.0
+"Jg Pharma, Inc.",2023,2,602348.0,0.0,0.0
+Intra-Sana Labo,2023,2,590610.0,0.0,0.0
+Acerus Pharma,2023,1,586651.0,0.0,0.0
+Dash/Natco Phar,2023,7,569318.0,0.0,0.0
+"Athem, LLC",2023,4,562722.0,0.0,0.0
+Jazz/Axsome,2023,1,562011.0,0.0,0.0
+Denmat Holdings,2023,1,558103.0,0.0,0.0
+Fresenius-Novap,2023,8,556903.0,0.0,0.0
+Vgyaan Pharmace,2023,1,554920.0,0.0,0.0
+Hisun Pharmaceu,2023,1,548195.0,0.0,0.0
+"Oakrum Pharma,",2023,1,543868.0,0.0,0.0
+"Cotherix, Inc.",2023,1,542117.0,0.0,0.0
+Casper Pharma L,2023,1,538436.0,0.0,0.0
+Bd Diabetes,2023,7,519293.0,0.0,0.0
+Teva-Novaplus,2023,1,505478.0,0.0,0.0
+"Almaject, Inc",2023,5,502646.0,0.0,0.0
+Xpress Medical,2023,1,497670.0,0.0,0.0
+Auromedics-Nova,2023,2,497401.0,0.0,0.0
+Valneva,2023,1,485593.0,0.0,0.0
+Cypress Pharm.,2023,4,472022.0,0.0,0.0
+Xlcare Pharmace,2023,19,469202.0,0.0,0.0
+Braintree Labs.,2023,1,461517.0,0.0,0.0
+Zameer Pharmace,2023,2,447728.0,0.0,0.0
+Xellia-Premierp,2023,1,446819.0,0.0,0.0
+Xspire Pharma,2023,4,442872.0,0.0,0.0
+Leadiant Biosci*,2023,1,442821.0,0.0,0.0
+Owp Pharmaceuti,2023,6,439141.0,0.0,0.0
+App-Premierpro,2023,5,435039.0,0.0,0.0
+Springworks The,2023,1,428916.0,0.0,0.0
+Ferring Ph Inc*,2023,1,420012.0,0.0,0.0
+Galt Pharmaceut,2023,1,419238.0,0.0,0.0
+Vyne/Journey,2023,1,402571.0,0.0,0.0
+Leader,2023,5,386631.0,0.0,0.0
+Orphalan S.A.,2023,1,378237.0,0.0,0.0
+Patrin Pharma,2023,3,372365.0,0.0,0.0
+Celgene/Amgen,2023,1,364309.0,0.0,0.0
+Braeburn Inc.,2023,1,362555.0,0.0,0.0
+Medimetriks Pha,2023,7,361452.0,0.0,0.0
+Acella Pharmace*,2023,1,337718.0,0.0,0.0
+Sandoz Inc.,2023,1,333109.0,0.0,0.0
+Sandoz-Novaplus,2023,3,327157.0,0.0,0.0
+Pfizer/Baxter,2023,1,318099.0,0.0,0.0
+Hikma/Emergent,2023,1,312278.0,0.0,0.0
+Trividia Health,2023,1,311247.0,0.0,0.0
+Dusa/Sun Pharma,2023,1,309611.0,0.0,0.0
+Teligent Pharma,2023,11,306356.0,0.0,0.0
+Saol/Amneal Pha,2023,2,305288.0,0.0,0.0
+Yiling Pharmace,2023,9,292317.0,0.0,0.0
+Atland Pharmace,2023,1,282703.0,0.0,0.0
+Genentech/Wayli,2023,1,278607.0,0.0,0.0
+Nextgen Pharmac,2023,2,277384.0,0.0,0.0
+Acertis Pharmac,2023,1,277204.0,0.0,0.0
+Hosp/Pfiz-Premi,2023,4,261080.0,0.0,0.0
+Bavarian Nordic,2023,3,252737.0,0.0,0.0
+Sandoz-Premier,2023,2,244835.0,0.0,0.0
+"Neolpharma, Inc",2023,1,240983.0,0.0,0.0
+"Bpi Labs, LLC",2023,4,236630.0,0.0,0.0
+Sola Pharmaceut,2023,2,231267.0,0.0,0.0
+Heron Therapeut,2023,2,230090.0,0.0,0.0
+Roche Labs.,2023,2,227443.0,0.0,0.0
+Vertical Pharm,2023,3,225146.0,0.0,0.0
+Mycovia Pharmac,2023,1,222182.0,0.0,0.0
+Mylan Instituti*,2023,4,217961.0,0.0,0.0
+Nomax Inc,2023,1,215311.0,0.0,0.0
+Perrigo Diabete,2023,9,209017.0,0.0,0.0
+Vistapharm,2023,2,202613.0,0.0,0.0
+Avalo Therapeut,2023,1,199467.0,0.0,0.0
+Sam'S West Inc,2023,4,192660.0,0.0,0.0
+Claris/Baxter,2023,6,181773.0,0.0,0.0
+Sherwood,2023,4,178673.0,0.0,0.0
+"Mikart, Inc",2023,1,174021.0,0.0,0.0
+Vistapharm/Azur,2023,1,167392.0,0.0,0.0
+Versapharm/Akor,2023,4,162556.0,0.0,0.0
+Acrotech Biopha,2023,1,159328.0,0.0,0.0
+Amerisource-Gnp,2023,3,157332.0,0.0,0.0
+Aucta Pharmaceu,2023,1,151230.0,0.0,0.0
+Exela Pharma Sc,2023,2,151020.0,0.0,0.0
+"Derm Ventures,",2023,1,144780.0,0.0,0.0
+Meitheal-Health,2023,2,144470.0,0.0,0.0
+Apotex-Premierp,2023,1,143253.0,0.0,0.0
+BMS/H2 Pharma L,2023,2,142671.0,0.0,0.0
+3M Espe Dental,2023,1,141942.0,0.0,0.0
+Quality Medical,2023,2,141614.0,0.0,0.0
+Kmm Pharmaceuti,2023,2,141452.0,0.0,0.0
+Beach Products,2023,2,141302.0,0.0,0.0
+B.Braun*,2023,1,140836.0,0.0,0.0
+Piramal Critica,2023,4,139911.0,0.0,0.0
+Avondale Pharma,2023,1,139728.0,0.0,0.0
+Specialty Med,2023,5,138305.0,0.0,0.0
+International M,2023,5,137579.0,0.0,0.0
+Parapro LLC,2023,1,131063.0,0.0,0.0
+Excellium Pharm,2023,7,130527.0,0.0,0.0
+West-Ward-Novap,2023,4,128600.0,0.0,0.0
+Edwards Pharm.,2023,1,122709.0,0.0,0.0
+"Civicascript, L",2023,1,120968.0,0.0,0.0
+Eugia-Premierpr,2023,1,120967.0,0.0,0.0
+"IGI Labs, Inc./",2023,4,120713.0,0.0,0.0
+Meitheal-Novapl,2023,1,119195.0,0.0,0.0
+Pharmacy Value,2023,2,119046.0,0.0,0.0
+"Civica, Inc.",2023,9,116188.0,0.0,0.0
+Hospira-Novaplu*,2023,1,115676.0,0.0,0.0
+Larken Labs,2023,5,104387.0,0.0,0.0
+Creekwood Pharm,2023,1,102750.0,0.0,0.0
+Jacobus Pharm.,2023,1,99831.0,0.0,0.0
+Becton Dickinso,2023,11,99145.0,0.0,0.0
+Lupin Pharmaceu*,2023,1,94267.0,0.0,0.0
+Fosun Pharma Us*,2023,1,88987.0,0.0,0.0
+Greer Laborator,2023,1,87816.0,0.0,0.0
+Evofem Bioscien,2023,1,85985.0,0.0,0.0
+"Gsms, Inc.",2023,31,85757.0,0.0,0.0
+Slate Run Pharm*,2023,2,85441.0,0.0,0.0
+Wyeth-Prepr/Pfi,2023,1,85330.0,0.0,0.0
+Delta Hi-Tech,2023,7,84061.0,0.0,0.0
+West-Ward-Premi,2023,3,83679.0,0.0,0.0
+Coherus/Sandoz,2023,1,81885.0,0.0,0.0
+Jaymac Pharma,2023,1,81418.0,0.0,0.0
+Coherus/Meithea,2023,1,81136.0,0.0,0.0
+Medicore,2023,4,81027.0,0.0,0.0
+G1 Therapeutics,2023,1,80223.0,0.0,0.0
+Pfizer-Novaplus,2023,4,79823.0,0.0,0.0
+Azurity/Carnegi,2023,1,75862.0,0.0,0.0
+Promius/Upsher-,2023,1,75102.0,0.0,0.0
+Facet Technolog,2023,1,73563.0,0.0,0.0
+Methapharm Inc,2023,3,72617.0,0.0,0.0
+Apollo/Provepha,2023,1,72114.0,0.0,0.0
+Omnis Health,2023,1,71068.0,0.0,0.0
+Lupin/Evofem,2023,1,70234.0,0.0,0.0
+"Almaject, Inc*",2023,1,68810.0,0.0,0.0
+Bryant Ranch Pr,2023,13,68460.0,0.0,0.0
+Bioxcel Therape,2023,1,64689.0,0.0,0.0
+Virtus Pharmace*,2023,1,61906.0,0.0,0.0
+Royal Pharmaceu,2023,3,61314.0,0.0,0.0
+Noble Pharmaceu*,2023,1,60908.0,0.0,0.0
+"Emc Pharma, LLC",2023,3,60749.0,0.0,0.0
+Rite Aid Corp.,2023,3,58855.0,0.0,0.0
+Nova Laboratori,2023,1,58605.0,0.0,0.0
+Megalith Pharma,2023,3,57043.0,0.0,0.0
+CVS,2023,3,54781.0,0.0,0.0
+Ipg Pharmaceuti,2023,6,54726.0,0.0,0.0
+Phathom Pharmac,2023,1,46258.0,0.0,0.0
+"Afaxys, Inc.",2023,11,45770.0,0.0,0.0
+Fresenius-Premi*,2023,2,45764.0,0.0,0.0
+Agepha Pharma U,2023,1,45668.0,0.0,0.0
+Alcon/Eyevance,2023,1,43756.0,0.0,0.0
+Pfizer-Premierp,2023,1,42741.0,0.0,0.0
+Tersera/Pangea,2023,1,41477.0,0.0,0.0
+Qualitest,2023,1,39742.0,0.0,0.0
+Meitheal-Premie,2023,1,38992.0,0.0,0.0
+Hi-Tech/Akorn C*,2023,1,38807.0,0.0,0.0
+Ranbaxy Pharmac,2023,10,38308.0,0.0,0.0
+Amag/Covis Phar,2023,1,36640.0,0.0,0.0
+Avet-Premierpro,2023,3,36409.0,0.0,0.0
+Avpak,2023,19,35274.0,0.0,0.0
+Covidien/Kendal,2023,7,31738.0,0.0,0.0
+Hm-Strategic So,2023,1,31660.0,0.0,0.0
+Vensun/Strides,2023,7,31427.0,0.0,0.0
+Epi Health LLC,2023,1,30735.0,0.0,0.0
+Teva-Premierpro,2023,1,28138.0,0.0,0.0
+Sm-Strategic So,2023,2,27670.0,0.0,0.0
+Bi-Coastal Phar,2023,7,26670.0,0.0,0.0
+Medstone Pharma,2023,2,26402.0,0.0,0.0
+Amneal Bioscien*,2023,1,23451.0,0.0,0.0
+Bioramo,2023,1,23360.0,0.0,0.0
+Sanofi-Premierp,2023,1,23360.0,0.0,0.0
+Sky Pharmaceuti,2023,6,23342.0,0.0,0.0
+Can-Am/Access C,2023,6,23268.0,0.0,0.0
+One Pharmaceuti,2023,6,23125.0,0.0,0.0
+Austarpharma Ll,2023,3,22965.0,0.0,0.0
+Arise Pharmaceu,2023,1,22178.0,0.0,0.0
+Chartwell Rx Ll*,2023,2,22086.0,0.0,0.0
+Fifty50 Pharmac,2023,2,21073.0,0.0,0.0
+Raya Pharmaceut,2023,2,20335.0,0.0,0.0
+AHP*,2023,1,20167.0,0.0,0.0
+Avet-Novaplus,2023,1,19916.0,0.0,0.0
+Adare Pharmaceu,2023,1,19313.0,0.0,0.0
+Athenex Pharmac*,2023,1,19016.0,0.0,0.0
+Sagent-Premierp,2023,2,18337.0,0.0,0.0
+Arbor Pharmaceu,2023,1,17684.0,0.0,0.0
+Phar-Prep/Pfize,2023,3,17529.0,0.0,0.0
+Covidien,2023,3,16983.0,0.0,0.0
+Precision Dose,2023,5,15985.0,0.0,0.0
+Long Grove Phar,2023,1,15710.0,0.0,0.0
+West-Ward/Hi-No,2023,2,14294.0,0.0,0.0
+"Analog Pharma,",2023,1,14114.0,0.0,0.0
+Oliva Therapeut,2023,1,14006.0,0.0,0.0
+Wallace/Mylan*,2023,1,13889.0,0.0,0.0
+Med.Plastic Dev,2023,3,13776.0,0.0,0.0
+Dr. Reddy'S-Pre,2023,1,12136.0,0.0,0.0
+Seton Pharmaceu*,2023,2,11780.0,0.0,0.0
+Caraco Pharm,2023,2,11357.0,0.0,0.0
+Grifols,2023,1,10775.0,0.0,0.0
+Medecor Pharma,2023,1,10768.0,0.0,0.0
+Sebela/Legacy P*,2023,1,10678.0,0.0,0.0
+Retractable Tec,2023,2,10624.0,0.0,0.0
+Grifols-Icu Med,2023,1,10367.0,0.0,0.0
+Huons/Vgyaan,2023,1,10111.0,0.0,0.0
+Aiping Pharmace,2023,4,9954.0,0.0,0.0
+Brookfield Phar,2023,1,9876.0,0.0,0.0
+Fougera,2023,1,9619.0,0.0,0.0
+First Nation Gr,2023,1,9411.0,0.0,0.0
+Amneal-Premier,2023,1,8435.0,0.0,0.0
+Meitheal Pharma*,2023,1,8374.0,0.0,0.0
+Impax/Amneal,2023,1,7921.0,0.0,0.0
+Ranbaxy Pharma,2023,1,7809.0,0.0,0.0
+Samson Medical,2023,2,7746.0,0.0,0.0
+Int'L Ethical,2023,1,7706.0,0.0,0.0
+Abbott Diabetes,2023,1,7469.0,0.0,0.0
+Medicine Shop,2023,1,7325.0,0.0,0.0
+Graxcell Pharma,2023,1,7299.0,0.0,0.0
+Repharm LLC,2023,1,7114.0,0.0,0.0
+Alcon Surgical,2023,1,6621.0,0.0,0.0
+Exel Int'L Inc.,2023,2,6517.0,0.0,0.0
+Sagent-Novaplus,2023,2,6255.0,0.0,0.0
+Amer. Regent*,2023,1,6191.0,0.0,0.0
+Novadoz-Premier,2023,1,5555.0,0.0,0.0
+Paragon/Bausch,2023,1,5449.0,0.0,0.0
+Laser Pharmaceu,2023,2,5404.0,0.0,0.0
+Salerno Pharmac,2023,1,5400.0,0.0,0.0
+Centurion Labs,2023,1,5354.0,0.0,0.0
+Global Pharm,2023,2,4680.0,0.0,0.0
+Vista Pharmaceu,2023,1,4525.0,0.0,0.0
+Harris Pharm,2023,1,4428.0,0.0,0.0
+International L,2023,8,4367.0,0.0,0.0
+Vbi Vaccines (D,2023,1,3918.0,0.0,0.0
+Dinorio Medical,2023,1,3803.0,0.0,0.0
+Saptalis Pharma,2023,1,3580.0,0.0,0.0
+Bd Medical Surg,2023,3,3568.0,0.0,0.0
+Baxter-Premierp,2023,1,3361.0,0.0,0.0
+J&J Cons/Kenvue,2023,1,3330.0,0.0,0.0
+Sagent Pharmace*,2023,2,3292.0,0.0,0.0
+Proficient Rx L,2023,3,3244.0,0.0,0.0
+Method Pharmace*,2023,1,3039.0,0.0,0.0
+Mylan Inst-Nova,2023,1,2288.0,0.0,0.0
+Sancilio & Comp,2023,1,2103.0,0.0,0.0
+Cambridge Thera,2023,4,1944.0,0.0,0.0
+Banner Pharmaca,2023,1,1753.0,0.0,0.0
+Altaire Pharm,2023,2,1722.0,0.0,0.0
+Platinum Ventur,2023,1,1618.0,0.0,0.0
+Select Brand,2023,1,1538.0,0.0,0.0
+Belcher Pharmac,2023,2,1522.0,0.0,0.0
+Chain Drug,2023,1,1376.0,0.0,0.0
+Kesin Pharma,2023,1,1345.0,0.0,0.0
+Amneal Bio-Nova,2023,1,1279.0,0.0,0.0
+Safecor Health,2023,1,1191.0,0.0,0.0
+Aphena Pharma S,2023,2,1113.0,0.0,0.0
+"Gsms, Inc.*",2023,1,1106.0,0.0,0.0
+Cephazone Pharm*,2023,1,1081.0,0.0,0.0
+Pd-Rx Pharm,2023,4,1053.0,0.0,0.0
+Whele LLC,2023,2,1009.0,0.0,0.0
+Kroger Co,2023,2,861.0,0.0,0.0
+Icu Medical Inc,2023,1,794.0,0.0,0.0
+Sydon Labs LLC,2023,1,791.0,0.0,0.0
+Polygen Pharmac,2023,2,784.0,0.0,0.0
+Sola Pharmaceut*,2023,1,769.0,0.0,0.0
+Prodigy Diabete,2023,1,752.0,0.0,0.0
+Alivio Medical,2023,3,748.0,0.0,0.0
+Rite Aid-Bd,2023,1,744.0,0.0,0.0
+Prugen Pharmace,2023,1,717.0,0.0,0.0
+Mylan/Premierpr,2023,1,676.0,0.0,0.0
+"Entera Health,",2023,1,636.0,0.0,0.0
+US Pharmaceutic,2023,1,629.0,0.0,0.0
+Fresenius-Novap*,2023,1,606.0,0.0,0.0
+Key Therapeutic,2023,1,588.0,0.0,0.0
+Aventura Pharma,2023,1,579.0,0.0,0.0
+Biomes Pharmace,2023,2,560.0,0.0,0.0
+Landmark Supply,2023,1,527.0,0.0,0.0
+Dr. Reddy'S-Nov,2023,1,354.0,0.0,0.0
+Meijer Inc.,2023,1,326.0,0.0,0.0
+American Antibi,2023,1,314.0,0.0,0.0
+Rx Elite,2023,1,277.0,0.0,0.0
+Terumo,2023,1,260.0,0.0,0.0
+Metcure Pharmac,2023,1,250.0,0.0,0.0
+Virtue Rx,2023,1,154.0,0.0,0.0
+BMS Primarycare,2024,21,22275513453.0,0.0,0.0
+Novo Nordisk,2024,45,18559039378.0,15533813118.0,0.837
+Boehringer Ing.,2024,28,18073983771.0,0.0,0.0
+Eli Lilly & Co.,2024,59,16674747430.0,11791464709.0,0.7071
+Astrazeneca,2024,33,13092543475.0,231232158.0,0.0177
+Abbvie US LLC,2024,33,12370072662.0,0.0,0.0
+Glaxosmithkline,2024,41,11341595744.0,0.0,0.0
+Janssen Pharm.,2024,18,9435741312.0,0.0,0.0
+Novartis,2024,57,9431382669.0,0.0,0.0
+Pfizer US Pharm,2024,62,7853273281.0,0.0,0.0
+Celgene/BMS,2024,8,6796667636.0,0.0,0.0
+Merck Sharp & D,2024,40,6163627847.0,0.0,0.0
+Gilead Sciences,2024,21,6163472238.0,0.0,0.0
+Amgen,2024,29,6151786901.0,0.0,0.0
+Allergan Inc.,2024,33,6059849851.0,0.0,0.0
+Astellas Pharma,2024,10,5852173739.0,0.0,0.0
+Sanofi-Aventis,2024,30,5575756777.0,300185496.0,0.0538
+Janssen Biotech*,2024,2,3996801917.0,0.0,0.0
+Aurobindo Pharm,2024,290,2561778817.0,0.0,0.0
+Teva USA,2024,236,2560520292.0,0.0,0.0
+Viiv Healthcare,2024,15,2495592457.0,0.0,0.0
+"Bayer,Pharm Div",2024,20,2290876996.0,0.0,0.0
+"Pharmacyclics,",2024,1,2266252032.0,0.0,0.0
+Incyte Corporat,2024,3,2218176423.0,0.0,0.0
+Takeda Pharmace,2024,29,1990357519.0,0.0,0.0
+Amgen USA Inc.,2024,4,1975984312.0,0.0,0.0
+Neurocrine Bios,2024,3,1966082676.0,0.0,0.0
+Janssen Biotech,2024,14,1884910164.0,0.0,0.0
+Amneal Pharmace,2024,229,1809211593.0,0.0,0.0
+"Beigene USA, In",2024,1,1724363414.0,0.0,0.0
+Otsuka America,2024,8,1722660852.0,0.0,0.0
+Dr.Reddy'S Lab,2024,175,1644040399.0,0.0,0.0
+Sumitomo Pharma,2024,4,1575599015.0,0.0,0.0
+"Genentech, Inc.",2024,32,1544439534.0,0.0,0.0
+Apotex Corp,2024,123,1455651716.0,0.0,0.0
+Lupin Pharmaceu,2024,137,1399271232.0,0.0,0.0
+Mylan,2024,156,1364897668.0,0.0,0.0
+Zydus Pharmaceu,2024,164,1357538856.0,0.0,0.0
+Salix Pharmaceu,2024,11,1294914382.0,0.0,0.0
+Actelion Pharma,2024,5,1271772328.0,0.0,0.0
+"Exelixis, Inc.",2024,2,1220068428.0,0.0,0.0
+Camber Pharmace,2024,149,1208787435.0,0.0,0.0
+Teva Pharm,2024,30,1030473327.0,48061740.0,0.0466
+Mallinck-Specgx,2024,31,1002113861.0,0.0,0.0
+Prasco Labs,2024,50,986363965.0,0.0,0.0
+United Therap,2024,8,981712148.0,0.0,0.0
+Janssen Product,2024,9,938336438.0,0.0,0.0
+Teva Neuroscien,2024,5,931773544.0,0.0,0.0
+Eisai Inc.,2024,7,930719174.0,0.0,0.0
+Actelion Pharma*,2024,1,908772074.0,0.0,0.0
+CSL Behring LLC,2024,6,840532234.0,0.0,0.0
+Ascend Laborato,2024,89,815280179.0,0.0,0.0
+Glenmark Pharma,2024,133,815159406.0,0.0,0.0
+Rising Pharm,2024,173,780529083.0,0.0,0.0
+Alexion Pharmac,2024,4,775600311.0,0.0,0.0
+Vertex Pharmace,2024,4,770516374.0,0.0,0.0
+Grifols Therape,2024,5,768339605.0,0.0,0.0
+"Cipla USA, Inc.",2024,85,758753495.0,0.0,0.0
+Northstar Rx Ll,2024,209,730137957.0,0.0,0.0
+Amarin Pharma I,2024,1,724180334.0,0.0,0.0
+Biogen-Idec,2024,10,715033762.0,0.0,0.0
+"Dompe US, Inc",2024,1,714549320.0,0.0,0.0
+Baxalta US Inc.,2024,5,712138660.0,0.0,0.0
+Sandoz,2024,163,701972293.0,0.0,0.0
+Acadia Pharmace,2024,2,697441864.0,0.0,0.0
+Biohaven/Pfizer,2024,1,625230826.0,0.0,0.0
+Alvogen Inc,2024,30,619065035.0,0.0,0.0
+Novadoz Pharmac,2024,40,617025667.0,0.0,0.0
+UCB Pharma,2024,9,614949457.0,0.0,0.0
+Solco Healthcar,2024,62,588048480.0,0.0,0.0
+Nestle Nutritio,2024,2,571924388.0,0.0,0.0
+Horizon/Amgen,2024,10,545969526.0,0.0,0.0
+Bausch & Lomb I,2024,49,522797613.0,0.0,0.0
+"Emd Serono, Inc",2024,6,504102132.0,0.0,0.0
+Novartis/Bausch,2024,1,492714001.0,0.0,0.0
+Jazz Pharmaceut,2024,4,490786494.0,0.0,0.0
+Actavis/Teva,2024,149,480885922.0,0.0,0.0
+West-Ward/Hikma,2024,113,474958643.0,0.0,0.0
+Alkermes Inc,2024,4,472468646.0,0.0,0.0
+Unichem Pharmac,2024,45,471128268.0,0.0,0.0
+Ajanta Pharma L,2024,45,461570354.0,0.0,0.0
+Regeneron Pharm,2024,5,446621994.0,0.0,0.0
+Fresenius Medic,2024,1,438436195.0,0.0,0.0
+Bd Diabetes/Emb,2024,22,428757669.0,0.0,0.0
+Alembic Pharmac,2024,121,417375144.0,0.0,0.0
+Alcon Laborator,2024,8,414568542.0,0.0,0.0
+Mitsubishi Tana,2024,3,380894105.0,0.0,0.0
+Purdue Pharma L,2024,3,367063413.0,0.0,0.0
+"Argenx US, Inc",2024,2,366900407.0,0.0,0.0
+UCB Pharma*,2024,3,356033980.0,0.0,0.0
+Par Pharm.,2024,78,350950711.0,0.0,0.0
+Corcept Therape,2024,2,348085561.0,0.0,0.0
+Taiho Oncology,2024,3,342253596.0,0.0,0.0
+Granules Pharma,2024,28,339114741.0,0.0,0.0
+Collegium Pharm,2024,3,336601028.0,0.0,0.0
+Torrent Pharmac,2024,48,332940817.0,0.0,0.0
+Insulet Corpora,2024,9,327518441.0,0.0,0.0
+Cordavis Limite,2024,5,325934088.0,0.0,0.0
+Ingenus Pharmac,2024,49,321289700.0,0.0,0.0
+Abbvie US LLC*,2024,2,315610664.0,0.0,0.0
+Ani Pharmaceuti,2024,76,306171837.0,0.0,0.0
+Bausch Health U,2024,46,300930008.0,0.0,0.0
+Sciegen Pharmac,2024,36,300860184.0,0.0,0.0
+Sun Pharma Glob,2024,53,300560805.0,0.0,0.0
+Taro Pharm USA,2024,86,299983835.0,0.0,0.0
+Bio Products La,2024,2,295753985.0,0.0,0.0
+"Myokardia, Inc.",2024,1,290825667.0,0.0,0.0
+Strides Pharma,2024,68,290674358.0,0.0,0.0
+Upsher-Smith La,2024,40,289117119.0,0.0,0.0
+Servier Pharmac,2024,2,284476231.0,0.0,0.0
+Sun Pharmaceuti,2024,88,281216377.0,0.0,0.0
+Kedrion Biophar,2024,2,270073190.0,0.0,0.0
+Intra-Cellular,2024,1,268479293.0,0.0,0.0
+Breckenridge,2024,35,266695115.0,0.0,0.0
+Quallent Pharma,2024,51,262811908.0,0.0,0.0
+Stemline Therap,2024,1,258846198.0,0.0,0.0
+"Radius Health,",2024,2,257931949.0,0.0,0.0
+Avet Pharmaceut,2024,89,256285697.0,0.0,0.0
+Wyeth/Pfizer*,2024,1,254990018.0,0.0,0.0
+Astrazeneca/Pra,2024,1,248240787.0,0.0,0.0
+Macleods Pharma,2024,73,247509249.0,0.0,0.0
+Kadmon/Sanofi-A,2024,1,242932266.0,0.0,0.0
+Catalyst Pharma,2024,3,239680041.0,0.0,0.0
+Array/Pfizer,2024,2,234285316.0,0.0,0.0
+Octapharma USA,2024,4,234268964.0,0.0,0.0
+Epic Pharma LLC,2024,57,232928033.0,0.0,0.0
+Glaxosmithkline*,2024,2,221942295.0,0.0,0.0
+Biocon Pharma I,2024,18,221422648.0,0.0,0.0
+Organon LLC,2024,30,220492580.0,0.0,0.0
+Genzyme,2024,10,219274528.0,0.0,0.0
+Padagis,2024,84,215713424.0,0.0,0.0
+Advagen Pharma,2024,48,215624701.0,0.0,0.0
+Pfizer/Viatris,2024,26,203481850.0,0.0,0.0
+Twi/Upsher,2024,23,199074906.0,0.0,0.0
+Apotex Corp*,2024,6,195926547.0,0.0,0.0
+Smith&n/United,2024,2,193021612.0,0.0,0.0
+"Ardelyx, Inc",2024,2,189947038.0,0.0,0.0
+Insmed Incorpor,2024,1,187063382.0,0.0,0.0
+Shire US Inc.,2024,12,185444292.0,0.0,0.0
+Intercept Pharm,2024,1,184965829.0,0.0,0.0
+Bluepoint Labor,2024,81,184519958.0,0.0,0.0
+Oceanside Pharm,2024,46,176603059.0,0.0,0.0
+Alnylam Pharmac,2024,4,175200032.0,0.0,0.0
+"Vifor Pharma, I",2024,1,175068084.0,0.0,0.0
+"Micro Labs USA,",2024,44,174450688.0,0.0,0.0
+Lannett Co. Inc,2024,69,172195920.0,0.0,0.0
+Pfizer Labs.,2024,13,169579306.0,0.0,0.0
+Indivior Inc.,2024,4,169481968.0,0.0,0.0
+Sk Life Science,2024,1,164703013.0,0.0,0.0
+Biodel/Collegiu,2024,1,160135997.0,0.0,0.0
+Blueprint Medic,2024,1,160026588.0,0.0,0.0
+"Akarx, Inc.",2024,1,159677266.0,0.0,0.0
+Accord Healthca,2024,77,156868140.0,0.0,0.0
+Vanda Pharmaceu,2024,3,153945321.0,0.0,0.0
+Seagen/Pfizer,2024,4,153442697.0,0.0,0.0
+Leading Pharma,2024,30,150214480.0,0.0,0.0
+Valinor Pharma,2024,1,148558368.0,0.0,0.0
+"KVK-Tech, Inc.",2024,24,148387472.0,0.0,0.0
+Sobi-Swedish Or,2024,3,143199374.0,0.0,0.0
+Esperion Therap,2024,2,141744458.0,0.0,0.0
+Greenstone LLC.,2024,55,139128363.0,0.0,0.0
+Avanir Pharmace,2024,1,138443826.0,0.0,0.0
+Merck Sharp & D*,2024,3,137196489.0,0.0,0.0
+Novitium/Ani Ph,2024,44,136386223.0,0.0,0.0
+Tris Pharma Inc,2024,23,135362347.0,0.0,0.0
+Salix Pharmaceu*,2024,1,134570150.0,0.0,0.0
+Harmony Bioscie,2024,1,132456458.0,0.0,0.0
+"Genentech, Inc.*",2024,1,131902218.0,0.0,0.0
+Keryx Biopharma,2024,1,131543849.0,0.0,0.0
+Encube Ethicals,2024,26,131501148.0,0.0,0.0
+Hikma Pharmaceu,2024,38,127767972.0,34084.0,0.0003
+Pharmacia-Upjhn,2024,37,127559546.0,0.0,0.0
+Astellas Pharma*,2024,2,127035093.0,0.0,0.0
+Allergan/Botox,2024,1,122282695.0,0.0,0.0
+Zydus Pharmaceu*,2024,4,121649224.0,0.0,0.0
+Legacy Pharmace,2024,26,121296721.0,0.0,0.0
+Viona Pharmaceu,2024,35,120756669.0,0.0,0.0
+Xeris Pharmaceu,2024,7,120321589.0,0.0,0.0
+Aveo Pharmaceut,2024,1,118900829.0,0.0,0.0
+"Xiromed, LLC",2024,41,115182249.0,0.0,0.0
+Tarsus Pharmace,2024,1,114252679.0,0.0,0.0
+Asegua Therapeu,2024,2,111414626.0,0.0,0.0
+Rhodes Pharmace,2024,22,110006965.0,0.0,0.0
+"Kyowa Kirin, In",2024,4,107971527.0,0.0,0.0
+Qol Medical,2024,1,107661425.0,0.0,0.0
+Novugen Pharma,2024,4,107659818.0,0.0,0.0
+Paratek Pharmac*,2024,1,106622302.0,0.0,0.0
+Pacific/Greenst,2024,8,103892839.0,0.0,0.0
+Camber Pharmace*,2024,3,102774176.0,0.0,0.0
+Cosette Pharmac,2024,39,101325682.0,0.0,0.0
+Reata/Biogen,2024,1,101272750.0,0.0,0.0
+Supernus/Adamas,2024,2,100170883.0,0.0,0.0
+Bionpharma Inc.,2024,52,100052819.0,0.0,0.0
+Karyopharm Ther,2024,1,98217997.0,0.0,0.0
+Axsome Therapeu,2024,2,98075733.0,0.0,0.0
+Slate Run Pharm,2024,29,96988451.0,0.0,0.0
+Qualitest/Par P,2024,18,96385292.0,0.0,0.0
+Biocon Biologic,2024,7,96313775.0,0.0,0.0
+Forest/Allergan,2024,8,96130918.0,0.0,0.0
+Arbor/Azurity,2024,12,96055668.0,0.0,0.0
+"Trupharma, LLC.",2024,33,95929543.0,0.0,0.0
+Teva USA*,2024,4,92384062.0,0.0,0.0
+Kowa Pharmaceut,2024,2,90897763.0,0.0,0.0
+Lundbeck Inc.,2024,5,86399768.0,0.0,0.0
+"Chiesi USA, Inc",2024,9,86321479.0,0.0,0.0
+Lifestar Pharma,2024,37,84956148.0,0.0,0.0
+Teva Specialty,2024,11,84195217.0,0.0,0.0
+Pharmaessentia,2024,1,81198106.0,0.0,0.0
+Recordati Rare,2024,5,79928153.0,0.0,0.0
+Deciphera Pharm,2024,1,78664212.0,0.0,0.0
+Fougera/Sandoz,2024,30,77996283.0,0.0,0.0
+Biocryst Pharma,2024,1,77894703.0,0.0,0.0
+Global Blood Th,2024,1,77189159.0,0.0,0.0
+Ipsen Biopharma,2024,5,76479143.0,0.0,0.0
+Chemocentryx/Am,2024,1,76049420.0,0.0,0.0
+Auxilium/Endo P,2024,4,75260848.0,0.0,0.0
+Mylan Sp-Viatri,2024,27,74214218.0,0.0,0.0
+Jubilant Cadist,2024,27,72990089.0,0.0,0.0
+US World/Supern,2024,2,72442347.0,0.0,0.0
+Upsher Smith La,2024,15,71739698.0,0.0,0.0
+Oyster Point Ph,2024,1,71731632.0,0.0,0.0
+Mirati Therapeu,2024,1,69712635.0,0.0,0.0
+Rigel Pharmaceu,2024,3,69311256.0,0.0,0.0
+Madrigal Pharma,2024,1,69106677.0,0.0,0.0
+Mayne Pharma In,2024,66,68437463.0,0.0,0.0
+Nivagen Pharmac,2024,36,68250314.0,0.0,0.0
+Acorda/Merz,2024,2,67948801.0,0.0,0.0
+Laurus Labs Lim,2024,16,67185044.0,0.0,0.0
+Leo Pharma Inc.,2024,5,63729527.0,0.0,0.0
+Endo Pharm Inc.,2024,5,63168404.0,0.0,0.0
+Perrigo/Padagis,2024,45,62864738.0,0.0,0.0
+Aimmune Therape,2024,2,61911617.0,0.0,0.0
+Pharming Health,2024,2,59613844.0,0.0,0.0
+Waylis Therapeu,2024,11,58456774.0,0.0,0.0
+"Pai Holding, Ll",2024,43,58097684.0,0.0,0.0
+Somerset Therap,2024,28,56687162.0,0.0,0.0
+Wyeth/Pfizer,2024,9,56404091.0,0.0,0.0
+Travere Therape,2024,3,54508549.0,0.0,0.0
+Kiniksa Pharmac,2024,1,53189124.0,0.0,0.0
+Supernus Pharma,2024,3,53183134.0,0.0,0.0
+Amylyx Pharmace,2024,1,52843613.0,0.0,0.0
+Westminster Pha,2024,51,52494895.0,0.0,0.0
+Amicus Therapeu,2024,3,52308531.0,0.0,0.0
+Scilex Pharmace,2024,3,52204507.0,0.0,0.0
+Oryza Pharmaceu,2024,2,50607869.0,0.0,0.0
+Theratechnologi,2024,2,49525718.0,0.0,0.0
+Pacific-Zydus (,2024,3,49328181.0,0.0,0.0
+Mannkind Corpor,2024,4,48745001.0,0.0,0.0
+Biomarin Pharma,2024,4,48649597.0,0.0,0.0
+Fresenius Kabi,2024,108,48056673.0,0.0,0.0
+Florida Pharmac,2024,15,47867382.0,0.0,0.0
+Novartis/Sandoz,2024,15,46759156.0,0.0,0.0
+Time-Cap Labs,2024,7,45832197.0,0.0,0.0
+"Cephalon,Inc.-T",2024,8,45827313.0,0.0,0.0
+Sarepta Therape,2024,3,45116172.0,0.0,0.0
+Shire/Takeda Ph,2024,1,44957647.0,0.0,0.0
+Covis Pharma,2024,8,44705876.0,0.0,0.0
+Roxane/West-War,2024,43,44524013.0,0.0,0.0
+"Yaral Pharma, I",2024,3,43434320.0,0.0,0.0
+Fh2 Pharma LLC,2024,4,43143961.0,0.0,0.0
+Opko Pharmaceut,2024,1,42845344.0,0.0,0.0
+H2 Pharma LLC,2024,12,42153609.0,0.0,0.0
+Zogenix/UCB Pha,2024,1,40885327.0,0.0,0.0
+Bayer Inc.,2024,1,40667723.0,0.0,0.0
+Xellia Pharmace,2024,15,40187455.0,0.0,0.0
+Simple Diagnost,2024,5,40029003.0,0.0,0.0
+Baxter Healthca,2024,65,39860769.0,0.0,0.0
+Sunovion-Sumito,2024,1,39642924.0,0.0,0.0
+Puma Biotechnol,2024,1,38400021.0,0.0,0.0
+Oxford Pharmace,2024,10,38362335.0,0.0,0.0
+Calliditas Ther,2024,1,38253796.0,0.0,0.0
+"Celltrion USA,",2024,15,37745703.0,0.0,0.0
+Padagis*,2024,1,37100577.0,0.0,0.0
+Ina Pharmaceuti,2024,3,36125023.0,0.0,0.0
+Pharmaand Gmbh,2024,2,35428569.0,0.0,0.0
+West-Ward/Hikma*,2024,9,34503080.0,0.0,0.0
+Amphastar Pharm,2024,4,34465626.0,0.0,0.0
+Apellis Pharmac,2024,2,34071880.0,0.0,0.0
+"Htl-Strefa, S.A",2024,8,33935459.0,0.0,0.0
+Viatris Special,2024,15,32930344.0,0.0,0.0
+Phathom Pharmac,2024,3,31648574.0,0.0,0.0
+"Secura Bio, Inc",2024,1,31372840.0,0.0,0.0
+Concordia Pharm,2024,9,30999020.0,0.0,0.0
+Kremers/Lannett,2024,14,30864013.0,0.0,0.0
+Hospira/Pfizer,2024,79,29616363.0,0.0,0.0
+Braintree/Sebel,2024,4,29504460.0,0.0,0.0
+Antares Pharma,2024,2,29121919.0,0.0,0.0
+Rising Pharm*,2024,3,28767683.0,0.0,0.0
+Ibsa Pharma Inc,2024,4,28758534.0,0.0,0.0
+Vistapharm/Pai,2024,19,28424777.0,0.0,0.0
+Sanofi-Pasteur,2024,12,28236424.0,0.0,0.0
+Bluepoint/Oncop,2024,6,27769900.0,0.0,0.0
+Glenmark Pharma*,2024,2,27612778.0,0.0,0.0
+Ferring Ph Inc,2024,5,27586578.0,0.0,0.0
+Scpharmaceutica,2024,1,27179954.0,0.0,0.0
+Clovis/Pharmaan,2024,1,27100769.0,0.0,0.0
+Dermavant Scien,2024,1,26721943.0,0.0,0.0
+Home Aide Diagn,2024,22,26517924.0,0.0,0.0
+Santarus Inc/Sa,2024,4,26320448.0,0.0,0.0
+Mylan*,2024,4,26319829.0,0.0,0.0
+Trigen Laborato,2024,13,26280139.0,0.0,0.0
+Tersera Therape,2024,5,26125890.0,0.0,0.0
+"Daiichi Sankyo,",2024,4,26001872.0,0.0,0.0
+"Orexo US, Inc.",2024,1,25785738.0,0.0,0.0
+Aurinia Pharma,2024,1,25759784.0,0.0,0.0
+Amneal Pharmace*,2024,4,25729603.0,0.0,0.0
+Arcutis Biother,2024,1,25639364.0,0.0,0.0
+Edenbridge/Dexc,2024,21,25455534.0,0.0,0.0
+Thea Pharma Inc,2024,7,25259247.0,0.0,0.0
+Epizyme Inc/Ips,2024,1,25134062.0,0.0,0.0
+Foxland Pharmac,2024,2,24887246.0,0.0,0.0
+Neurelis Inc.,2024,1,24386030.0,0.0,0.0
+Idorsia Pharmac,2024,1,24381569.0,0.0,0.0
+Actavis/Teva*,2024,4,23754030.0,0.0,0.0
+Almatica Pharma,2024,13,23734925.0,0.0,0.0
+Bayshore Pharma,2024,16,23536653.0,0.0,0.0
+Northstar Rx Ll*,2024,10,23533939.0,0.0,0.0
+Winthrop US,2024,11,23314037.0,0.0,0.0
+Acella Pharmace,2024,14,22982460.0,0.0,0.0
+Krystal Biotech,2024,1,22704112.0,0.0,0.0
+"Medexus Pharma,",2024,1,22487936.0,0.0,0.0
+Astrazeneca/Ale,2024,1,22361712.0,0.0,0.0
+Affordable Phar,2024,3,22200158.0,0.0,0.0
+Amryt/Chiesi,2024,2,21705024.0,0.0,0.0
+Dyax Corp./Shir,2024,2,21541314.0,0.0,0.0
+Eugia US LLC,2024,55,21493832.0,0.0,0.0
+Dr.Reddy'S Lab*,2024,3,21354815.0,0.0,0.0
+Averitas Pharma,2024,1,21347581.0,0.0,0.0
+Coherus Bioscie,2024,3,21221966.0,0.0,0.0
+Aci Healthcare,2024,10,21006255.0,0.0,0.0
+Mylan Instituti,2024,83,21001669.0,0.0,0.0
+Sigmapharm Labo,2024,11,20696696.0,0.0,0.0
+Galderma Labora,2024,12,20684952.0,0.0,0.0
+Carwin Associat,2024,5,20594680.0,0.0,0.0
+Novadoz Pharmac*,2024,2,20271881.0,0.0,0.0
+Springworks The,2024,1,20020868.0,0.0,0.0
+"Optinose US, In",2024,1,19948163.0,0.0,0.0
+Be Pharmaceutic,2024,3,19850638.0,0.0,0.0
+Ayurax,2024,2,19811723.0,0.0,0.0
+Travere/Mirum P,2024,1,19420206.0,0.0,0.0
+Helsinn Therape,2024,3,19015390.0,0.0,0.0
+Carlsbad Tech,2024,9,18950682.0,0.0,0.0
+Gilead Sciences*,2024,1,18314069.0,0.0,0.0
+Durata/Allergan,2024,1,17866532.0,0.0,0.0
+Cosette Pharmac*,2024,2,17690198.0,0.0,0.0
+Ranbaxy/Sun Pha,2024,18,17347601.0,0.0,0.0
+Ani Pharmaceuti*,2024,3,17303002.0,0.0,0.0
+Hikma Specialty,2024,2,16984776.0,0.0,0.0
+Veloxis Pharmac,2024,1,16874072.0,0.0,0.0
+Novartis/Harrow,2024,5,16784124.0,0.0,0.0
+Noven Therapeut,2024,6,16656412.0,0.0,0.0
+Nostrum Laborat,2024,16,16617535.0,0.0,0.0
+Caraco/Sun Phar,2024,15,16491982.0,0.0,0.0
+Astrazeneca/H2,2024,2,16180777.0,0.0,0.0
+Avadel Pharmace,2024,1,16134521.0,0.0,0.0
+Cintex Services,2024,5,15909858.0,0.0,0.0
+Pfizer US Pharm*,2024,3,15779678.0,0.0,0.0
+Dista Labs,2024,1,15649211.0,0.0,0.0
+Verity Pharmace,2024,2,15441052.0,0.0,0.0
+Ptc Therapeutic,2024,1,15416876.0,0.0,0.0
+Trifluent Pharm,2024,3,15273388.0,0.0,0.0
+Azurity Pharmac,2024,11,15025738.0,0.0,0.0
+Amici Pharmaceu,2024,9,14808720.0,0.0,0.0
+Xttrium Labs.,2024,2,14781501.0,0.0,0.0
+Tagi Pharma,2024,13,14540209.0,0.0,0.0
+Kala/Alcon Labo,2024,2,14525312.0,0.0,0.0
+Elite Laborator,2024,8,13899306.0,0.0,0.0
+Eyevance/Harrow,2024,5,13713951.0,0.0,0.0
+Cameron Pharmac,2024,4,13666649.0,0.0,0.0
+"Cmp Pharma, Inc*",2024,1,13649519.0,0.0,0.0
+Gavis/Lupin,2024,10,13426333.0,0.0,0.0
+Fosun Pharma Us,2024,21,13359262.0,0.0,0.0
+"Harrow Eye, LLC",2024,4,13270690.0,0.0,0.0
+WG Critical Car,2024,16,13129707.0,0.0,0.0
+Eli Lilly & Co.*,2024,2,12791638.0,0.0,0.0
+Mylan Spec/Bioc,2024,7,12632355.0,0.0,0.0
+Vivus,2024,1,12433009.0,0.0,0.0
+Taro Pharm USA*,2024,3,12431245.0,0.0,0.0
+Ultimed Inc,2024,17,12360575.0,0.0,0.0
+Tolmar Inc.,2024,2,12293752.0,0.0,0.0
+Wilshire Pharma,2024,12,12241643.0,0.0,0.0
+Armas Pharmaceu,2024,17,11941512.0,0.0,0.0
+Orphan Europe/R,2024,2,11920686.0,0.0,0.0
+HLS Therapeutic,2024,1,11833375.0,0.0,0.0
+Nephron Corp,2024,5,11831556.0,0.0,0.0
+Therapeut/Mayne,2024,3,11530456.0,0.0,0.0
+Millicent Pharm,2024,2,11279587.0,0.0,0.0
+Braeburn Inc.,2024,1,11205219.0,0.0,0.0
+Meitheal Pharma,2024,32,11068292.0,0.0,0.0
+Ohm-Sun Pharmac,2024,9,10816699.0,0.0,0.0
+"Almirall, LLC",2024,7,10624359.0,0.0,0.0
+"Moderna US, Inc",2024,1,10255996.0,0.0,0.0
+TWI Pharmaceuti,2024,9,10017222.0,0.0,0.0
+Accord Healthca*,2024,2,9880366.0,0.0,0.0
+Biodelivery Sci,2024,1,9758066.0,0.0,0.0
+Leading Pharma*,2024,3,9704197.0,0.0,0.0
+Chiasma Inc.,2024,1,9614038.0,0.0,0.0
+Ritedose Pharma,2024,4,9501698.0,0.0,0.0
+Novo Nordisk-Wa,2024,10,9458129.0,0.0,0.0
+Sunrise Pharmac,2024,8,9421974.0,0.0,0.0
+Virtus Pharmace,2024,15,9407664.0,0.0,0.0
+Mutual Pharm Co,2024,18,9219018.0,0.0,0.0
+Teva Select Bra,2024,1,9104851.0,0.0,0.0
+Neurocrine/Amne,2024,1,9087880.0,0.0,0.0
+Owen Mumford Us,2024,13,8949819.0,0.0,0.0
+Allison Medical,2024,11,8646300.0,0.0,0.0
+I3 Pharmaceutic,2024,6,8465462.0,0.0,0.0
+Sandoz*,2024,5,8315892.0,0.0,0.0
+Banner Life Sci,2024,2,8244859.0,0.0,0.0
+Lifsa Drugs LLC,2024,3,8156293.0,0.0,0.0
+Forte Bio-Pharm,2024,3,8154401.0,0.0,0.0
+Macoven Pharmac,2024,2,8079203.0,0.0,0.0
+Amring-Nordic,2024,4,8052827.0,0.0,0.0
+Napo Pharmaceut,2024,1,8026902.0,0.0,0.0
+Tg Therapeutics,2024,1,7995163.0,0.0,0.0
+Clarus/Tolmar,2024,1,7934922.0,0.0,0.0
+Mirum Pharmaceu,2024,1,7900834.0,0.0,0.0
+App/Fresenius K,2024,40,7845756.0,0.0,0.0
+Quagen Pharmace,2024,16,7832109.0,0.0,0.0
+"Duchesnay USA,",2024,3,7749807.0,0.0,0.0
+"Hepalink USA, I",2024,3,7739610.0,0.0,0.0
+Melinta Therape,2024,6,7736810.0,0.0,0.0
+Antares/Otter,2024,1,7542059.0,0.0,0.0
+"Adma Biologics,",2024,3,7524271.0,0.0,0.0
+Major Pharmaceu,2024,209,7351608.0,0.0,0.0
+Viona Pharmaceu*,2024,2,7311761.0,0.0,0.0
+Shionogi Pharma,2024,4,7282596.0,0.0,0.0
+Cumberland Phar,2024,4,7209005.0,0.0,0.0
+Poly Pharmaceut,2024,2,7202479.0,0.0,0.0
+BMS-Abraxis Bio,2024,1,7163424.0,0.0,0.0
+Woodward/Waylis,2024,2,7066052.0,0.0,0.0
+Puretek Corpora,2024,11,6998106.0,0.0,0.0
+Woodward Pharma,2024,9,6910971.0,0.0,0.0
+Lifestar Pharma*,2024,2,6806338.0,0.0,0.0
+Sagent Pharmace,2024,57,6724800.0,0.0,0.0
+Digestive Care,2024,1,6570457.0,0.0,0.0
+Almatica/Upsher,2024,5,6496768.0,0.0,0.0
+Genus Lifescien,2024,11,6492946.0,0.0,0.0
+Albireo/Ipsen,2024,1,6404368.0,0.0,0.0
+Janssen/Vanda,2024,1,6367371.0,0.0,0.0
+B.Braun,2024,28,6317265.0,0.0,0.0
+Cequr Corporati,2024,2,6232665.0,0.0,0.0
+Archis Pharma L,2024,7,6089889.0,0.0,0.0
+Mhc Medical Pro,2024,14,6033105.0,0.0,0.0
+Agios Pharmaceu,2024,1,5992677.0,0.0,0.0
+Nipro Diag/Triv,2024,4,5980642.0,0.0,0.0
+Modavar Pharmac,2024,12,5955975.0,0.0,0.0
+Manchester/Miru,2024,1,5938533.0,0.0,0.0
+Burel Pharmaceu,2024,13,5929061.0,0.0,0.0
+Wockhardt USA L,2024,17,5867612.0,0.0,0.0
+Lexicon Pharmac,2024,1,5862205.0,0.0,0.0
+Impel Pharmaceu,2024,1,5646781.0,0.0,0.0
+Mdd US Operatio,2024,1,5624454.0,0.0,0.0
+Biogen-Idec*,2024,1,5621558.0,0.0,0.0
+Sun Pharmaceuti*,2024,2,5573312.0,0.0,0.0
+Ultragenyx Phar,2024,2,5558659.0,0.0,0.0
+Creekwood Pharm,2024,2,5462813.0,0.0,0.0
+Method Pharmace,2024,16,5399331.0,0.0,0.0
+Chartwell Rx Ll,2024,152,5367527.0,0.0,0.0
+Emmaus Medical,2024,1,5325108.0,0.0,0.0
+Natco Pharma Us,2024,4,5315699.0,0.0,0.0
+Sarfez Pharmace,2024,1,5153740.0,0.0,0.0
+Orapharma,2024,1,5134006.0,0.0,0.0
+Bausch/Lacer,2024,1,4917777.0,0.0,0.0
+Boehringer Ing.*,2024,1,4898328.0,0.0,0.0
+Bausch Health U*,2024,1,4887241.0,0.0,0.0
+Redhill/Valinor,2024,1,4772072.0,0.0,0.0
+Corium/Prasco L,2024,2,4621771.0,0.0,0.0
+Ascend Therapeu,2024,3,4619013.0,0.0,0.0
+"Solubiomix, LLC",2024,2,4613115.0,0.0,0.0
+"Evoke Pharma, I",2024,1,4551069.0,0.0,0.0
+"Ns Pharma, Inc.",2024,1,4348899.0,0.0,0.0
+Alembic Pharmac*,2024,3,4240320.0,0.0,0.0
+Eywa Pharma Inc,2024,14,4234148.0,0.0,0.0
+Sebela/Legacy P,2024,6,4116311.0,0.0,0.0
+Global Diabetic,2024,9,4026374.0,0.0,0.0
+Leadiant Biosci,2024,4,4010198.0,0.0,0.0
+Laboratoire Hra,2024,2,4008771.0,0.0,0.0
+"Apnar Pharma, L",2024,5,3968611.0,0.0,0.0
+Cycle Pharmaceu,2024,3,3946734.0,0.0,0.0
+Medicure Intern,2024,1,3928731.0,0.0,0.0
+Kyowa/Cumberlan,2024,1,3919586.0,0.0,0.0
+Atland Pharmace,2024,2,3915332.0,0.0,0.0
+Marnel Pharm.,2024,1,3871310.0,0.0,0.0
+Diabetic Supply,2024,6,3761297.0,0.0,0.0
+Merz,2024,2,3750989.0,0.0,0.0
+Braintree Labs.,2024,1,3717028.0,0.0,0.0
+Edw Pharma,2024,1,3639800.0,0.0,0.0
+Aptalis/Allerga,2024,6,3577229.0,0.0,0.0
+Misemer Pharmac,2024,3,3505888.0,0.0,0.0
+Tolmar/Cosette,2024,1,3497631.0,0.0,0.0
+Ferring Pharmac,2024,2,3482296.0,0.0,0.0
+Nextsource Biot,2024,1,3476288.0,0.0,0.0
+X-Gen Pharmaceu,2024,12,3475981.0,0.0,0.0
+Par-Premier Pro,2024,2,3368798.0,0.0,0.0
+Partner Therape,2024,1,3301073.0,0.0,0.0
+Avkare,2024,60,3249243.0,0.0,0.0
+Heritage Pharma,2024,3,3061888.0,0.0,0.0
+"Micro Labs USA,*",2024,1,3032752.0,0.0,0.0
+Allegis Holding,2024,2,2987294.0,0.0,0.0
+Myl-Via/Xiromed,2024,12,2966989.0,0.0,0.0
+Puracap Laborat,2024,13,2950788.0,0.0,0.0
+Altor Bioscienc,2024,1,2914926.0,0.0,0.0
+Up-Sm/Tonix Pha,2024,2,2871808.0,0.0,0.0
+Colgate Oral Ph,2024,8,2837331.0,0.0,0.0
+Quinn-Fpp,2024,5,2815697.0,0.0,0.0
+Journey Medical,2024,5,2776161.0,0.0,0.0
+Greenstone LLC.*,2024,1,2747769.0,0.0,0.0
+Exelan Pharmace,2024,43,2692844.0,0.0,0.0
+E5 Pharma,2024,2,2664936.0,0.0,0.0
+Solco Healthcar*,2024,1,2640826.0,0.0,0.0
+Redhill Biophar,2024,2,2622241.0,0.0,0.0
+"USAntibiotics,",2024,2,2592125.0,0.0,0.0
+Aquestive/Otter,2024,1,2550755.0,0.0,0.0
+Guardian Chem.,2024,1,2530320.0,0.0,0.0
+Amneal Bioscien,2024,11,2528763.0,0.0,0.0
+Precision Dose,2024,13,2457361.0,0.0,0.0
+Amer. Regent,2024,12,2437824.0,0.0,0.0
+Actavis/Allerga,2024,3,2432209.0,0.0,0.0
+Fresenius Kabi*,2024,7,2430332.0,0.0,0.0
+Teva Women's He,2024,6,2415121.0,0.0,0.0
+Acer Therapeuti,2024,2,2358666.0,0.0,0.0
+Amring-Nordic*,2024,1,2289907.0,0.0,0.0
+Woodward Pharma*,2024,1,2281721.0,0.0,0.0
+Validus Pharmac,2024,6,2240923.0,0.0,0.0
+Protega Pharmac,2024,1,2236049.0,0.0,0.0
+Solaris Pharma,2024,6,2166580.0,0.0,0.0
+Fougera/Sandoz*,2024,1,2147171.0,0.0,0.0
+"Exeltis USA, In",2024,10,2146516.0,0.0,0.0
+"Sdi USA, Inc.",2024,5,2136758.0,0.0,0.0
+Medtronic Minim,2024,2,2120366.0,0.0,0.0
+Arkray USA,2024,8,2108451.0,0.0,0.0
+Hi-Tech/Akorn C,2024,27,2099562.0,0.0,0.0
+Silarx/Lannett,2024,8,2027221.0,0.0,0.0
+Assertio Therap,2024,2,2008269.0,0.0,0.0
+"Uswm, LLC, D.B.",2024,3,1997761.0,0.0,0.0
+"Cmp Pharma, Inc",2024,7,1995863.0,0.0,0.0
+Monarch Phrm,2024,2,1985228.0,0.0,0.0
+Egalet/Zyla Lif,2024,2,1966118.0,0.0,0.0
+Sheffield Pharm,2024,4,1966056.0,0.0,0.0
+Actavis/Allerga*,2024,1,1959943.0,0.0,0.0
+Italfarmaco Spa,2024,1,1956267.0,0.0,0.0
+Marinus Pharmac,2024,1,1955865.0,0.0,0.0
+"Biocomp Pharma,",2024,4,1949142.0,0.0,0.0
+Vitruvias Thera,2024,6,1943491.0,0.0,0.0
+Pacira Pharmace,2024,1,1939140.0,0.0,0.0
+Wal-Mart Stores,2024,5,1928971.0,0.0,0.0
+Nalpropion/Curr,2024,1,1907632.0,0.0,0.0
+Ingenus Pharmac*,2024,1,1881742.0,0.0,0.0
+Winder Laborato,2024,5,1817973.0,0.0,0.0
+Patriot Pharmac,2024,6,1800150.0,0.0,0.0
+Rochester Pharm,2024,1,1769980.0,0.0,0.0
+"Biocodex, Inc",2024,1,1742694.0,0.0,0.0
+AHP,2024,160,1736751.0,0.0,0.0
+Geron Corporati,2024,1,1727835.0,0.0,0.0
+Bioverativ/Reco,2024,1,1709695.0,0.0,0.0
+Athenex Pharmac,2024,22,1670829.0,0.0,0.0
+Mallinckrodt Br,2024,1,1635815.0,0.0,0.0
+"Alk-Abello, Inc",2024,3,1633346.0,0.0,0.0
+Spectrum Pharma,2024,1,1623717.0,0.0,0.0
+Orphalan S.A.,2024,1,1559973.0,0.0,0.0
+"Profounda, Inc",2024,1,1480172.0,0.0,0.0
+Aprecia/Prasco,2024,1,1478997.0,0.0,0.0
+Crown Laborator,2024,4,1473995.0,0.0,0.0
+Baxter Healthca*,2024,4,1467432.0,0.0,0.0
+Medunik USA,2024,2,1448782.0,0.0,0.0
+Melinta Therape*,2024,1,1415836.0,0.0,0.0
+"Htl-Strefa, Inc",2024,2,1411459.0,0.0,0.0
+Teva Parenteral,2024,11,1410332.0,0.0,0.0
+Ironshore Pharm,2024,1,1405823.0,0.0,0.0
+Nobelpharma Ame,2024,1,1388023.0,0.0,0.0
+Morton Grove Ph,2024,23,1363720.0,0.0,0.0
+Allergan/Abbvie,2024,3,1361362.0,0.0,0.0
+Neos Brands/Ayt,2024,2,1322834.0,0.0,0.0
+Bavarian Nordic,2024,4,1321337.0,0.0,0.0
+Akcea Therapeut,2024,1,1300056.0,0.0,0.0
+Leucadia/Hikma,2024,3,1266093.0,0.0,0.0
+Valneva,2024,2,1248684.0,0.0,0.0
+Novitium Pharma,2024,2,1246488.0,0.0,0.0
+Par Pharmaceuti,2024,11,1234497.0,0.0,0.0
+Currax Pharmace,2024,2,1206319.0,0.0,0.0
+Allegis Pharmac,2024,4,1199246.0,0.0,0.0
+Covis/Legacy Ph,2024,3,1188240.0,0.0,0.0
+"Genmab US, Inc.",2024,1,1185684.0,0.0,0.0
+Fera Pharmaceut,2024,2,1140796.0,0.0,0.0
+Phoenix Healthc,2024,1,1110009.0,0.0,0.0
+Quagen Pharmace*,2024,1,1108139.0,0.0,0.0
+Bausch & Lomb I*,2024,1,1104644.0,0.0,0.0
+Alvogen/Upsher,2024,1,1102681.0,0.0,0.0
+Syndax Pharmace,2024,1,1091910.0,0.0,0.0
+Gc Biopharma Co,2024,1,1090394.0,0.0,0.0
+Radha Pharmaceu,2024,9,1080313.0,0.0,0.0
+Apotex-Novaplus,2024,1,1069711.0,0.0,0.0
+Seton Pharmaceu,2024,10,1069163.0,0.0,0.0
+Sandoz Inc.,2024,4,1069089.0,0.0,0.0
+Unichem-Ipca,2024,3,1056816.0,0.0,0.0
+Adapt Pharma In,2024,1,1053790.0,0.0,0.0
+Avion Pharmaceu,2024,6,1041448.0,0.0,0.0
+Morphosys/Incyt,2024,1,1036223.0,0.0,0.0
+Acertis Pharmac,2024,1,1031956.0,0.0,0.0
+Marlex Pharm.,2024,69,997171.0,0.0,0.0
+Amerigen/Ani Ph,2024,1,992805.0,0.0,0.0
+Astrazeneca/Cov,2024,2,985964.0,0.0,0.0
+Mayne/Dr. Reddy,2024,1,976586.0,0.0,0.0
+Epi Health/Mayn,2024,1,920029.0,0.0,0.0
+Hospira/Pfizer*,2024,7,900132.0,0.0,0.0
+Dynavax Technol,2024,1,877115.0,0.0,0.0
+Bridgebio Pharm,2024,1,870032.0,0.0,0.0
+Noden-Lxo US In,2024,1,868494.0,0.0,0.0
+Walgreen Co.,2024,7,862219.0,0.0,0.0
+Arise Medical L,2024,5,861245.0,0.0,0.0
+Fresenius-Premi,2024,25,860386.0,0.0,0.0
+Solstice/Supern,2024,1,855300.0,0.0,0.0
+Rugby,2024,3,833349.0,0.0,0.0
+International M*,2024,1,819323.0,0.0,0.0
+Mission Pharm.,2024,4,799547.0,0.0,0.0
+Mylan Specialty,2024,1,768931.0,0.0,0.0
+Slv Pharmaceuti,2024,3,758442.0,0.0,0.0
+Heb Grocery Com,2024,2,725214.0,0.0,0.0
+Eton Pharmaceut,2024,2,715724.0,0.0,0.0
+"Kaleo, Inc.",2024,1,713329.0,0.0,0.0
+Day One Biophar,2024,1,704813.0,0.0,0.0
+Tetraphase Phar,2024,1,690199.0,0.0,0.0
+Dynarex Corp.,2024,6,684802.0,0.0,0.0
+Xlcare Pharmace,2024,22,684040.0,0.0,0.0
+Aucta Pharmaceu,2024,2,678493.0,0.0,0.0
+Coherus/Meithea,2024,1,650429.0,0.0,0.0
+Ritedose Pharma*,2024,1,646271.0,0.0,0.0
+Akorn Inc.,2024,31,643462.0,0.0,0.0
+"Civicascript, L",2024,1,624234.0,0.0,0.0
+Vertical/Avion,2024,1,622606.0,0.0,0.0
+Intra-Sana Labo,2024,2,615770.0,0.0,0.0
+Mckesson Packag,2024,27,614418.0,0.0,0.0
+Glasshouse Phar,2024,4,608174.0,0.0,0.0
+"Innogenix, Inc.",2024,2,607095.0,0.0,0.0
+Agepha Pharma U,2024,1,605582.0,0.0,0.0
+Sunvn/Wdwd/Wayl,2024,1,605326.0,0.0,0.0
+Blucrest Pharma,2024,1,599078.0,0.0,0.0
+Sola Pharmaceut,2024,6,588629.0,0.0,0.0
+Patrin Pharma,2024,6,588171.0,0.0,0.0
+Casper Pharma L,2024,1,578075.0,0.0,0.0
+Antares/Verity,2024,1,563018.0,0.0,0.0
+Provepharm Inc.,2024,3,535483.0,0.0,0.0
+Ultragenyx/Kyow,2024,1,529111.0,0.0,0.0
+Egalet/Zyla Lif*,2024,1,526749.0,0.0,0.0
+Hosp/Pfiz-Premi,2024,4,525538.0,0.0,0.0
+Nextgen Pharmac,2024,2,525356.0,0.0,0.0
+"Athem, LLC",2024,4,522794.0,0.0,0.0
+Vgyaan Pharmace,2024,1,518504.0,0.0,0.0
+US Diagnostics,2024,5,508496.0,0.0,0.0
+Pernix Therapeu,2024,1,503609.0,0.0,0.0
+Acerus Pharma,2024,1,489543.0,0.0,0.0
+Akorn Inc.*,2024,2,485267.0,0.0,0.0
+Provell Pharmac,2024,1,484551.0,0.0,0.0
+Fresenius-Novap,2024,8,482985.0,0.0,0.0
+Xpress Medical,2024,1,480953.0,0.0,0.0
+J. Molner Co,2024,1,470146.0,0.0,0.0
+Denmat Holdings,2024,1,469083.0,0.0,0.0
+Novartis*,2024,1,463102.0,0.0,0.0
+Hospira-Novaplu,2024,8,461861.0,0.0,0.0
+Redmont Pharmac,2024,1,461265.0,0.0,0.0
+Kartha Pharmace,2024,1,454915.0,0.0,0.0
+Oliva Therapeut,2024,1,448837.0,0.0,0.0
+Eugia-Premierpr,2024,1,442297.0,0.0,0.0
+Omnis Health,2024,1,431746.0,0.0,0.0
+"Cotherix, Inc.",2024,1,427777.0,0.0,0.0
+Nabriva Therape*,2024,1,411719.0,0.0,0.0
+App-Premierpro,2024,5,409135.0,0.0,0.0
+Teva-Novaplus,2024,1,407557.0,0.0,0.0
+"Devatis, Inc.",2024,1,403026.0,0.0,0.0
+Cypress Pharm.,2024,4,402296.0,0.0,0.0
+Burel/Prasco La,2024,2,401892.0,0.0,0.0
+Heron Therapeut,2024,2,400586.0,0.0,0.0
+Auromedics-Nova,2024,2,400215.0,0.0,0.0
+Alvogen Inc*,2024,2,397960.0,0.0,0.0
+Kamada Ltd.,2024,1,393653.0,0.0,0.0
+Medimetriks Pha,2024,9,391192.0,0.0,0.0
+Owp Pharmaceuti,2024,8,384338.0,0.0,0.0
+Galt Pharmaceut,2024,1,380087.0,0.0,0.0
+Xellia-Premierp,2024,1,375296.0,0.0,0.0
+Saptalis Pharma,2024,5,372253.0,0.0,0.0
+"Jg Pharma, Inc.",2024,2,366673.0,0.0,0.0
+Hikma/Emergent,2024,1,363786.0,0.0,0.0
+Hisun Pharmaceu,2024,2,358880.0,0.0,0.0
+Ferring Ph Inc*,2024,1,348215.0,0.0,0.0
+Mycovia Pharmac,2024,1,323472.0,0.0,0.0
+Meitheal-Novapl,2024,3,320698.0,0.0,0.0
+Bioxcel Therape,2024,1,308999.0,0.0,0.0
+Bd Diabetes,2024,7,307418.0,0.0,0.0
+Adc Therapeutic,2024,1,288058.0,0.0,0.0
+Wallace/Mylan,2024,3,287395.0,0.0,0.0
+Oceanside Pharm*,2024,1,286957.0,0.0,0.0
+Sandoz-Premier,2024,2,284262.0,0.0,0.0
+Leader,2024,5,281133.0,0.0,0.0
+Ohm Labs.,2024,2,277658.0,0.0,0.0
+Exela Pharma Sc,2024,2,272520.0,0.0,0.0
+Piramal Critica,2024,5,269343.0,0.0,0.0
+Horizon Pharma,2024,1,267832.0,0.0,0.0
+Eci Pharmaceuti,2024,9,255670.0,0.0,0.0
+Acella Pharmace*,2024,1,254955.0,0.0,0.0
+Nomax Inc,2024,1,250873.0,0.0,0.0
+Sandoz-Novaplus,2024,3,250295.0,0.0,0.0
+"SA3, LLC",2024,1,248615.0,0.0,0.0
+Xspire/Key Ther,2024,2,245039.0,0.0,0.0
+New Amer/Melint,2024,2,238304.0,0.0,0.0
+Meitheal-Health,2024,2,232360.0,0.0,0.0
+Leadiant Biosci*,2024,1,225745.0,0.0,0.0
+Armstrong Pharm,2024,1,224758.0,0.0,0.0
+Apotex-Premierp,2024,1,223870.0,0.0,0.0
+Coherus/Sandoz,2024,1,223142.0,0.0,0.0
+Sun Pharma Glob*,2024,1,221864.0,0.0,0.0
+Greenstone/Pras,2024,6,218503.0,0.0,0.0
+Dusa/Sun Pharma,2024,1,210503.0,0.0,0.0
+Ars Pharmaceuti,2024,1,210331.0,0.0,0.0
+Tersera/Pangea,2024,1,207476.0,0.0,0.0
+"Mikart, Inc",2024,1,201371.0,0.0,0.0
+West-Ward-Novap,2024,5,194152.0,0.0,0.0
+Mylan Instituti*,2024,4,181790.0,0.0,0.0
+"Neolpharma, Inc",2024,1,178791.0,0.0,0.0
+3M Espe Dental,2024,1,177989.0,0.0,0.0
+B.Braun*,2024,1,176278.0,0.0,0.0
+"Bpi Labs, LLC",2024,4,175442.0,0.0,0.0
+Sanofi/Regenero,2024,1,170729.0,0.0,0.0
+"Analog Pharma,",2024,2,169571.0,0.0,0.0
+Parapro LLC,2024,1,161297.0,0.0,0.0
+Ascendis Pharma,2024,1,158521.0,0.0,0.0
+Kmm Pharmaceuti,2024,2,157699.0,0.0,0.0
+Vyne/Journey,2024,1,154872.0,0.0,0.0
+Dash/Natco Phar,2024,7,153733.0,0.0,0.0
+International M,2024,5,150178.0,0.0,0.0
+"Derm Ventures,",2024,1,142653.0,0.0,0.0
+Celgene/Amgen,2024,1,137689.0,0.0,0.0
+Claris/Baxter,2024,6,136374.0,0.0,0.0
+Beach Products,2024,2,134201.0,0.0,0.0
+Daiichi Sankyo/,2024,4,123062.0,0.0,0.0
+Vertical Pharm,2024,4,122934.0,0.0,0.0
+"Almaject, Inc",2024,5,122836.0,0.0,0.0
+Hospira-Novaplu*,2024,1,122052.0,0.0,0.0
+Perrigo Diabete,2024,11,120807.0,0.0,0.0
+"STI Pharma, LLC",2024,4,120390.0,0.0,0.0
+Sherwood,2024,4,116436.0,0.0,0.0
+"Verona Pharma,",2024,1,113443.0,0.0,0.0
+Fosun Pharma Us*,2024,1,112098.0,0.0,0.0
+Specialty Med,2024,5,108158.0,0.0,0.0
+Slate Run Pharm*,2024,2,105613.0,0.0,0.0
+Palmetto Pharma,2024,2,103933.0,0.0,0.0
+Avondale Pharma,2024,1,103374.0,0.0,0.0
+Sam'S West Inc,2024,4,103263.0,0.0,0.0
+Wraser Pharma,2024,2,102956.0,0.0,0.0
+Methapharm Inc,2024,3,99988.0,0.0,0.0
+G1 Therapeutics,2024,1,99334.0,0.0,0.0
+Jaymac Pharma,2024,1,98228.0,0.0,0.0
+Amerisource-Gnp,2024,3,97657.0,0.0,0.0
+"Civica, Inc.",2024,12,95462.0,0.0,0.0
+Amneal Bioscien*,2024,1,91654.0,0.0,0.0
+Sagent-Novaplus,2024,2,86162.0,0.0,0.0
+Edwards Pharm.,2024,1,86135.0,0.0,0.0
+Becton Dickinso,2024,12,83462.0,0.0,0.0
+Azurity/Carnegi,2024,1,82791.0,0.0,0.0
+Evofem Bioscien,2024,1,82342.0,0.0,0.0
+"Gsms, Inc.",2024,37,80629.0,0.0,0.0
+GSK/Woodward Ph,2024,2,79654.0,0.0,0.0
+Avpak,2024,29,79589.0,0.0,0.0
+Emerald Therape,2024,1,78413.0,0.0,0.0
+Trividia Health,2024,1,77972.0,0.0,0.0
+Sintetica US Ll,2024,3,73860.0,0.0,0.0
+Quality Medical,2024,2,70773.0,0.0,0.0
+Greer Laborator,2024,1,70391.0,0.0,0.0
+Meda/Mylan Spec,2024,1,70179.0,0.0,0.0
+West-Ward-Premi,2024,3,68774.0,0.0,0.0
+Roche Labs.,2024,2,66870.0,0.0,0.0
+"Avenacy, Inc",2024,4,65386.0,0.0,0.0
+Nova Laboratori,2024,1,61734.0,0.0,0.0
+Larken Labs,2024,5,61342.0,0.0,0.0
+"Emc Pharma, LLC",2024,3,59679.0,0.0,0.0
+Xspire Pharma,2024,4,58983.0,0.0,0.0
+CVS,2024,3,58336.0,0.0,0.0
+Acrotech Biopha,2024,1,57811.0,0.0,0.0
+Pfizer-Novaplus,2024,4,57614.0,0.0,0.0
+Delta Hi-Tech,2024,7,56489.0,0.0,0.0
+Arbor Pharmaceu,2024,2,56165.0,0.0,0.0
+Lupin/Evofem,2024,1,56144.0,0.0,0.0
+Royal Pharmaceu,2024,3,54975.0,0.0,0.0
+Akron Pharma In,2024,1,54951.0,0.0,0.0
+Smg Pharmaceuti,2024,1,52336.0,0.0,0.0
+Fresenius-Premi*,2024,2,51911.0,0.0,0.0
+Teligent Pharma,2024,11,51635.0,0.0,0.0
+Lupin Pharmaceu*,2024,1,51174.0,0.0,0.0
+Pharmacy Value,2024,2,47349.0,0.0,0.0
+Excellium Pharm,2024,7,47177.0,0.0,0.0
+Mylan/Archis Ph,2024,2,46130.0,0.0,0.0
+Meitheal-Premie,2024,1,45589.0,0.0,0.0
+Facet Technolog,2024,1,45241.0,0.0,0.0
+GSK/Bavarian No,2024,1,42727.0,0.0,0.0
+Pharmaka Generi,2024,1,41710.0,0.0,0.0
+Saol/Amneal Pha,2024,2,41154.0,0.0,0.0
+Avet-Premierpro,2024,3,41007.0,0.0,0.0
+Wyeth-Prepr/Pfi,2024,1,40330.0,0.0,0.0
+AHP*,2024,1,39367.0,0.0,0.0
+Brookfield Phar,2024,1,36301.0,0.0,0.0
+Yiling Pharmace,2024,9,36177.0,0.0,0.0
+Orchid/Bionphar,2024,8,33605.0,0.0,0.0
+Promisemed,2024,2,32726.0,0.0,0.0
+Metacel Pharmac,2024,1,31920.0,0.0,0.0
+Teva-Premierpro,2024,1,31591.0,0.0,0.0
+Jacobus Pharm.,2024,1,31075.0,0.0,0.0
+Genentech/Wayli,2024,1,30696.0,0.0,0.0
+"Afaxys, Inc.",2024,11,30353.0,0.0,0.0
+Ipg Pharmaceuti,2024,6,29071.0,0.0,0.0
+Megalith Pharma,2024,3,26575.0,0.0,0.0
+Chartwell Rx Ll*,2024,2,26323.0,0.0,0.0
+Sanofi-Premierp,2024,1,25676.0,0.0,0.0
+Sola Pharmaceut*,2024,1,25530.0,0.0,0.0
+Long Grove Phar,2024,2,23439.0,0.0,0.0
+Promius/Upsher-,2024,1,23106.0,0.0,0.0
+Abbott Diabetes,2024,1,22750.0,0.0,0.0
+Kesin Pharma,2024,3,22661.0,0.0,0.0
+Avalo Therapeut,2024,1,22410.0,0.0,0.0
+Jazz/Axsome,2024,1,21718.0,0.0,0.0
+Versapharm/Akor,2024,4,21429.0,0.0,0.0
+Medicore,2024,4,20996.0,0.0,0.0
+Avet-Novaplus,2024,1,20800.0,0.0,0.0
+"IGI Labs, Inc./",2024,4,20413.0,0.0,0.0
+Sm-Strategic So,2024,2,20224.0,0.0,0.0
+Hm-Strategic So,2024,1,20212.0,0.0,0.0
+Sagent Pharmace*,2024,2,19598.0,0.0,0.0
+Pfizer-Premierp,2024,1,19590.0,0.0,0.0
+Bryant Ranch Pr,2024,15,19365.0,0.0,0.0
+Dr. Reddy'S-Pre,2024,2,18830.0,0.0,0.0
+Zameer Pharmace,2024,3,18787.0,0.0,0.0
+Covidien/Kendal,2024,7,18611.0,0.0,0.0
+Rite Aid Corp.,2024,3,17545.0,0.0,0.0
+Phar-Prep/Pfize,2024,3,16667.0,0.0,0.0
+Aarkish Pharmac,2024,1,16601.0,0.0,0.0
+Alcon/Eyevance,2024,1,16594.0,0.0,0.0
+Omnivium Pharma,2024,2,16314.0,0.0,0.0
+Hi-Tech/Akorn C*,2024,1,15745.0,0.0,0.0
+Ranbaxy Pharmac,2024,11,14910.0,0.0,0.0
+Verrica Pharmac,2024,1,14601.0,0.0,0.0
+"Oakrum Pharma,",2024,1,13989.0,0.0,0.0
+Austarpharma Ll,2024,3,13897.0,0.0,0.0
+Novadoz-Premier,2024,1,13790.0,0.0,0.0
+Amity-Pip,2024,1,13331.0,0.0,0.0
+Bi-Coastal Phar,2024,7,13220.0,0.0,0.0
+Alcon/Novartis,2024,1,12399.0,0.0,0.0
+Meitheal Pharma*,2024,1,12392.0,0.0,0.0
+West-Ward/Hi-No,2024,3,12352.0,0.0,0.0
+Bioramo,2024,1,12272.0,0.0,0.0
+Vensun/Strides,2024,7,11918.0,0.0,0.0
+Sebela/Legacy P*,2024,1,11326.0,0.0,0.0
+Virtus Pharmace*,2024,1,11144.0,0.0,0.0
+Edenbridge Phar,2024,1,10910.0,0.0,0.0
+Raya Pharmaceut,2024,2,10608.0,0.0,0.0
+Can-Am/Access C,2024,6,10528.0,0.0,0.0
+Laser Pharmaceu,2024,3,10359.0,0.0,0.0
+Amneal-Premier,2024,1,10316.0,0.0,0.0
+BMS/H2 Pharma L,2024,2,10306.0,0.0,0.0
+Noble Pharmaceu*,2024,1,10055.0,0.0,0.0
+Adare Pharmaceu,2024,1,9883.0,0.0,0.0
+Amag/Covis Phar,2024,1,9316.0,0.0,0.0
+Medicine Shop,2024,1,8883.0,0.0,0.0
+Mylan Inst-Nova,2024,1,8760.0,0.0,0.0
+Covidien,2024,3,8459.0,0.0,0.0
+Piramal-Novaplu,2024,1,8240.0,0.0,0.0
+Grifols,2024,1,7991.0,0.0,0.0
+Sky Pharmaceuti,2024,9,7830.0,0.0,0.0
+Seton Pharmaceu*,2024,2,7828.0,0.0,0.0
+Retractable Tec,2024,2,7811.0,0.0,0.0
+Medstone Pharma,2024,2,7733.0,0.0,0.0
+Nexus Pharmaceu,2024,2,7564.0,0.0,0.0
+"Almaject, Inc*",2024,1,7257.0,0.0,0.0
+Aiping Pharmace,2024,4,7207.0,0.0,0.0
+Vistapharm,2024,2,7097.0,0.0,0.0
+Samson Medical,2024,2,7026.0,0.0,0.0
+Huons/Vgyaan,2024,1,6289.0,0.0,0.0
+Neos Therapeuti,2024,1,6284.0,0.0,0.0
+Med.Plastic Dev,2024,3,6238.0,0.0,0.0
+First Nation Gr,2024,1,6158.0,0.0,0.0
+Apollo/Provepha,2024,1,5950.0,0.0,0.0
+Ranbaxy Pharma,2024,1,5656.0,0.0,0.0
+Amer. Regent*,2024,1,5579.0,0.0,0.0
+Arise Pharmaceu,2024,1,5515.0,0.0,0.0
+Vistapharm/Azur,2024,1,5354.0,0.0,0.0
+Vbi Vaccines (D,2024,1,5347.0,0.0,0.0
+Method Pharmace*,2024,1,5103.0,0.0,0.0
+Baxter-Premierp,2024,1,4981.0,0.0,0.0
+Proficient Rx L,2024,3,4919.0,0.0,0.0
+Repharm LLC,2024,1,4823.0,0.0,0.0
+Epi Health LLC,2024,1,4707.0,0.0,0.0
+Qualitest,2024,1,4676.0,0.0,0.0
+One Pharmaceuti,2024,6,4400.0,0.0,0.0
+Caraco Pharm,2024,2,4381.0,0.0,0.0
+Gabar Health Sc,2024,1,4370.0,0.0,0.0
+Centurion Labs,2024,1,4358.0,0.0,0.0
+Pd-Rx Pharm,2024,12,4244.0,0.0,0.0
+Global Pharm,2024,2,4242.0,0.0,0.0
+Sagent-Premierp,2024,3,3829.0,0.0,0.0
+Fougera,2024,1,3803.0,0.0,0.0
+Grifols-Icu Med,2024,1,3732.0,0.0,0.0
+Exel Int'L Inc.,2024,2,3471.0,0.0,0.0
+Alcon Surgical,2024,1,3362.0,0.0,0.0
+Salerno Pharmac,2024,1,3309.0,0.0,0.0
+Fifty50 Pharmac,2024,2,3012.0,0.0,0.0
+Bd Medical Surg,2024,3,2937.0,0.0,0.0
+Pfizer/Baxter,2024,1,2917.0,0.0,0.0
+Dinorio Medical,2024,1,2835.0,0.0,0.0
+Harris Pharm,2024,1,2680.0,0.0,0.0
+Banner Pharmaca,2024,1,2476.0,0.0,0.0
+Carnegie Pharma,2024,1,2463.0,0.0,0.0
+Sancilio & Comp,2024,1,2086.0,0.0,0.0
+Athenex Pharmac*,2024,1,2067.0,0.0,0.0
+Icu Medical Inc,2024,1,1987.0,0.0,0.0
+Int'L Ethical,2024,1,1954.0,0.0,0.0
+Cambridge Thera,2024,5,1759.0,0.0,0.0
+International L,2024,8,1688.0,0.0,0.0
+Prugen Pharmace,2024,1,1632.0,0.0,0.0
+Altaire Pharm,2024,2,1510.0,0.0,0.0
+Belcher Pharmac,2024,2,1351.0,0.0,0.0
+Cephazone Pharm*,2024,1,1315.0,0.0,0.0
+Fosun-Novaplus,2024,1,1302.0,0.0,0.0
+Medecor Pharma,2024,1,1105.0,0.0,0.0
+Paragon/Bausch,2024,1,1056.0,0.0,0.0
+Kroger Co,2024,2,1031.0,0.0,0.0
+J&J Cons/Kenvue,2024,1,990.0,0.0,0.0
+Prodigy Diabete,2024,1,884.0,0.0,0.0
+Sircle Laborato,2024,1,832.0,0.0,0.0
+Apozeal Pharmac,2024,1,761.0,0.0,0.0
+Sydon Labs LLC,2024,1,752.0,0.0,0.0
+Aventura Pharma,2024,1,724.0,0.0,0.0
+Dr. Reddy'S-Nov,2024,1,713.0,0.0,0.0
+Whele LLC,2024,2,650.0,0.0,0.0
+US Pharmaceutic,2024,1,627.0,0.0,0.0
+Wallace/Mylan*,2024,1,609.0,0.0,0.0
+"Entera Health,",2024,1,601.0,0.0,0.0
+Select Brand,2024,1,587.0,0.0,0.0
+Fresenius-Novap*,2024,1,575.0,0.0,0.0
+Platinum Ventur,2024,1,570.0,0.0,0.0
+"Gsms, Inc.*",2024,1,493.0,0.0,0.0
+Hill Derm,2024,1,477.0,0.0,0.0
+Vista Pharmaceu,2024,1,470.0,0.0,0.0
+Polygen Pharmac,2024,2,466.0,0.0,0.0
+Artsana Spa,2024,1,420.0,0.0,0.0
+Impax/Amneal,2024,1,379.0,0.0,0.0
+Amneal Bio-Nova,2024,1,375.0,0.0,0.0
+Coopersurgical,2024,1,372.0,0.0,0.0
+Arzol Chemical,2024,1,356.0,0.0,0.0
+Landmark Supply,2024,1,353.0,0.0,0.0
+Biomes Pharmace,2024,2,350.0,0.0,0.0
+Metcure Pharmac,2024,1,332.0,0.0,0.0
+Meijer Inc.,2024,1,328.0,0.0,0.0
+Aphena Pharma S,2024,2,325.0,0.0,0.0
+Alivio Medical,2024,3,324.0,0.0,0.0
+Safecor Health,2024,1,317.0,0.0,0.0
+Chain Drug,2024,1,284.0,0.0,0.0
+Athenex-Novaplu,2024,1,275.0,0.0,0.0
+Mullan Pharmace,2024,2,273.0,0.0,0.0
+Mylan/Premierpr,2024,1,267.0,0.0,0.0
+Rite Aid-Bd,2024,1,244.0,0.0,0.0
+Elevate Oral Ca,2024,1,228.0,0.0,0.0
+Key Therapeutic,2024,1,226.0,0.0,0.0
+Rx Elite,2024,1,208.0,0.0,0.0
+Virtue Rx,2024,1,199.0,0.0,0.0
+Graxcell Pharma,2024,1,167.0,0.0,0.0
+American Antibi,2024,1,152.0,0.0,0.0
+Terumo,2024,1,100.0,0.0,0.0
+"Skya Health, Ll",2024,1,99.0,0.0,0.0
+"Geiss, Destin &",2024,1,74.0,0.0,0.0
+Pharmaceutica N,2024,1,65.0,0.0,0.0

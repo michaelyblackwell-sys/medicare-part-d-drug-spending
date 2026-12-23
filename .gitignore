@@ -1,0 +1,8 @@
+# The official CMS file is large; keep it out of git and rebuild from it.
+data/raw/cms/*.csv
+medicare_drug_spending.db
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+~$*

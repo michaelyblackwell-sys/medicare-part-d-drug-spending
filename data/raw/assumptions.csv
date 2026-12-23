@@ -1,0 +1,4 @@
+assumption,value,note
+top_n_drugs,25,How many drugs the top-spending lists show
+min_spending_for_growth_list,50000000,Ignore drugs under $50M in the latest year when ranking growth (keeps tiny drugs with huge percentages out)
+price_driven_threshold,0.6,"A drug's growth counts as price-driven when price changes explain at least 60% of it, volume-driven when volume explains at least 60%"

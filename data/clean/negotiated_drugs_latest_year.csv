@@ -1,0 +1,43 @@
+brand_name,generic_name,drug_class,selected_drug,price_effective_year,year,total_spending,share_of_part_d
+Eliquis,Apixaban,Oral anticoagulant,Eliquis,2026,2024,20774929225.0,0.07197
+Ozempic,Semaglutide,GLP-1 / GIP-GLP-1,Ozempic / Rybelsus / Wegovy,2027,2024,12970296347.0,0.04493
+Jardiance,Empagliflozin,SGLT2 inhibitor,Jardiance,2026,2024,11435997421.0,0.03962
+Xarelto,Rivaroxaban,Oral anticoagulant,Xarelto,2026,2024,6232231840.0,0.02159
+Trelegy Ellipta,Fluticasone/Umeclidin/Vilanter,Inhaled COPD / asthma,Trelegy Ellipta,2027,2024,5294401777.0,0.01834
+Farxiga,Dapagliflozin Propanediol,SGLT2 inhibitor,Farxiga,2026,2024,5290548963.0,0.01833
+Entresto,Sacubitril/Valsartan,Heart failure (ARNI),Entresto,2026,2024,4020321686.0,0.01393
+Januvia,Sitagliptin Phosphate,DPP-4 inhibitor,Januvia,2026,2024,3807854662.0,0.01319
+Xtandi,Enzalutamide,Oral cancer drugs (selected),Xtandi,2027,2024,3400769229.0,0.01178
+Stelara*,Ustekinumab,Immunology,Stelara,2026,2024,3378017374.0,0.0117
+Enbrel Sureclick,Etanercept,Immunology,Enbrel,2026,2024,2337152869.0,0.0081
+Imbruvica,Ibrutinib,Oral cancer drugs (selected),Imbruvica,2026,2024,2266252032.0,0.00785
+Pomalyst,Pomalidomide,Oral cancer drugs (selected),Pomalyst,2027,2024,2150231815.0,0.00745
+Ofev,Nintedanib Esylate,Pulmonary fibrosis,Ofev,2027,2024,2086398979.0,0.00723
+Ibrance,Palbociclib,Oral cancer drugs (selected),Ibrance,2027,2024,2035022061.0,0.00705
+Linzess,Linaclotide,Other,Linzess,2027,2024,1981958629.0,0.00687
+Rybelsus,Semaglutide,GLP-1 / GIP-GLP-1,Ozempic / Rybelsus / Wegovy,2027,2024,1890082026.0,0.00655
+Calquence,Acalabrutinib Maleate,Oral cancer drugs (selected),Calquence,2027,2024,1701974921.0,0.0059
+Breo Ellipta,Fluticasone/Vilanterol,Inhaled COPD / asthma,Breo Ellipta,2027,2024,1360528641.0,0.00471
+Xifaxan,Rifaximin,Other,Xifaxan,2027,2024,1158111409.0,0.00401
+Vraylar,Cariprazine HCl,Movement disorder / antipsychotic,Vraylar,2027,2024,1135973310.0,0.00394
+Tradjenta,Linagliptin,DPP-4 inhibitor,Tradjenta,2027,2024,1127598446.0,0.00391
+Austedo,Deutetrabenazine,Movement disorder / antipsychotic,Austedo / Austedo XR,2027,2024,1066901471.0,0.0037
+Otezla,Apremilast,Immunology,Otezla / Otezla XR,2027,2024,1045029751.0,0.00362
+Janumet,Sitagliptin Phos/Metformin HCl,DPP-4 inhibitor,Janumet / Janumet XR,2027,2024,709178278.0,0.00246
+Enbrel,Etanercept,Immunology,Enbrel,2026,2024,632791431.0,0.00219
+Austedo XR,Deutetrabenazine,Movement disorder / antipsychotic,Austedo / Austedo XR,2027,2024,597150053.0,0.00207
+Janumet XR,Sitagliptin Phos/Metformin HCl,DPP-4 inhibitor,Janumet / Janumet XR,2027,2024,357969900.0,0.00124
+Novolog Flexpen,Insulin Aspart,Insulin,NovoLog/Fiasp,2026,2024,318913549.0,0.0011
+Wegovy,Semaglutide,GLP-1 / GIP-GLP-1,Ozempic / Rybelsus / Wegovy,2027,2024,301283291.0,0.00104
+Fiasp Flextouch,Insulin Aspart (Niacinamide),Insulin,NovoLog/Fiasp,2026,2024,289492211.0,0.001
+Enbrel Mini,Etanercept,Immunology,Enbrel,2026,2024,255623576.0,0.00089
+Novolog,Insulin Aspart,Insulin,NovoLog/Fiasp,2026,2024,85508606.0,0.0003
+Novolog Mix 70-30 Flexpen,Insulin Aspart Prot/Insuln Asp,Insulin,NovoLog/Fiasp,2026,2024,66851234.0,0.00023
+Fiasp,Insulin Aspart (Niacinamide),Insulin,NovoLog/Fiasp,2026,2024,64072644.0,0.00022
+Novolog Mix 70-30,Insulin Aspart Prot/Insuln Asp,Insulin,NovoLog/Fiasp,2026,2024,11420216.0,4e-05
+Austedo XR Titration Kt(Wk1-4),Deutetrabenazine,Movement disorder / antipsychotic,Austedo / Austedo XR,2027,2024,10771397.0,4e-05
+Fiasp Penfill,Insulin Aspart (Niacinamide),Insulin,NovoLog/Fiasp,2026,2024,4929500.0,2e-05
+Novolog Penfill,Insulin Aspart,Insulin,NovoLog/Fiasp,2026,2024,2231024.0,1e-05
+Calquence,Acalabrutinib,Oral cancer drugs (selected),Calquence,2027,2024,564130.0,0.0
+Fiasp Pumpcart,Insulin Aspart/B3/Pump Cart,Insulin,NovoLog/Fiasp,2026,2024,280831.0,0.0
+Entresto Sprinkle,Sacubitril/Valsartan,Heart failure (ARNI),Entresto,2026,2024,144718.0,0.0

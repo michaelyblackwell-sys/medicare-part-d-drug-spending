@@ -1,0 +1,220 @@
+Source file: DSD_PTD_RY26_P04_V10_DY24_BGM.csv
+SHA-256: 5dcc9d7bd7d7f88d9f6b24485c06d961ed6d70f9aa6deffa50dd47a6854c2a55
+Rows in file: 14536
+Years: 2020-2024
+'Overall' rows that don't equal the sum of their manufacturers (more than $1 off): 0
+Drugs outside the named classes ('Other'): 3269
+
+--- Q1 ---
+year | total_spending | total_claims | spending_per_claim | glp1_spending | glp1_share
+2020 | 194092038339.0 | 1454422165.0 | 133.45 | 7216574629.0 | 0.0372
+2021 | 213513349361.0 | 1483268229.0 | 143.95 | 10194232322.0 | 0.0477
+2022 | 239779215689.0 | 1539211134.0 | 155.78 | 14206699695.0 | 0.0592
+2023 | 275808918753.0 | 1616688565.0 | 170.6 | 22606361233.0 | 0.082
+2024 | 288667842058.0 | 1711657015.0 | 168.65 | 27904791306.0 | 0.0967
+
+--- Q2 ---
+brand_name | generic_name | drug_class | total_spending | share_of_part_d | total_claims | total_beneficiaries | avg_spend_per_bene
+Eliquis | Apixaban | Oral anticoagulant | 20774929225.0 | 0.07197 | 24061332.0 | 4424796.0 | 4695.1157126
+Ozempic | Semaglutide | GLP-1 / GIP-GLP-1 | 12970296347.0 | 0.04493 | 10417182.0 | 1952637.0 | 6642.451386
+Jardiance | Empagliflozin | SGLT2 inhibitor | 11435997421.0 | 0.03962 | 11368280.0 | 2543331.0 | 4496.4644479
+Mounjaro | Tirzepatide | GLP-1 / GIP-GLP-1 | 6336942640.7 | 0.02195 | 5105397.0 | 894581.0 | 7083.699118
+Xarelto | Rivaroxaban | Oral anticoagulant | 6232231839.7 | 0.02159 | 6660246.0 | 1321019.0 | 4717.7458005
+Trulicity | Dulaglutide | GLP-1 / GIP-GLP-1 | 5454134725.1 | 0.01889 | 4305141.0 | 788716.0 | 6915.2074068
+Trelegy Ellipta | Fluticasone/Umeclidin/Vilanter | Inhaled COPD / asthma | 5294401776.8 | 0.01834 | 6250872.0 | 1268914.0 | 4172.3881814
+Farxiga | Dapagliflozin Propanediol | SGLT2 inhibitor | 5290548963.4 | 0.01833 | 5634650.0 | 1269216.0 | 4168.359809
+Humira(Cf) Pen | Adalimumab | Immunology | 4328698864.2 | 0.015 | 490303.0 | 63768.0 | 67881.991974
+Revlimid | Lenalidomide | Oral cancer drugs (selected) | 4179511486.3 | 0.01448 | 239843.0 | 38868.0 | 107530.91197
+Entresto | Sacubitril/Valsartan | Heart failure (ARNI) | 4020321686.4 | 0.01393 | 3898804.0 | 795291.0 | 5055.1580319
+Januvia | Sitagliptin Phosphate | DPP-4 inhibitor | 3807854661.8 | 0.01319 | 4027317.0 | 828288.0 | 4597.2592405
+Biktarvy | Bictegrav/Emtricit/Tenofov Ala | HIV | 3456061331.1 | 0.01197 | 840772.0 | 92246.0 | 37465.704
+Xtandi | Enzalutamide | Oral cancer drugs (selected) | 3400769228.6 | 0.01178 | 255669.0 | 35367.0 | 96156.564838
+Stelara* | Ustekinumab | Immunology | 3378017374.1 | 0.0117 | 132865.0 | 24754.0 | 136463.49576
+Vyndamax | Tafamidis | Other | 2830811857.1 | 0.00981 | 109373.0 | 13925.0 | 203289.89997
+Lenalidomide | Lenalidomide | Oral cancer drugs (selected) | 2640854799.8 | 0.00915 | 198067.0 | 30354.0 | 87001.871245
+Enbrel Sureclick | Etanercept | Immunology | 2337152869.1 | 0.0081 | 296022.0 | 38591.0 | 60562.122491
+Myrbetriq | Mirabegron | Other | 2297067833.5 | 0.00796 | 3453189.0 | 762957.0 | 3010.7435065
+Imbruvica | Ibrutinib | Oral cancer drugs (selected) | 2266252031.7 | 0.00785 | 146416.0 | 15351.0 | 147628.95132
+Pomalyst | Pomalidomide | Oral cancer drugs (selected) | 2150231814.6 | 0.00745 | 98648.0 | 14325.0 | 150103.44255
+Ofev | Nintedanib Esylate | Pulmonary fibrosis | 2086398978.9 | 0.00723 | 161717.0 | 23929.0 | 87191.231513
+Jakafi | Ruxolitinib Phosphate | Oral cancer drugs (selected) | 2082741189.3 | 0.00722 | 130891.0 | 15713.0 | 132548.9206
+Ibrance | Palbociclib | Oral cancer drugs (selected) | 2035022061.3 | 0.00705 | 131537.0 | 15923.0 | 127803.93527
+Linzess | Linaclotide | Other | 1981958629.2 | 0.00687 | 2506531.0 | 632063.0 | 3135.6979117
+
+--- Q3 ---
+drug_class | spend_first | spend_last | spend_change | pct_change | share_of_all_growth | volume_effect | price_effect | spend_on_new_drugs
+GLP-1 / GIP-GLP-1 | 7216574630.0 | 27904791304.0 | 20688216675.0 | 2.8668 | 0.2187 | 16193594619.0 | -2192087042.0 | 6686709099.0
+Other | 93848981805.0 | 114342004545.0 | 20493022709.0 | 0.2184 | 0.2167 | 12850271141.0 | -7452425363.0 | 15095176929.0
+SGLT2 inhibitor | 3989944229.0 | 17895219534.0 | 13905275307.0 | 3.4851 | 0.147 | 12383976438.0 | 1313502915.0 | 207795952.0
+Immunology | 10627876190.0 | 23635126676.0 | 13007250486.0 | 1.2239 | 0.1375 | 6330962023.0 | 3647053065.0 | 3029235396.0
+Oral cancer drugs (selected) | 18997705549.0 | 31800319705.0 | 12802614160.0 | 0.6739 | 0.1354 | 3907242937.0 | 4446638323.0 | 4448732898.0
+Oral anticoagulant | 15244761554.0 | 27211466416.0 | 11966704862.0 | 0.785 | 0.1265 | 7718063551.0 | 4172634193.0 | 76007118.0
+Movement disorder / antipsychotic | 1810637736.0 | 4776878907.0 | 2966241171.0 | 1.6382 | 0.0314 | 1660226176.0 | 694502912.0 | 611512081.0
+Heart failure (ARNI) | 1203043540.0 | 4020466404.0 | 2817422864.0 | 2.3419 | 0.0298 | 2131763304.0 | 685514842.0 | 144718.0
+HIV | 4660539112.0 | 6593561766.0 | 1933022654.0 | 0.4148 | 0.0204 | 1094223123.0 | 838761759.0 | 37772.0
+Inhaled COPD / asthma | 12697970538.0 | 14396651289.0 | 1698680752.0 | 0.1338 | 0.018 | 1880086134.0 | -694103063.0 | 512697679.0
+Pulmonary fibrosis | 1828611846.0 | 2256174087.0 | 427562241.0 | 0.2338 | 0.0045 | -14790496.0 | 314721611.0 | 127631126.0
+DPP-4 inhibitor | 6626005596.0 | 6162370045.0 | -463635551.0 | -0.07 | -0.0049 | -1157292125.0 | 669909675.0 | 23746901.0
+Insulin | 15339386024.0 | 7672811389.0 | -7666574626.0 | -0.4998 | -0.0811 | -1247836166.0 | -6942302147.0 | 523563687.0
+
+--- Q4 ---
+brand_name | generic_name | drug_class | spend_first | spend_last | spend_change | spend_cagr | price_per_unit_change | volume_effect | price_effect | growth_driver
+Ozempic | Semaglutide | GLP-1 / GIP-GLP-1 | 1455812267.0 | 12970296347.0 | 11514484080.0 | 0.7277 | -0.1973 | 14703289275.0 | -3188805195.0 | Volume-driven
+Eliquis | Apixaban | Oral anticoagulant | 9936069814.0 | 20774929225.0 | 10838859411.0 | 0.2025 | 0.2202 | 7089412572.0 | 3749446840.0 | Volume-driven
+Jardiance | Empagliflozin | SGLT2 inhibitor | 2376166293.0 | 11435997421.0 | 9059831129.0 | 0.4812 | 0.0853 | 8160884795.0 | 898946333.0 | Volume-driven
+Mounjaro | Tirzepatide | GLP-1 / GIP-GLP-1 | None | 6336942641.0 | 6336942641.0 | None | None | None | None | New since 2020
+Farxiga | Dapagliflozin Propanediol | SGLT2 inhibitor | 736787564.0 | 5290548963.0 | 4553761400.0 | 0.637 | 0.067 | 4221564061.0 | 332197338.0 | Volume-driven
+Trelegy Ellipta | Fluticasone/Umeclidin/Vilanter | Inhaled COPD / asthma | 1487802308.0 | 5294401777.0 | 3806599469.0 | 0.3735 | 0.0817 | 3406713813.0 | 399885657.0 | Volume-driven
+Entresto | Sacubitril/Valsartan | Heart failure (ARNI) | 1203043540.0 | 4020321686.0 | 2817278146.0 | 0.3521 | 0.2056 | 2131763304.0 | 685514842.0 | Volume-driven
+Lenalidomide | Lenalidomide | Oral cancer drugs (selected) | None | 2640854800.0 | 2640854800.0 | None | None | None | None | New since 2020
+Vyndamax | Tafamidis | Other | 253267541.0 | 2830811857.0 | 2577544317.0 | 0.8284 | 0.1534 | 2201146316.0 | 376398001.0 | Volume-driven
+Stelara* | Ustekinumab | Immunology | 1106356248.0 | 3378017374.0 | 2271661126.0 | 0.3219 | 0.0697 | 2051522500.0 | 220138625.0 | Volume-driven
+Trulicity | Dulaglutide | GLP-1 / GIP-GLP-1 | 3284873062.0 | 5454134725.0 | 2169261663.0 | 0.1351 | 0.1675 | 1386856100.0 | 782405563.0 | Volume-driven
+Humira(Cf) Pen | Adalimumab | Immunology | 2169430424.0 | 4328698864.0 | 2159268440.0 | 0.1885 | 0.2432 | 1312576179.0 | 846692261.0 | Volume-driven
+Rybelsus | Semaglutide | GLP-1 / GIP-GLP-1 | 73444409.0 | 1890082026.0 | 1816637617.0 | 1.2523 | 0.1314 | 1597195319.0 | 219442299.0 | Volume-driven
+Dupixent Pen | Dupilumab | Immunology | 13385380.0 | 1804653436.0 | 1791268056.0 | 2.4075 | 0.1983 | 1492604448.0 | 298663608.0 | Volume-driven
+Skyrizi Pen | Risankizumab-Rzaa | Immunology | None | 1781294229.0 | 1781294229.0 | None | None | None | None | New since 2020
+Brukinsa | Zanubrutinib | Oral cancer drugs (selected) | 12508807.0 | 1724363414.0 | 1711854607.0 | 2.4265 | 0.1026 | 1551406491.0 | 160448116.0 | Volume-driven
+Calquence | Acalabrutinib Maleate | Oral cancer drugs (selected) | None | 1701974921.0 | 1701974921.0 | None | None | None | None | New since 2020
+Biktarvy | Bictegrav/Emtricit/Tenofov Ala | HIV | 1775846507.0 | 3456061331.0 | 1680214824.0 | 0.1811 | 0.1815 | 1149320907.0 | 530893916.0 | Volume-driven
+Xarelto | Rivaroxaban | Oral anticoagulant | 4701314805.0 | 6232231840.0 | 1530917035.0 | 0.073 | 0.1297 | 815379430.0 | 715537604.0 | Mixed
+Xtandi | Enzalutamide | Oral cancer drugs (selected) | 1968567948.0 | 3400769229.0 | 1432201281.0 | 0.1465 | 0.3449 | 560059522.0 | 872141759.0 | Price-driven
+Repatha Sureclick | Evolocumab | Other | 312253287.0 | 1709589708.0 | 1397336421.0 | 0.5297 | 0.1818 | 1134356616.0 | 262979805.0 | Volume-driven
+Rinvoq | Upadacitinib | Immunology | 191260329.0 | 1385459851.0 | 1194199522.0 | 0.6406 | 0.299 | 875266118.0 | 318933404.0 | Volume-driven
+Ingrezza | Valbenazine Tosylate | Movement disorder / antipsychotic | 788822963.0 | 1956616319.0 | 1167793356.0 | 0.255 | 0.2147 | 821902044.0 | 345891312.0 | Volume-driven
+Breztri Aerosphere | Budesonide/Glycopyr/Formoterol | Inhaled COPD / asthma | 4790562.0 | 1130105761.0 | 1125315199.0 | 2.9191 | 0.0296 | 1092836298.0 | 32478901.0 | Volume-driven
+Enbrel Sureclick | Etanercept | Immunology | 1371059068.0 | 2337152869.0 | 966093801.0 | 0.1426 | 0.3075 | 416442202.0 | 549651599.0 | Mixed
+
+--- Q5 ---
+growth_driver | drugs | spend_change | share_of_increases
+Volume-driven | 761 | 92230157609.0 | 0.6584
+New since 2020 | 738 | 31342991356.0 | 0.2238
+Mixed | 109 | 11239248535.0 | 0.0802
+Price-driven | 203 | 5263196271.0 | 0.0376
+Spending fell | 1814 | -45499790067.0 | None
+
+--- Q6 ---
+brand_name | generic_name | year | total_spending | total_claims | total_beneficiaries | avg_spend_per_claim | share_of_part_d
+Bydureon Bcise | Exenatide Microspheres | 2020 | 266160951.0 | 245742.0 | 49690.0 | 1083.09 | 0.00137
+Bydureon Bcise | Exenatide Microspheres | 2021 | 379243467.0 | 316214.0 | 66313.0 | 1199.33 | 0.00178
+Bydureon Bcise | Exenatide Microspheres | 2022 | 355078758.0 | 277165.0 | 54563.0 | 1281.11 | 0.00148
+Bydureon Bcise | Exenatide Microspheres | 2023 | 284056759.0 | 212804.0 | 45857.0 | 1334.83 | 0.00103
+Bydureon Bcise | Exenatide Microspheres | 2024 | 215354678.0 | 178931.0 | 38059.0 | 1203.56 | 0.00075
+Byetta | Exenatide | 2020 | 47676632.0 | 39793.0 | 8494.0 | 1198.12 | 0.00025
+Byetta | Exenatide | 2021 | 37988662.0 | 28346.0 | 6282.0 | 1340.18 | 0.00018
+Byetta | Exenatide | 2022 | 27500961.0 | 19590.0 | 4685.0 | 1403.83 | 0.00011
+Byetta | Exenatide | 2023 | 20645626.0 | 14042.0 | 3396.0 | 1470.28 | 7e-05
+Byetta | Exenatide | 2024 | 15877480.0 | 11712.0 | 3043.0 | 1355.66 | 6e-05
+Liraglutide | Liraglutide | 2024 | 48095824.0 | 62254.0 | 24405.0 | 772.57 | 0.00017
+Mounjaro | Tirzepatide | 2022 | 144035152.0 | 121095.0 | 54202.0 | 1189.44 | 0.0006
+Mounjaro | Tirzepatide | 2023 | 2361384157.0 | 1821486.0 | 370203.0 | 1296.41 | 0.00856
+Mounjaro | Tirzepatide | 2024 | 6336942641.0 | 5105397.0 | 894581.0 | 1241.22 | 0.02195
+Ozempic | Semaglutide | 2020 | 1455812267.0 | 1204138.0 | 269663.0 | 1209.01 | 0.0075
+Ozempic | Semaglutide | 2021 | 2621694348.0 | 2016177.0 | 458643.0 | 1300.33 | 0.01228
+Ozempic | Semaglutide | 2022 | 4628160643.0 | 3410839.0 | 780253.0 | 1356.9 | 0.0193
+Ozempic | Semaglutide | 2023 | 9194048435.0 | 6927972.0 | 1464468.0 | 1327.09 | 0.03333
+Ozempic | Semaglutide | 2024 | 12970296347.0 | 10417182.0 | 1952637.0 | 1245.09 | 0.04493
+Rybelsus | Semaglutide | 2020 | 73444409.0 | 68091.0 | 27825.0 | 1078.62 | 0.00038
+Rybelsus | Semaglutide | 2021 | 454563823.0 | 367858.0 | 108224.0 | 1235.7 | 0.00213
+Rybelsus | Semaglutide | 2022 | 974894470.0 | 686346.0 | 184615.0 | 1420.41 | 0.00407
+Rybelsus | Semaglutide | 2023 | 1665906943.0 | 1075026.0 | 285693.0 | 1549.64 | 0.00604
+Rybelsus | Semaglutide | 2024 | 1890082026.0 | 1251733.0 | 309993.0 | 1509.97 | 0.00655
+Soliqua 100-33 | Insulin Glargine/Lixisenatide | 2020 | 121393843.0 | 137178.0 | 29255.0 | 884.94 | 0.00063
+Soliqua 100-33 | Insulin Glargine/Lixisenatide | 2021 | 165620858.0 | 163594.0 | 36421.0 | 1012.39 | 0.00078
+Soliqua 100-33 | Insulin Glargine/Lixisenatide | 2022 | 215943202.0 | 198066.0 | 44696.0 | 1090.26 | 0.0009
+Soliqua 100-33 | Insulin Glargine/Lixisenatide | 2023 | 302998642.0 | 263822.0 | 59571.0 | 1148.5 | 0.0011
+Soliqua 100-33 | Insulin Glargine/Lixisenatide | 2024 | 300185496.0 | 273407.0 | 59472.0 | 1097.94 | 0.00104
+Trulicity | Dulaglutide | 2020 | 3284873062.0 | 2823185.0 | 497327.0 | 1163.53 | 0.01692
+Trulicity | Dulaglutide | 2021 | 4702174724.0 | 3704201.0 | 663858.0 | 1269.42 | 0.02202
+Trulicity | Dulaglutide | 2022 | 6225291668.0 | 4610823.0 | 840163.0 | 1350.15 | 0.02596
+Trulicity | Dulaglutide | 2023 | 7363856224.0 | 5316020.0 | 938731.0 | 1385.22 | 0.0267
+Trulicity | Dulaglutide | 2024 | 5454134725.0 | 4305141.0 | 788716.0 | 1266.89 | 0.01889
+Victoza 2-Pak | Liraglutide | 2020 | 349476159.0 | 400626.0 | 101652.0 | 872.33 | 0.0018
+Victoza 2-Pak | Liraglutide | 2021 | 334897957.0 | 349866.0 | 91602.0 | 957.22 | 0.00157
+Victoza 2-Pak | Liraglutide | 2022 | 319205509.0 | 308357.0 | 82777.0 | 1035.18 | 0.00133
+Victoza 2-Pak | Liraglutide | 2023 | 317213565.0 | 293462.0 | 83777.0 | 1080.94 | 0.00115
+Victoza 2-Pak | Liraglutide | 2024 | 77832721.0 | 108521.0 | 41126.0 | 717.21 | 0.00027
+Victoza 3-Pak | Liraglutide | 2020 | 1545815415.0 | 1040550.0 | 224779.0 | 1485.58 | 0.00796
+Victoza 3-Pak | Liraglutide | 2021 | 1422292583.0 | 884941.0 | 200512.0 | 1607.22 | 0.00666
+Victoza 3-Pak | Liraglutide | 2022 | 1238594872.0 | 724049.0 | 167181.0 | 1710.65 | 0.00517
+Victoza 3-Pak | Liraglutide | 2023 | 1004635145.0 | 574218.0 | 142213.0 | 1749.57 | 0.00364
+Victoza 3-Pak | Liraglutide | 2024 | 203063050.0 | 181068.0 | 62754.0 | 1121.47 | 0.0007
+Wegovy | Semaglutide | 2023 | 199774.0 | 142.0 | 47.0 | 1406.86 | 0.0
+Wegovy | Semaglutide | 2024 | 301283291.0 | 211575.0 | 52961.0 | 1424.0 | 0.00104
+Xultophy 100-3.6 | Insulin Degludec/Liraglutide | 2020 | 71921892.0 | 59184.0 | 12236.0 | 1215.23 | 0.00037
+Xultophy 100-3.6 | Insulin Degludec/Liraglutide | 2021 | 75755898.0 | 54228.0 | 11473.0 | 1396.99 | 0.00035
+Xultophy 100-3.6 | Insulin Degludec/Liraglutide | 2022 | 77994459.0 | 50557.0 | 10872.0 | 1542.7 | 0.00033
+Xultophy 100-3.6 | Insulin Degludec/Liraglutide | 2023 | 91415961.0 | 54314.0 | 12906.0 | 1683.1 | 0.00033
+Xultophy 100-3.6 | Insulin Degludec/Liraglutide | 2024 | 91255682.0 | 57197.0 | 13672.0 | 1595.46 | 0.00032
+Zepbound | Tirzepatide | 2024 | 387343.0 | 353.0 | 245.0 | 1097.29 | 0.0
+
+--- Q7 ---
+grp | year | total_spending | total_claims | spending_per_claim
+All other drugs | 2020 | 186875463710.0 | 1448403678.0 | 129.02
+All other drugs | 2021 | 203319117039.0 | 1475382804.0 | 137.81
+All other drugs | 2022 | 225572515994.0 | 1528804247.0 | 147.55
+All other drugs | 2023 | 253202557520.0 | 1600135257.0 | 158.24
+All other drugs | 2024 | 260763050752.0 | 1689492544.0 | 154.34
+GLP-1 / GIP-GLP-1 | 2020 | 7216574629.0 | 6018487.0 | 1199.07
+GLP-1 / GIP-GLP-1 | 2021 | 10194232322.0 | 7885425.0 | 1292.79
+GLP-1 / GIP-GLP-1 | 2022 | 14206699695.0 | 10406887.0 | 1365.12
+GLP-1 / GIP-GLP-1 | 2023 | 22606361233.0 | 16553308.0 | 1365.67
+GLP-1 / GIP-GLP-1 | 2024 | 27904791306.0 | 22164471.0 | 1258.99
+
+--- Q8 ---
+latest_glp1_growth | glp1_next_year_scenario | added_spending_scenario | glp1_share_now | glp1_share_scenario
+0.2344 | 34445055965.0 | 6540264659.0 | 0.0967 | 0.1167
+
+--- Q9 ---
+manufacturer | products | total_spending | glp1_spending | glp1_share
+BMS Primarycare | 21 | 22275513453.0 | 0.0 | 0.0
+Novo Nordisk | 45 | 18559039378.0 | 15533813118.0 | 0.837
+Boehringer Ing. | 28 | 18073983771.0 | 0.0 | 0.0
+Eli Lilly & Co. | 59 | 16674747430.0 | 11791464709.0 | 0.7071
+Astrazeneca | 33 | 13092543475.0 | 231232158.0 | 0.0177
+Abbvie US LLC | 33 | 12370072662.0 | 0.0 | 0.0
+Glaxosmithkline | 41 | 11341595744.0 | 0.0 | 0.0
+Janssen Pharm. | 18 | 9435741312.0 | 0.0 | 0.0
+Novartis | 57 | 9431382669.0 | 0.0 | 0.0
+Pfizer US Pharm | 62 | 7853273281.0 | 0.0 | 0.0
+Celgene/BMS | 8 | 6796667636.0 | 0.0 | 0.0
+Merck Sharp & D | 40 | 6163627847.0 | 0.0 | 0.0
+Gilead Sciences | 21 | 6163472238.0 | 0.0 | 0.0
+Amgen | 29 | 6151786901.0 | 0.0 | 0.0
+Allergan Inc. | 33 | 6059849851.0 | 0.0 | 0.0
+Astellas Pharma | 10 | 5852173739.0 | 0.0 | 0.0
+Sanofi-Aventis | 30 | 5575756777.0 | 300185496.0 | 0.0538
+Janssen Biotech* | 2 | 3996801917.0 | 0.0 | 0.0
+Aurobindo Pharm | 290 | 2561778817.0 | 0.0 | 0.0
+Teva USA | 236 | 2560520292.0 | 0.0 | 0.0
+Viiv Healthcare | 15 | 2495592457.0 | 0.0 | 0.0
+Bayer,Pharm Div | 20 | 2290876996.0 | 0.0 | 0.0
+Pharmacyclics, | 1 | 2266252032.0 | 0.0 | 0.0
+Incyte Corporat | 3 | 2218176423.0 | 0.0 | 0.0
+Takeda Pharmace | 29 | 1990357519.0 | 0.0 | 0.0
+
+--- Q10 ---
+maker | year | glp1_spending | total_spending
+Eli Lilly | 2020 | 3284873062.0 | 8432160820.0
+Eli Lilly | 2021 | 4702174724.0 | 10036662409.0
+Eli Lilly | 2022 | 6369326820.0 | 11895459451.0
+Eli Lilly | 2023 | 9725240381.0 | 15924041073.0
+Eli Lilly | 2024 | 11791464709.0 | 16687539068.0
+Novo Nordisk | 2020 | 3496470141.0 | 10426093312.0
+Novo Nordisk | 2021 | 4909204610.0 | 11771987444.0
+Novo Nordisk | 2022 | 7238849954.0 | 14017599581.0
+Novo Nordisk | 2023 | 12273419824.0 | 18953885482.0
+Novo Nordisk | 2024 | 15533813118.0 | 18568497507.0
+
+--- Q11 ---
+price_effective_year | selected_drugs | total_spending | share_of_part_d
+2026 | 10 | 61275565612.0 | 0.2123
+2027 | 15 | 42382195861.0 | 0.1468
+
+--- Q12 ---
+year | drugs | top10_share | top50_share | top100_share
+2020 | 2887 | 0.2031 | 0.4541 | 0.5996
+2021 | 3054 | 0.2234 | 0.4756 | 0.614
+2022 | 3221 | 0.2404 | 0.4902 | 0.6214
+2023 | 3405 | 0.258 | 0.5076 | 0.6387
+2024 | 3625 | 0.2851 | 0.548 | 0.668

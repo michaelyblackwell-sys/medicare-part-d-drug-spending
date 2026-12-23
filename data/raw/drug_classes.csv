@@ -1,0 +1,57 @@
+drug_class,match_pattern,priority,note
+GLP-1 / GIP-GLP-1,semaglutide,1,Ozempic / Rybelsus / Wegovy (Novo Nordisk)
+GLP-1 / GIP-GLP-1,tirzepatide,1,Mounjaro / Zepbound (Eli Lilly)
+GLP-1 / GIP-GLP-1,dulaglutide,1,Trulicity (Eli Lilly)
+GLP-1 / GIP-GLP-1,liraglutide,1,Victoza / Saxenda / Xultophy combo (Novo Nordisk)
+GLP-1 / GIP-GLP-1,exenatide,1,Byetta / Bydureon
+GLP-1 / GIP-GLP-1,lixisenatide,1,Adlyxin / Soliqua combo
+SGLT2 inhibitor,gliflozin,2,"empagliflozin, dapagliflozin, canagliflozin, ertugliflozin and combinations"
+DPP-4 inhibitor,gliptin,3,"sitagliptin, linagliptin, saxagliptin, alogliptin and combinations"
+Insulin,insulin,4,All insulins not already matched above
+Oral anticoagulant,apixaban,5,Eliquis
+Oral anticoagulant,rivaroxaban,5,Xarelto
+Oral anticoagulant,dabigatran,5,Pradaxa
+Oral anticoagulant,edoxaban,5,Savaysa
+Heart failure (ARNI),sacubitril,6,Entresto
+Inhaled COPD / asthma,umeclidin,7,Trelegy / Anoro / Incruse
+Inhaled COPD / asthma,tiotrop,7,Spiriva
+Inhaled COPD / asthma,vilanter,7,Breo
+Inhaled COPD / asthma,formoter,7,"Symbicort, Breztri and others"
+Inhaled COPD / asthma,salmeter,7,Advair and others
+Inhaled COPD / asthma,albuterol,7,Rescue inhalers
+Immunology,adalimumab,8,Humira and biosimilars
+Immunology,etanercept,8,Enbrel
+Immunology,ustekinumab,8,Stelara and biosimilars
+Immunology,apremilast,8,Otezla
+Immunology,tofacitinib,8,Xeljanz
+Immunology,upadacitinib,8,Rinvoq
+Immunology,dupilumab,8,Dupixent
+Immunology,secukinumab,8,Cosentyx
+Immunology,risankizumab,8,Skyrizi
+Immunology,guselkumab,8,Tremfya
+Immunology,ixekizumab,8,Taltz
+Oral cancer drugs (selected),ibrutinib,9,Imbruvica
+Oral cancer drugs (selected),acalabrutinib,9,Calquence
+Oral cancer drugs (selected),zanubrutinib,9,Brukinsa
+Oral cancer drugs (selected),palbociclib,9,Ibrance
+Oral cancer drugs (selected),osimertinib,9,Tagrisso
+Oral cancer drugs (selected),venetoclax,9,Venclexta
+Oral cancer drugs (selected),enzalutamide,9,Xtandi
+Oral cancer drugs (selected),lenalidomide,9,Revlimid
+Oral cancer drugs (selected),pomalidomide,9,Pomalyst
+Oral cancer drugs (selected),olaparib,9,Lynparza
+HIV,bictegrav,10,Biktarvy
+HIV,dolutegrav,10,"Tivicay, Triumeq, Dovato"
+HIV,emtricit,10,Descovy / Truvada and combinations
+Movement disorder / antipsychotic,deutetrabenaz,11,Austedo
+Movement disorder / antipsychotic,valbenaz,11,Ingrezza
+Movement disorder / antipsychotic,cariprazine,11,Vraylar
+Pulmonary fibrosis,nintedanib,12,Ofev
+Pulmonary fibrosis,pirfenidone,12,Esbriet
+Oral cancer drugs (selected),apalutamide,9,Erleada
+Oral cancer drugs (selected),darolutamide,9,Nubeqa
+Oral cancer drugs (selected),abemaciclib,9,Verzenio
+Oral cancer drugs (selected),ribociclib,9,Kisqali
+Oral cancer drugs (selected),cabozantinib,9,Cabometyx
+Oral cancer drugs (selected),lenvatinib,9,Lenvima
+Oral cancer drugs (selected),ruxolitinib,9,Jakafi
