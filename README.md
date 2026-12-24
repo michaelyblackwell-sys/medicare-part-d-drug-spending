@@ -20,12 +20,12 @@ Which drugs and drug classes drive the growth in Medicare Part D spending, how f
 ## Key findings (2020 to 2024, gross spending)
 
 - **Part D spending rose 49%, from $194.1 billion to $288.7 billion.** Claims rose 18%, so spending per claim rose 26% ($133 to $169). Growth slowed to 4.7% in 2024, after 15.0% in 2023.
-- **More use, not higher prices, drove the growth.** Drugs whose growth came mostly from more units dispensed account for 66% of all increases, newly launched drugs for 22%, and drugs whose growth came mostly from higher prices for just 4%.
+- **More use, not higher prices, drove the growth.** Drugs whose growth came mostly from more units dispensed account for 66% of all increases, drugs new to the data since 2020 (launches, new generics and new forms) for 22%, and drugs whose growth came mostly from higher prices for just 4%.
 - **GLP-1s are the biggest single driver.** Their spending grew from $7.2 billion to $27.9 billion, 22% of the $94.6 billion net growth, and their share of Part D went from 3.7% to 9.7%. Claims rose 3.7 times (6.0 million to 22.2 million) while spending per claim barely moved ($1,199 to $1,259).
-- **Three classes made up about half the growth.** GLP-1s (+$20.7 billion), SGLT2 inhibitors such as Jardiance and Farxiga (+$13.9 billion, 4.5 times) and oral anticoagulants (+$12.0 billion) together added $46.6 billion, 49% of the net increase. Eliquis is the top drug at $20.8 billion, 7.2% of all Part D spending.
+- **Three classes made up about half the growth.** GLP-1s (+$20.7 billion), SGLT2 inhibitors such as Jardiance and Farxiga (+$13.9 billion, 4.5 times) and immunology drugs (+$13.0 billion) together added $47.6 billion, 50% of the net increase. Oral cancer drugs (+$12.8 billion) and oral anticoagulants (+$12.0 billion) came next. Eliquis is the top drug at $20.8 billion, 7.2% of all Part D spending.
 - **Insulin spending halved in 2024.** It fell from $15.9 billion in 2023 to $7.7 billion with claims flat (23.6 million to 23.5 million), so spending per claim dropped from $673 to $327. That is a price change, not less use. Without that drop, total Part D growth in 2024 would have been about 7.7% instead of 4.7%.
 - **Spending is getting more concentrated.** The top 10 drugs went from 20.3% of spending to 28.5%; the top 50 from 45.4% to 54.8%.
-- **36% of 2024 spending is in drugs with Medicare negotiated prices.** The 10 drugs with prices starting in 2026 were $61.3 billion (21.2%); the 15 starting in 2027 were $42.4 billion (14.7%), led by Ozempic, Rybelsus and Wegovy at $15.2 billion.
+- **36% of 2024 spending is in drugs with Medicare negotiated prices.** The 10 drugs with prices starting in 2026 were $61.3 billion (21.2%); the 15 starting in 2027 were $42.4 billion (14.7%), led by Ozempic, Rybelsus and Wegovy at $15.2 billion. Four of these drugs (Entresto, NovoLog/Fiasp, Stelara and Xarelto, 5.0% of 2024 spending) leave the program on January 1, 2027, which brings the share to about 31%.
 - **GLP-1s dominate the two leading diabetes drug makers.** They were 84% of Novo Nordisk's $18.6 billion and 71% of Eli Lilly's $16.7 billion in 2024 Part D spending. Within Lilly, Mounjaro grew from $2.4 billion to $6.3 billion in 2024 while Trulicity fell from $7.4 billion to $5.5 billion.
 
 ## Recommendations
@@ -33,9 +33,9 @@ Which drugs and drug classes drive the growth in Medicare Part D spending, how f
 Written for a Part D plan or plan sponsor unless noted. All rest on gross figures; see Limits.
 
 1. **Aim cost management at use, not only price.** Volume-driven drugs added 66% of all increases and price-driven drugs 4%. Prior authorization, step therapy and checks that use matches approved indications address most of the growth; rebate and price negotiation alone would miss it.
-2. **Start with three classes.** GLP-1s, SGLT2 inhibitors and anticoagulants added 49% of net growth ($46.6 billion). A review of these three covers about half the problem.
+2. **Start with three classes.** GLP-1s, SGLT2 inhibitors and immunology drugs added 50% of net growth ($47.6 billion). A review of these three covers about half the problem.
 3. **Budget for GLP-1s as their own line item.** If 2024's 23% GLP-1 growth repeats, it adds about $6.5 billion in a year and takes GLP-1s to 11.7% of Part D. Track claims, since claims, not price per claim, drive this class.
-4. **Re-baseline forecasts for negotiated prices.** 36% of 2024 spending is in drugs whose Medicare price is set by negotiation from 2026 or 2027. Forecasts that grow these drugs at past rates will overstate cost, and plan-level contracting effort is better spent on the other 64%.
+4. **Re-baseline forecasts for negotiated prices.** 36% of 2024 spending is in drugs whose Medicare price is set by negotiation from 2026 or 2027, falling to about 31% on January 1, 2027, when four drugs leave the program. Forecasts that grow these drugs at past rates will overstate cost, and plan-level contracting effort is better spent on the rest.
 5. **Keep a 10-drug watch list.** The top 10 drugs are 28.5% of spending and rising, so a short list covers more than a quarter of the budget.
 6. **For a drug maker (for example Lilly):** GLP-1s are 71% of Lilly's Part D spending and the semaglutide drugs get a negotiated Medicare price in 2027. Plan for how plans may change formulary placement between semaglutide and tirzepatide, and watch the shift already under way from Trulicity to Mounjaro.
 
@@ -82,6 +82,6 @@ To rebuild: put the CMS CSV in `data/raw/cms/`, then run `python3 scripts/build.
 - **Gross spending before rebates.** CMS doesn't publish rebates per drug. Brands with large rebates, including many diabetes drugs, cost Medicare less than these figures show, so price-driven growth may be partly offset.
 - No strength or dosage form, and "dosage unit" can change with packaging. Ozempic's spending per unit fell 20% while its spending per claim rose 3%, so per-unit price splits are rough for some drugs. The GLP-1 findings use claims and spending per claim for that reason. Comparing brands with cheaper versions of the same ingredient was dropped for the same reason.
 - Part D only (drugs from pharmacies). Drugs given in a doctor's office are in Part B and not covered here.
-- Data ends in 2024, so it doesn't show the effect of negotiated prices that start in 2026 and 2027. CMS also lists some selected drugs (Entresto, Stelara and Xarelto in 2027; Farxiga, Januvia, Janumet, Ofev and Pomalyst in 2028) as coming off the list, so the 36% will shrink.
+- Data ends in 2024, so it doesn't show the effect of negotiated prices that start in 2026 and 2027. CMS also lists some selected drugs (Entresto, NovoLog/Fiasp, Stelara and Xarelto on January 1, 2027; Farxiga, Januvia, Janumet, Ofev and Pomalyst on January 1, 2028) as coming off the list, so the 36% falls to about 31% in 2027 and shrinks again in 2028.
 - The 2024 GLP-1 growth rate is used for a one-year what-if, not a forecast.
 - Drug classes cover selected ingredients only.

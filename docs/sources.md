@@ -31,7 +31,7 @@ The CMS file has no therapeutic class. Classes here are my own grouping of well-
 
 - Source: CMS, Selected Drugs and Negotiated Prices: https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-and-negotiated-prices (read December 23, 2026)
 - 10 drugs with negotiated prices from January 1, 2026 and 15 from January 1, 2027, all Part D.
-- The same page lists some drugs as coming off the list later (Entresto, Stelara, Xarelto on January 1, 2027; Farxiga, Januvia, Janumet, Ofev, Pomalyst on January 1, 2028). The analysis counts all 25 as selected; check the page again before publishing.
+- The same page lists some drugs as coming off the list later (Entresto, NovoLog/Fiasp, Stelara, Xarelto on January 1, 2027; Farxiga, Januvia, Janumet, Ofev, Pomalyst on January 1, 2028). The analysis counts all 25 as selected; check the page again before publishing.
 - Matching is by brand name, so unbranded versions (for example insulin aspart sold without the NovoLog name) aren't counted.
 
 ## CMS caveats to keep in mind

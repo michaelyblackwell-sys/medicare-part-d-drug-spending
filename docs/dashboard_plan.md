@@ -48,7 +48,7 @@ Tables (all in `data/clean/`): `part_d_year.csv`, `drug_year.csv` (main), `drug_
 
 ## Page 6: Recommendations
 - Add a donut chart from `negotiated_drugs_latest_year`: `price_effective_year` as Legend, `total_spending` as Values, plus a card for the remaining 64% (latest-year total minus the negotiated drugs).
-- One text box per recommendation from the README, each with the number it rests on (66% of increases volume-driven; 49% of growth from three classes; $6.5 billion GLP-1 what-if; 36% in negotiated drugs; top 10 = 28.5%).
+- One text box per recommendation from the README, each with the number it rests on (66% of increases volume-driven; about half (50%) of growth from three classes; $6.5 billion GLP-1 what-if; 36% in negotiated drugs; top 10 = 28.5%).
 - Next to each, the visual that supports it, copied from an earlier page (Ctrl+C, Ctrl+V keeps it synced to the same fields).
 - Bottom: "Limits" text box (gross before rebates; no strength or dosage form; Part D only, not Part B or commercial plans).
 
