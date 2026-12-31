@@ -4,7 +4,7 @@ Medicare Part D spending rose 49% in four years, and I wanted to know why. It wo
 
 **Tools:** SQL (SQLite), Python for loading, and an interactive web page.
 
-**Live page:** https://michaelyblackwell-sys.github.io/medicare-part-d.html
+**Live page:** https://michaelyblackwell.com/medicare-part-d.html
 
 **Code and data:** https://github.com/michaelyblackwell-sys/medicare-part-d-drug-spending
 
