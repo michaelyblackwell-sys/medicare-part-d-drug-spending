@@ -1,6 +1,6 @@
 # What's driving Medicare Part D drug spending?
 
-Medicare Part D spending rose 49% in four years, and I wanted to know why. It would be easy to blame prices, but the official CMS file points mostly to more use, and to GLP-1 drugs (Ozempic, Mounjaro and the like) more than any other class. I end with what I think a health plan or a drug maker could do about it.
+Gross Medicare Part D spending rose 49% from 2020 to 2024, and I wanted to know why. At the default 60% classification threshold, volume-led drugs account for the largest share of gross increases, with GLP-1 drugs (Ozempic, Mounjaro and the like) the largest class-level contributor to net growth. I end with what I think a health plan or a drug maker could do about it.
 
 **Tools:** SQL (SQLite), Python for loading, and an interactive web page.
 
@@ -22,7 +22,7 @@ Medicare Part D spending rose 49% in four years, and I wanted to know why. It wo
 ## Key findings (2020 to 2024, gross spending)
 
 - **Part D spending rose 49%, from $194.1 billion to $288.7 billion.** Claims rose only 18%, so each claim cost about 26% more ($133 to $169).
-- **Most of the growth came from more use.** Drugs that grew mainly because more units were dispensed account for 66% of all increases, against 4% for drugs that grew mainly because of price. (Drugs new to the data since 2020 make up another 22%.)
+- **Volume-led drugs accounted for 66% of gross increases.** At the default 60% classification threshold, their entire increases account for 66% of $140.1 billion in gross positive changes, against 4% for price-led drugs and 22% for drugs new to the data. This classification is not a decomposition of the $94.6 billion net change.
 - **GLP-1s are the biggest single driver.** Their spending grew from $7.2 billion to $27.9 billion, 22% of the net growth. Claims rose 3.7 times while spending per claim barely moved.
 - **Three classes made up about half the growth.** GLP-1s, SGLT2 inhibitors (such as Jardiance and Farxiga) and immunology drugs together added $47.6 billion. Oral cancer drugs and oral anticoagulants came next, and the anticoagulant Eliquis is the top drug overall at $20.8 billion.
 - **Insulin spending halved in 2024.** It fell from $15.9 billion to $7.7 billion while claims stayed flat, so this was a drop in price. Without it, Part D would have grown about 7.7% that year instead of 4.7%.
@@ -36,7 +36,7 @@ The fuller numbers behind each one are in [results/query_results.txt](results/qu
 
 I wrote these for a Part D plan unless I say otherwise. One caution before you read them: the figures don't subtract rebates, which CMS doesn't publish for each drug (see Limits).
 
-1. **Manage how drugs are used as well as what they cost.** Volume-driven drugs added 66% of all increases and price-driven drugs 4%. Prior authorization, step therapy and checks that use matches approved indications address most of the growth; rebate and price negotiation alone would miss it.
+1. **Manage how drugs are used as well as what they cost.** Volume-driven drugs added 66% of all increases and price-driven drugs 4%. Review utilization and prescribing patterns alongside prices and rebates. The classification does not establish the savings or effects of any particular intervention.
 2. **Start with three classes.** GLP-1s, SGLT2 inhibitors and immunology drugs added 50% of net growth ($47.6 billion). A review of these three covers about half the problem.
 3. **Budget for GLP-1s as their own line item.** If 2024's 23% GLP-1 growth repeats, it adds about $6.5 billion in a year and takes GLP-1s to 11.7% of Part D. I would track claims, since they (rather than the price of each one) drive this class.
 4. **Re-baseline forecasts for negotiated prices.** 36% of 2024 spending is in drugs whose Medicare price is set by negotiation from 2026 or 2027, falling to about 31% on January 1, 2027, when four drugs leave the program. Forecasts that grow these drugs at past rates will overstate cost, and plan-level contracting effort is better spent on the rest.
